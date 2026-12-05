@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lucky Ember Games – Independent Game Studio</title>
+<meta name="description" content="Lucky Ember Games is an independent studio making 3D games for phones and the web: Lucky Poker, Mistvale, Shanhai Beast Tamer and Crypto Bar.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta name="application-name" content="Lucky Ember Games">
+<meta name="apple-mobile-web-app-title" content="Lucky Ember">
+<!-- 别人转发网址时显示的卡片：网站名、标题、简介、大图 -->
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://luckyembergames.com/">
+<meta property="og:title" content="Lucky Ember Games – Independent Game Studio">
+<meta property="og:description" content="We design, build and run our own 3D games for phones and the web. Four worlds are alight so far: Lucky Poker, Mistvale, Shanhai Beast Tamer and Crypto Bar.">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:secure_url" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lucky Ember Games, an independent game studio, with the icons of its three games">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lucky Ember Games – Independent Game Studio">
+<meta name="twitter:description" content="We design, build and run our own 3D games for phones and the web. Four worlds are alight so far: Lucky Poker, Mistvale, Shanhai Beast Tamer and Crypto Bar.">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<!-- 网站图标：各种尺寸都备着，浏览器标签、搜索结果、手机主屏、聊天软件各取所需 -->
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://luckyembergames.com/#org","name":"Lucky Ember Games","legalName":"Lucky Ember Games LLC","url":"https://luckyembergames.com/","logo":"https://luckyembergames.com/img/icon-512.png","image":"https://luckyembergames.com/img/og.jpg","description":"Independent game studio that designs, builds and runs its own 3D games for phones and the web.","email":"info@luckyembergames.com","foundingDate":"2026","address":{"@type":"PostalAddress","streetAddress":"30 N Gould St Ste 71938","addressLocality":"Sheridan","addressRegion":"WY","postalCode":"82801","addressCountry":"US"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"info@luckyembergames.com","url":"https://luckyembergames.com/support.html","availableLanguage":["English"]}},
+{"@type":"WebSite","@id":"https://luckyembergames.com/#site","name":"Lucky Ember Games","url":"https://luckyembergames.com/","inLanguage":"en","publisher":{"@id":"https://luckyembergames.com/#org"}},
+{"@type":"VideoGame","name":"Lucky Poker: Hold'em Practice","description":"A 3D Texas Hold'em table for learning and practice, played with virtual chips that have no cash value.","genre":"Card","gamePlatform":["Web browser"],"applicationCategory":"Game","operatingSystem":"Any","url":"https://luckyembergames.com/games/lucky-poker/","image":"https://luckyembergames.com/img/lucky-poker-icon.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://luckyembergames.com/#org"}},
+{"@type":"VideoGame","name":"Mistvale","description":"An original xianxia action adventure set in one small, dense mountain valley. Playable now in a web browser.","genre":"Action adventure","gamePlatform":["Web browser"],"sameAs":"https://play.mistvalegame.com/","url":"https://luckyembergames.com/games/mistvale/","image":"https://luckyembergames.com/img/mistvale-icon.png","publisher":{"@id":"https://luckyembergames.com/#org"}},
+{"@type":"VideoGame","name":"Crypto Bar","description":"A 3D neon district to walk, drive and socialise in, with simulated futures trading at live prices using play money. In development.","genre":"Life simulation","url":"https://luckyembergames.com/games/crypto-bar/","image":"https://luckyembergames.com/img/cryptobar-icon.png","publisher":{"@id":"https://luckyembergames.com/#org"}},
+{"@type":"VideoGame","name":"Shanhai Beast Tamer","description":"A fast survival roguelite drawn from the Classic of Mountains and Seas. In development.","genre":"Action roguelite","url":"https://luckyembergames.com/games/shanhai-beast-tamer/","image":"https://luckyembergames.com/img/shanhai-icon.png","publisher":{"@id":"https://luckyembergames.com/#org"}}
+]}
+</script>
+<link rel="preload" href="fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="vendor/three.module.js">
+<script>document.documentElement.className = 'js';</script>
+<link rel="stylesheet" href="css/site.css?v=23">
+</head>
+<body>
+<a class="skip" href="#games">Skip to content</a>
+
+<!-- 整页背后的三维画面（js/stage.js）；画不出来时露出下面那层静态底图 -->
+<div class="backdrop" aria-hidden="true"></div>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<!-- 标志：两片火叶合抱着一颗四角星（那颗星就是“余烬”，也是 Lucky 的幸运星）。导航和页脚都引用这一份 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient>
+    <symbol id="mark" viewBox="0 0 64 64"><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Lucky Ember Games, home">
+    <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <!-- 手机上这一组链接收进右上角的菜单按钮里，点开是整屏的菜单 -->
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="#studio">Studio</a>
+    <a href="#principles">Principles</a>
+    <a class="btn btn-ghost" href="#contact" data-magnetic>Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 首屏：文字在左，火种在右（窄屏时火种在上） -->
+  <section class="hero" id="hero" aria-label="Introduction">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span>Lucky Ember Games · Independent studio</p>
+      <h1>
+        <span class="line"><span>Every world</span></span>
+        <span class="line"><span>starts as</span></span>
+        <span class="line"><span><em>an ember.</em></span></span>
+      </h1>
+      <p class="lede">We are an independent studio that designs, models and runs its own 3D games for phones and the web.<span class="lg"> Four worlds are alight so far.</span></p>
+      <div class="cta">
+        <a class="btn btn-solid" href="#games" data-magnetic><span class="lg">Explore our games</span><span class="sm">Our games</span></a>
+        <a class="btn btn-ghost" href="#studio" data-magnetic><span class="lg">Meet the studio</span><span class="sm">The studio</span></a>
+      </div>
+    </div>
+    <div class="hero-foot">
+      <dl class="hero-meta">
+        <div><dt>Games</dt><dd><span class="lg">2 live · 2 in testing</span><span class="sm">4 titles</span></dd></div>
+        <div><dt>Platforms</dt><dd>Phones · Web</dd></div>
+        <div><dt>Founded</dt><dd><span class="lg">2026 · Wyoming, USA</span><span class="sm">2026 · USA</span></dd></div>
+      </dl>
+      <p class="hint" aria-hidden="true"><span class="hint-desktop">Click the fire to stoke it · Pick an icon to open a game</span><span class="hint-touch">Tap the fire · Tap an icon to open a game</span></p>
+    </div>
+  </section>
+
+  <!-- 游戏 -->
+  <section class="games" id="games">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="kicker">The games</p>
+        <h2>Four worlds<span class="thin">alight so far.</span></h2>
+        <p class="section-lede">Each one is designed, built and operated by our own team. Two are ready to play today; two are in testing.</p>
+      </header>
+
+      <!-- 每款游戏同一套版式，左右交替：竖屏游戏的样机左右排开，横屏游戏（land）的样机上下叠放。
+           data-tint 是滚到这款游戏时背景火星染上的颜色，--accent 是这一块里的点缀色，--ar 是截图的宽高比。 -->
+      <article class="game" id="lucky-poker" data-tint="#ffc56b" style="--accent: #f3c877">
+        <span class="game-no" aria-hidden="true">01</span>
+        <div class="game-grid">
+          <div class="phones reveal" data-start="0" style="--ar: 600 / 1304" aria-label="Gameplay video and screenshots of Lucky Poker">
+            <div class="phone-stage">
+              <figure class="phone has-video"><video src="video/lucky-poker.mp4" poster="video/lucky-poker.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="Ten seconds of Lucky Poker gameplay"></video><button type="button" class="sound" aria-pressed="false" aria-label="Sound"></button></figure>
+              <figure class="phone"><img src="img/shot-menu.webp" width="600" height="1304" loading="lazy" alt="Lucky Poker main menu"></figure>
+              <figure class="phone"><img src="img/shot-table.webp" width="600" height="1304" loading="lazy" alt="A hand in progress at a 3D poker table, seen from the player's seat"></figure>
+              <figure class="phone"><img src="img/shot-allin.webp" width="600" height="1304" loading="lazy" alt="All-in scoreboard showing each player's equity"></figure>
+              <figure class="phone"><img src="img/shot-rankings.webp" width="600" height="1304" loading="lazy" alt="Hand rankings reference"></figure>
+            </div>
+            <div class="phone-nav">
+              <button type="button" class="round prev" aria-label="Previous screenshot">←</button>
+              <div class="dots" role="tablist" aria-label="Screenshot"></div>
+              <button type="button" class="round next" aria-label="Next screenshot">→</button>
+            </div>
+          </div>
+
+          <div class="game-copy">
+            <p class="status reveal"><span class="pill live">Playable now</span><span>Web · iPhone version coming soon</span></p>
+            <div class="app-id reveal">
+              <img src="img/lucky-poker-icon.png" width="76" height="76" alt="">
+              <div>
+                <h3>Lucky Poker: Hold'em Practice</h3>
+                <span>Card · Free · For adults 18+</span>
+              </div>
+            </div>
+            <p class="big reveal">A 3D Texas Hold'em table for learning and practice. Sit down, see the whole table from your seat, and play real hands against AI opponents or your friends.</p>
+            <ul class="features">
+              <li class="tilt reveal"><b>Learn while you play</b><span>Live win probability, hand-strength hints and an all-in scoreboard that shows every player's equity card by card.</span></li>
+              <li class="tilt reveal"><b>Four ways to play</b><span>Classic no-limit Hold'em, Short Deck, and two party modes with their own twists.</span></li>
+              <li class="tilt reveal"><b>Bring your friends</b><span>Create a table and share a six-digit room code. Empty seats can be filled by AI.</span></li>
+              <li class="tilt reveal"><b>Made for one hand</b><span>Portrait play with a first-person view of the table, in five languages.</span></li>
+            </ul>
+            <div class="cta reveal">
+              <a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/" target="_blank" rel="noopener" data-magnetic aria-label="Play Lucky Poker in your browser">Play</a>
+              <a class="textlink" href="/games/lucky-poker/">Game details</a>
+            </div>
+            <p class="fineprint reveal">Lucky Poker is for entertainment and practice only and is intended for adults. It does not offer real-money gambling or an opportunity to win real money or prizes. Chips have no cash value. Practice or success at social casino gaming does not imply future success at real-money gambling.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="game" id="mistvale" data-tint="#7cc4f0" style="--accent: #8fd0f2">
+        <span class="game-no" aria-hidden="true">02</span>
+        <div class="game-grid flip">
+          <div class="game-copy">
+            <p class="status reveal"><span class="pill live">Playable now</span><span>Web · Phones and desktop</span></p>
+            <div class="app-id reveal">
+              <img src="img/mistvale-icon.png" width="76" height="76" alt="">
+              <div>
+                <h3>Mistvale</h3>
+                <span>Action adventure · A hidden valley of immortals</span>
+              </div>
+            </div>
+            <p class="big reveal">An original xianxia action adventure set in one small, dense mountain valley. You begin as a mortal in the village on the valley floor and cultivate your way toward the peaks.</p>
+            <ul class="features">
+              <li class="tilt reveal"><b>Hands-on combat</b><span>Third-person action with combos, dodges and charged strikes. No auto-battle.</span></li>
+              <li class="tilt reveal"><b>Small map, deep secrets</b><span>Ten minutes to cross, dozens of hours to see through. Hidden encounters have their own codex and rewards.</span></li>
+              <li class="tilt reveal"><b>Five paths, one valley</b><span>Sword, alchemy, forging, spellcraft and shadow. The Sword Cultivator is the first path open.</span></li>
+              <li class="tilt reveal"><b>Made for landscape</b><span>Played with the phone held sideways, or in a desktop browser with a keyboard.</span></li>
+            </ul>
+            <div class="cta reveal">
+              <a class="btn btn-play" href="https://play.mistvalegame.com/" target="_blank" rel="noopener" data-magnetic aria-label="Play Mistvale in your browser">Play</a>
+              <a class="textlink" href="/games/mistvale/">Game details</a>
+            </div>
+            <p class="fineprint reveal">Mistvale is playable now as an early version and is still growing. Names, art and features may change.</p>
+          </div>
+
+          <div class="phones land reveal" data-start="0" style="--ar: 2560 / 1182" aria-label="Gameplay video and screenshots of Mistvale">
+            <div class="phone-stage">
+              <figure class="phone has-video"><video src="video/mistvale.mp4" poster="video/mistvale.jpg" width="1280" height="590" muted loop playsinline preload="none" aria-label="Ten seconds of Mistvale gameplay"></video><button type="button" class="sound" aria-pressed="false" aria-label="Sound"></button></figure>
+              <figure class="phone"><img src="img/mistvale-key.webp" width="1600" height="739" loading="lazy" alt="Mistvale title screen: a moonlit mountain valley with a temple gate, waterfalls and a stone stair"></figure>
+              <figure class="phone"><img src="img/mistvale-play.webp" width="1280" height="591" loading="lazy" alt="Mistvale gameplay: a cultivator on a stone path faces an armored demon general among blossom trees"></figure>
+              <figure class="phone"><img src="img/mistvale-hero.webp" width="1280" height="591" loading="lazy" alt="Mistvale character screen showing the Sword Cultivator"></figure>
+            </div>
+            <div class="phone-nav">
+              <button type="button" class="round prev" aria-label="Previous screenshot">←</button>
+              <div class="dots" role="tablist" aria-label="Screenshot"></div>
+              <button type="button" class="round next" aria-label="Next screenshot">→</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="game" id="shanhai" data-tint="#4fd6a6" style="--accent: #6adbb4">
+        <span class="game-no" aria-hidden="true">03</span>
+        <div class="game-grid">
+          <div class="phones reveal" data-start="0" style="--ar: 9 / 16; --k: .92" aria-label="Gameplay video and screenshots of Shanhai Beast Tamer">
+            <div class="phone-stage">
+              <figure class="phone has-video"><video src="video/shanhai-beast-tamer.mp4" poster="video/shanhai-beast-tamer.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="Ten seconds of Shanhai Beast Tamer gameplay"></video><button type="button" class="sound" aria-pressed="false" aria-label="Sound"></button></figure>
+              <figure class="phone"><img src="img/shanhai-title.webp" width="640" height="1138" loading="lazy" alt="Shanhai Beast Tamer title screen: a heroine with flame wings among a dragon, a phoenix, a white tiger and a nine-tailed fox under a full moon"></figure>
+              <figure class="phone"><img src="img/shanhai-battle.webp" width="640" height="1138" loading="lazy" alt="Shanhai Beast Tamer battle: the heroine and her beasts fight a wave of demons"></figure>
+              <figure class="phone"><img src="img/shanhai-cards.webp" width="640" height="1138" loading="lazy" alt="Level-up screen offering three divine beast powers to choose from"></figure>
+              <figure class="phone"><img src="img/shanhai-lobby.webp" width="640" height="1138" loading="lazy" alt="Home screen with the heroine and her beasts before a stage"></figure>
+            </div>
+            <div class="phone-nav">
+              <button type="button" class="round prev" aria-label="Previous screenshot">←</button>
+              <div class="dots" role="tablist" aria-label="Screenshot"></div>
+              <button type="button" class="round next" aria-label="Next screenshot">→</button>
+            </div>
+          </div>
+
+          <div class="game-copy">
+            <p class="status reveal"><span class="pill dev">In development</span><span>Internal test build · Phones</span></p>
+            <div class="app-id reveal">
+              <img src="img/shanhai-icon.png" width="76" height="76" alt="">
+              <div>
+                <h3>Shanhai Beast Tamer</h3>
+                <span>Action roguelite · Beasts of the mountains and seas</span>
+              </div>
+            </div>
+            <p class="big reveal">A fast survival roguelite drawn from the Classic of Mountains and Seas. Lead three divine beasts into the demon tide and grow stronger with every wave.</p>
+            <ul class="features">
+              <li class="tilt reveal"><b>Twelve divine beasts</b><span>Bifang, the Nine-Tailed Fox, Qilin, Kunpeng and more, each with a power of its own.</span></li>
+              <li class="tilt reveal"><b>Five elements</b><span>Fire, water, wood, metal and earth feed and counter one another. Bring the right team and it hits harder.</span></li>
+              <li class="tilt reveal"><b>Build as you fight</b><span>Every level-up offers three cards. Stack a beast's power until it awakens.</span></li>
+              <li class="tilt reveal"><b>Seven ways to play</b><span>Story chapters, a demon-sealing tower and more, all in short portrait sessions.</span></li>
+            </ul>
+            <div class="cta reveal">
+              <a class="btn btn-ghost" href="mailto:info@luckyembergames.com?subject=Shanhai%20Beast%20Tamer%20playtest" data-magnetic>Ask to join the playtest</a>
+              <a class="textlink" href="/games/shanhai-beast-tamer/">Game details</a>
+            </div>
+            <p class="fineprint reveal">Shanhai Beast Tamer is in development. The screens shown here are from an internal test build, and names, art and features may change before release.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="game" id="crypto-bar" data-tint="#a67bff" style="--accent: #b79cff">
+        <span class="game-no" aria-hidden="true">04</span>
+        <div class="game-grid flip">
+          <div class="game-copy">
+            <p class="status reveal"><span class="pill dev">In development</span><span>Test build · Touch screens and desktop</span></p>
+            <div class="app-id reveal">
+              <img src="img/cryptobar-icon.png" width="76" height="76" alt="">
+              <div>
+                <h3>Crypto Bar</h3>
+                <span>Open-district life sim · Neon District</span>
+              </div>
+            </div>
+            <p class="big reveal">A neon-lit district you can walk, drive and drink your way through. Meet other players at the bar, order a round, and trade futures on your in-game phone at live market prices, with play money.</p>
+            <ul class="features">
+              <li class="tilt reveal"><b>Live prices, play money</b><span>Open your phone and trade futures at real market prices. Every dollar in the game is pretend: nothing here is a real trade.</span></li>
+              <li class="tilt reveal"><b>A night out in 3D</b><span>Walk the street, take a seat at the bar, order a bottle and talk to whoever is next to you.</span></li>
+              <li class="tilt reveal"><b>Earn the keys</b><span>Your balance sets your VIP level. Reach VIP 3 and the cars parked outside are yours to drive.</span></li>
+              <li class="tilt reveal"><b>Shared with other players</b><span>Everyone is in the same district, with typed chat and a quick-chat wheel. In English and Chinese.</span></li>
+            </ul>
+            <div class="cta reveal">
+              <a class="btn btn-ghost" href="mailto:info@luckyembergames.com?subject=Crypto%20Bar%20playtest" data-magnetic>Ask to join the playtest</a>
+              <a class="textlink" href="/games/crypto-bar/">Game details</a>
+            </div>
+            <p class="fineprint reveal">Crypto Bar is in development. Prices shown in the game are real market prices, but all money in it is play money: nothing in the game is a real trade, and nothing in it is financial advice. Names, art and features may change before release.</p>
+          </div>
+
+          <div class="phones land reveal" data-start="0" style="--ar: 1280 / 560" aria-label="Gameplay video and screenshots of Crypto Bar">
+            <div class="phone-stage">
+              <figure class="phone has-video"><video src="video/crypto-bar.mp4" poster="video/crypto-bar.jpg" width="1280" height="560" muted loop playsinline preload="none" aria-label="Ten seconds of Crypto Bar gameplay"></video><button type="button" class="sound" aria-pressed="false" aria-label="Sound"></button></figure>
+              <figure class="phone"><img src="img/cryptobar-street.webp" width="1280" height="560" loading="lazy" alt="Crypto Bar on a phone: the player walks up the red carpet to the bar while a trade call for a Bitcoin short appears on screen"></figure>
+              <figure class="phone"><img src="img/cryptobar-bar.webp" width="1280" height="560" loading="lazy" alt="Crypto Bar on a phone: inside the bar at the counter, with the prompt to order drinks"></figure>
+              <figure class="phone"><img src="img/cryptobar-key.webp" width="1280" height="720" loading="lazy" alt="Crypto Bar key art: a man in a floral shirt and a woman with teal hair in front of the neon Crypto Bar sign"></figure>
+            </div>
+            <div class="phone-nav">
+              <button type="button" class="round prev" aria-label="Previous screenshot">←</button>
+              <div class="dots" role="tablist" aria-label="Screenshot"></div>
+              <button type="button" class="round next" aria-label="Next screenshot">→</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <aside class="more reveal">
+        <div>
+          <p class="kicker">On the workbench</p>
+          <h3>More games are in early development.</h3>
+        </div>
+        <p>We will show them here when there is something real to play. If you would like to hear first, or to join a playtest, write to <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 工作室 -->
+  <section class="studio" id="studio">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="kicker">The studio</p>
+        <h2>Small team.<span class="thin">A steady flame.</span></h2>
+      </header>
+      <div class="studio-grid">
+        <div class="studio-copy reveal">
+          <p class="big">Lucky Ember Games is an independent studio founded in 2026. We design, model, build and operate our own 3D games for phones and the web.</p>
+          <p>An ember is what is left when the noise of a fire has gone: small, steady, and enough to start the next one. That is how we work. We keep our worlds small enough to finish and dense enough to reward a second look, and we keep tending them long after they ship.</p>
+          <p>We are a registered company in Wyoming, United States. <a class="inline" href="/about/">More about the studio</a>, or read our <a class="inline" href="/guides/">guides</a> to poker and to the worlds behind our games.</p>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>Founded</dt><dd>2026</dd></div>
+          <div><dt>Registered in</dt><dd>Wyoming, USA</dd></div>
+          <div><dt>We make</dt><dd>3D games</dd></div>
+          <div><dt>Platforms</dt><dd>Phones · Web</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 原则 -->
+  <section class="principles" id="principles">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="kicker">How we work</p>
+        <h2>Three things<span class="thin">we hold to.</span></h2>
+      </header>
+      <ol class="cards">
+        <li class="card tilt reveal">
+          <span class="num">01</span>
+          <h3>Play comes first</h3>
+          <p>If something is not fun in your hands, we rebuild it. Every system has to earn its place by making the game better to play.</p>
+        </li>
+        <li class="card tilt reveal">
+          <span class="num">02</span>
+          <h3>Fair by design</h3>
+          <p>None of our games offers real-money gambling. Virtual chips and coins have no cash value and cannot be cashed out or traded for prizes.</p>
+        </li>
+        <li class="card tilt reveal">
+          <span class="num">03</span>
+          <h3>Respect the player</h3>
+          <p>We collect as little as a game needs to run, say plainly what that is, and keep dark patterns out of our designs.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 联系：上面那块空位（ember-slot）留给背后重新燃起来的火种 -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="ember-slot" aria-hidden="true"></div>
+      <div class="contact-box reveal">
+        <p class="kicker">Get in touch</p>
+        <h2>Say hello.<span class="thin">Players, press and partners welcome.</span></h2>
+        <a class="mail" href="mailto:info@luckyembergames.com" data-magnetic>info@luckyembergames.com</a>
+        <p class="contact-note">Player support for all our games uses the same address. We read every message.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="#top">
+        <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="#games">Games</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about/">About</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:info@luckyembergames.com">Contact</a>
+      </nav>
+    </div>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+
+<script type="module" src="js/stage.js?v=23"></script>
+<script src="js/site.js?v=23" defer></script>
+</body>
+</html>

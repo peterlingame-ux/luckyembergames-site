@@ -1,0 +1,28 @@
+# Lucky Ember Games
+
+> Lucky Ember Games is an independent video game studio founded in 2026. It designs, builds and operates its own 3D games for phones and the web. The company is registered in the United States as Lucky Ember Games LLC (Sheridan, Wyoming). Contact: info@luckyembergames.com.
+
+Key facts:
+- Four games so far: Lucky Poker: Hold'em Practice (playable now, free, web), Mistvale (playable now, web), Shanhai Beast Tamer (internal test) and Crypto Bar (test build).
+- Each game page has a ten-second gameplay video recorded in the game.
+- None of the studio's games offers real-money gambling. Virtual chips and coins have no cash value and cannot be cashed out or traded for prizes.
+- Lucky Poker is intended for adults aged 18 and over.
+- The site is in English. Chinese titles: Mistvale is 藏仙谷; Shanhai Beast Tamer is 山海御兽.
+
+## Games
+- [Lucky Poker: Hold'em Practice](https://luckyembergames.com/games/lucky-poker/): Free 3D Texas Hold'em trainer with live win probability, hand hints, AI opponents and private tables for friends. Modes: classic no-limit Hold'em, Short Deck and two party modes. Five languages. Play at https://lucky-poker.peterlingame.workers.dev/
+- [Mistvale](https://luckyembergames.com/games/mistvale/): Original xianxia action adventure set in one hidden mountain valley, with hands-on third-person combat and five paths of cultivation. Playable now in a web browser as an early version. Play at https://play.mistvalegame.com/
+- [Shanhai Beast Tamer](https://luckyembergames.com/games/shanhai-beast-tamer/): Survival roguelite drawn from the Classic of Mountains and Seas. Lead three of twelve divine beasts; five elements; seven modes. In development.
+- [Crypto Bar](https://luckyembergames.com/games/crypto-bar/): 3D neon district life sim. Walk, drink, drive and meet other players; trade futures on an in-game phone at live market prices with play money only. No real trading, deposits or prizes. In development.
+
+## Guides
+- [Texas Hold'em hand rankings](https://luckyembergames.com/guides/texas-holdem-hand-rankings/): The ten poker hands in order, with examples, odds and tie-break rules.
+- [How to play Texas Hold'em](https://luckyembergames.com/guides/how-to-play-texas-holdem/): Rules of a hand step by step, for beginners.
+- [Short Deck (6+) Hold'em rules](https://luckyembergames.com/guides/short-deck-holdem-rules/): The 36-card deck, flush over full house, and how the odds change.
+- [Beasts of the Classic of Mountains and Seas](https://luckyembergames.com/guides/shanhaijing-mythical-beasts/): Chinese mythical beasts and what the old texts say about them.
+- [What is xianxia?](https://luckyembergames.com/guides/what-is-xianxia/): Cultivation fantasy explained, and how it differs from wuxia.
+
+## Company
+- [About](https://luckyembergames.com/about/): Who we are, facts about the company, logo files and contact.
+- [Support](https://luckyembergames.com/support.html): Help, common questions and how to delete your account or data.
+- [Privacy Policy](https://luckyembergames.com/privacy.html): What information the website and the games handle.

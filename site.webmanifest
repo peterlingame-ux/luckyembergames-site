@@ -1,0 +1,23 @@
+{
+  "name": "Lucky Ember Games",
+  "short_name": "Lucky Ember",
+  "description": "Independent game studio. 3D games for phones and the web.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#05070f",
+  "theme_color": "#05070f",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
