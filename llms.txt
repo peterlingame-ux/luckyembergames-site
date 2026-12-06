@@ -7,7 +7,7 @@ Key facts:
 - Each game page has a ten-second gameplay video recorded in the game.
 - None of the studio's games offers real-money gambling. Virtual chips and coins have no cash value and cannot be cashed out or traded for prizes.
 - Lucky Poker is intended for adults aged 18 and over.
-- The site is in English, with a Chinese page for Lucky Poker. Chinese titles: Lucky Poker is 幸运德州; Mistvale is 藏仙谷; Shanhai Beast Tamer is 山海御兽. The company's Chinese name is 幸运余烬.
+- The site is in English, with a Chinese section at https://luckyembergames.com/zh/ (the game, the rules, hand rankings, odds, starting hands, positions, a glossary and more). Chinese titles: Lucky Poker is 幸运德州; Mistvale is 藏仙谷; Shanhai Beast Tamer is 山海御兽. The company's Chinese name is 幸运余烬.
 
 ## Games
 - [Lucky Poker: Hold'em Practice](https://luckyembergames.com/games/lucky-poker/): Free 3D Texas Hold'em game for learning and practice, played in first person at a 3D table. Teaching tools: a guided first lesson (two hands, nine steps), live win probability, hand-strength hints, AI hints on your turn and an AI coach report after each session against AI opponents (playing style, eight key frequencies compared with a strong player, readable habits, costliest mistakes). AI opponents at three levels (Easy, Medium, Pro). Private tables for two to eight friends by invite link or six-digit room code. Modes: classic no-limit Hold'em, Short Deck and two party modes. Five languages (English, Chinese, Spanish, Korean, Japanese). No real money: chips are free, cannot be bought and have no cash value. Adults 18+. Chinese page: https://luckyembergames.com/zh/lucky-poker/ . Play at https://lucky-poker.peterlingame.workers.dev/
@@ -34,6 +34,11 @@ Key facts:
 - [Is online poker rigged?](https://luckyembergames.com/guides/is-online-poker-rigged/): Why bad beats feel suspicious, what a fair shuffle needs and how Lucky Poker deals.
 - [Beasts of the Classic of Mountains and Seas](https://luckyembergames.com/guides/shanhaijing-mythical-beasts/): Chinese mythical beasts and what the old texts say about them.
 - [What is xianxia?](https://luckyembergames.com/guides/what-is-xianxia/): Cultivation fantasy explained, and how it differs from wuxia.
+- [Poker positions explained](https://luckyembergames.com/guides/poker-positions-explained/): UTG, hijack, cutoff, button and blinds, the order of action and how tight to play from each seat.
+- [Poker betting rules](https://luckyembergames.com/guides/poker-betting-rules/): Blinds and antes, the minimum raise with examples, all-ins and side pots.
+- [Poker terms glossary](https://luckyembergames.com/guides/poker-terms-glossary/): 86 Texas Hold'em terms in plain English, from 3-bet to VPIP.
+- [Texas Hold'em cheat sheet](https://luckyembergames.com/guides/texas-holdem-cheat-sheet/): Hand ranks, starting hands by seat, outs, pot odds and pre-flop match-ups on one page.
+- [Run it twice and all-in insurance](https://luckyembergames.com/guides/run-it-twice-and-insurance/): What each option does, why running it twice does not change the odds, and how insurance is priced.
 
 ## Company
 - [About](https://luckyembergames.com/about/): Who we are, facts about the company, logo files and contact.
@@ -49,3 +54,11 @@ Key facts:
 - [幸运德州 Lucky Poker](https://luckyembergames.com/zh/lucky-poker/)：游戏介绍、教学和 AI 教练、公平发牌、常见问题。
 - [德州扑克规则入门](https://luckyembergames.com/zh/texas-holdem-rules/)：一手牌的流程、六种动作、十种牌型的大小和概率、位置、起手牌、常用术语。
 - [怎么判断一款德州扑克游戏是否正规、安全](https://luckyembergames.com/zh/safe-fair-poker/)：六条判断标准、公平洗牌的原理，以及幸运德州逐条的做法。
+- [德州扑克牌型大小顺序表](https://luckyembergames.com/zh/texas-holdem-hand-rankings/)：十种牌型从大到小，附概率、比牌规则和例子。
+- [德州扑克概率入门：补牌和底池赔率](https://luckyembergames.com/zh/poker-odds-pot-odds/)：补牌表、二四法则、底池赔率的算法和翻牌前常见胜率。
+- [德州扑克起手牌表](https://luckyembergames.com/zh/poker-starting-hands/)：六组起手牌和按位置的开池范围。
+- [德州扑克位置详解](https://luckyembergames.com/zh/poker-positions/)：UTG、HJ、CO、BTN、SB、BB 的中英文叫法、行动顺序和打法。
+- [德州扑克术语大全（中英文对照）](https://luckyembergames.com/zh/poker-terms/)：87 个常用术语，分位置、动作、牌面、下注和筹码、打法和数据五组。
+- [短牌德州（6+）规则](https://luckyembergames.com/zh/short-deck-rules/)：36 张牌、同花大于葫芦、前注加庄位盲注，以及概率的变化。
+- [怎么和朋友线上打德州扑克](https://luckyembergames.com/zh/play-poker-with-friends/)：五步开一张免费的私人牌桌，和推荐的设置。
+- [用 AI 教练学德州扑克](https://luckyembergames.com/zh/learn-poker-with-ai/)：六步练习路线，复盘报告里的八个数字怎么看。

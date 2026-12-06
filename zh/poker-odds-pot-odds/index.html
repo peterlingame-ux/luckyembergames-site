@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>德州扑克概率入门：补牌、底池赔率和二四法则（附速查表）</title>
+<meta name="description" content="德州扑克怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。">
+<meta name="keywords" content="德州扑克概率, 德州扑克概率表, 底池赔率, 底池赔率怎么算, 补牌, Outs, 二四法则, 隐含赔率, 幸运德州">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://luckyembergames.com/zh/poker-odds-pot-odds/">
+<meta property="og:title" content="德州扑克概率入门：补牌、底池赔率和二四法则（附速查表）">
+<meta property="og:description" content="德州扑克怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="德州扑克概率入门：补牌、底池赔率和二四法则（附速查表）">
+<meta name="twitter:description" content="德州扑克怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/zh/poker-odds-pot-odds/">
+<link rel="alternate" hreflang="en" href="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/poker-odds-pot-odds/">
+<link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=24">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "幸运余烬游戏", "item": "https://luckyembergames.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "概率和底池赔率", "item": "https://luckyembergames.com/zh/poker-odds-pot-odds/"}]}, {"@type": "Article", "headline": "德州扑克概率入门：补牌和底池赔率", "description": "德州扑克怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://luckyembergames.com/zh/poker-odds-pot-odds/", "image": "https://luckyembergames.com/img/og.jpg", "author": {"@type": "Organization", "name": "Lucky Ember Games", "alternateName": "幸运余烬游戏", "url": "https://luckyembergames.com/"}, "publisher": {"@id": "https://luckyembergames.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "什么是补牌（Outs）？", "acceptedAnswer": {"@type": "Answer", "text": "补牌是牌堆里还能让你反超的牌。同花听牌有 9 张补牌，两头顺子听牌有 8 张，卡顺听牌有 4 张。"}}, {"@type": "Question", "name": "二四法则是什么？", "acceptedAnswer": {"@type": "Answer", "text": "翻牌圈还有两张牌要发，把补牌数乘以 4；转牌圈还有一张，乘以 2。得到的数字接近你成牌的百分比。"}}, {"@type": "Question", "name": "底池赔率怎么算？", "acceptedAnswer": {"@type": "Answer", "text": "用要跟的筹码除以跟注之后的底池。底池 100、对手下注 50，你跟 50 进一个 200 的底池，50 ÷ 200 = 25%，所以至少要有 25% 的胜率才值得跟。"}}, {"@type": "Question", "name": "同花听牌成牌的概率有多大？", "acceptedAnswer": {"@type": "Answer", "text": "九张补牌，下一张成牌的概率大约 19.6%；如果转牌和河牌都能看到，从翻牌算到河牌大约 35%。"}}, {"@type": "Question", "name": "什么是隐含赔率？", "acceptedAnswer": {"@type": "Answer", "text": "隐含赔率是你成牌之后预计还能从对手那里多赢到的筹码。现在的价钱略差一点，但成牌后能赢一个大底池时，跟注仍然可能是对的。"}}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav scrolled" id="nav" lang="en">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="当前位置"><a href="/zh/">幸运余烬游戏</a><span aria-current="page">概率和底池赔率</span></nav><h1>德州扑克概率入门：补牌和底池赔率</h1><p class="lede2">德州扑克里的大多数决定，归根到底是一次比较：我有多大机会赢，对手开的是什么价钱。两样小工具就能在心里算出来：补牌和底池赔率。</p><p class="byline">幸运余烬游戏 · 2026 年 12 月 6 日更新</p>
+    <h2>补牌：能帮到你的牌</h2>
+    <p><b>补牌</b>（Outs）是牌堆里还能让你反超的牌。你拿着 <span class="hand"><span class="pc r">A♥</span><span class="pc r">8♥</span></span>，公共牌是 <span class="hand"><span class="pc r">K♥</span><span class="pc r">7♥</span><span class="pc">2♣</span></span>，剩下的九张红心任何一张都能让你成同花，所以你有九张补牌。</p>
+    <div class="table-wrap"><table><thead><tr><th>听牌</th><th>补牌数</th><th>下一张成牌</th><th>到河牌成牌（从翻牌算）</th></tr></thead><tbody>
+      <tr><td><b>同花听牌 + 两头顺子听牌</b></td><td>15</td><td>32.6%</td><td>54.1%</td></tr>
+      <tr><td><b>同花听牌</b></td><td>9</td><td>19.6%</td><td>35.0%</td></tr>
+      <tr><td><b>两头顺子听牌</b></td><td>8</td><td>17.4%</td><td>31.5%</td></tr>
+      <tr><td><b>两张高牌等一对</b></td><td>6</td><td>13.0%</td><td>24.1%</td></tr>
+      <tr><td><b>一对等两对或三条</b></td><td>5</td><td>10.9%</td><td>20.4%</td></tr>
+      <tr><td><b>卡顺听牌</b></td><td>4</td><td>8.7%</td><td>16.5%</td></tr>
+      <tr><td><b>口袋对子等三条</b></td><td>2</td><td>4.3%</td><td>8.4%</td></tr>
+    </tbody></table></div>
+    <p class="note">“下一张成牌”按转牌到河牌算（还有 46 张没见过的牌）。只有真能赢的牌才算补牌：一张红心让你成了同花，却同时让公共牌成对，别人可能已经是葫芦。</p>
+    <h2>二四法则</h2>
+    <p>不用背表。<b>翻牌圈把补牌数乘以 4，转牌圈乘以 2</b>，得到的数字就接近你成牌的百分比。九张补牌，翻牌圈大约 36%，转牌圈大约 18%；真实数字是 35.0% 和 19.6%，足够拿来做决定。</p>
+    <p>乘以 4 的数字只在“一个价钱能看完两张牌”的时候用，比如有人已经全下。如果转牌还可能再面对一次下注，就一张一张算，乘以 2。</p>
+    <h2>底池赔率：跟注的价钱</h2>
+    <p><b>底池赔率</b>告诉你至少要有多大胜率，跟注才不亏。算法是：<b>要跟的筹码 ÷ 跟注之后的底池</b>。</p>
+    <p>底池 100，对手下注 50。你要跟 50，跟完以后底池是 200：50 ÷ 200 = 25%。只要你赢的次数超过四次里一次，长期跟注就是赚的；不够就弃牌。</p>
+    <div class="table-wrap"><table><thead><tr><th>对手下注</th><th>你至少需要的胜率</th></tr></thead><tbody>
+      <tr><td><b>三分之一底池</b></td><td>20%</td></tr>
+      <tr><td><b>半个底池</b></td><td>25%</td></tr>
+      <tr><td><b>三分之二底池</b></td><td>28.6%</td></tr>
+      <tr><td><b>一个底池</b></td><td>33.3%</td></tr>
+      <tr><td><b>两倍底池</b></td><td>40%</td></tr>
+    </tbody></table></div>
+    <h2>把两样合起来用</h2>
+    <p>转牌圈你有同花听牌：九张补牌，大约 18%。对手下注半个底池，你需要 25%。价钱不合适，应该弃牌，除非你估计同花来了以后还能在河牌多赢不少。这部分“将来能多赢的钱”叫<b>隐含赔率</b>。</p>
+    <p>换一个条件：你同时还有两头顺子听牌，一共 15 张补牌，大约 30%。同样的下注，这次明显该跟。</p>
+    <h2>翻牌前全下：常见的对局</h2>
+    <div class="table-wrap"><table><thead><tr><th>情况</th><th>例子</th><th>大致胜率</th></tr></thead><tbody>
+      <tr><td><b>大对子对小对子</b></td><td>K-K 对 9-9</td><td>80% 对 20%</td></tr>
+      <tr><td><b>对子对两张更大的牌</b></td><td>Q-Q 对 A-K</td><td>55% 对 45%</td></tr>
+      <tr><td><b>对子对一张更大的牌</b></td><td>J-J 对 A-9</td><td>70% 对 30%</td></tr>
+      <tr><td><b>大牌相同，踢脚更好</b></td><td>A-K 对 A-Q</td><td>70% 对 30%</td></tr>
+      <tr><td><b>两张大牌对两张小牌</b></td><td>A-K 对 8-7</td><td>60% 对 40%</td></tr>
+    </tbody></table></div>
+    <h2>学的时候，让游戏帮你算</h2>
+    <p><a href="/zh/lucky-poker/">幸运德州</a>每发一张牌都会显示你现在的胜率，你可以先自己估一个数，再对答案。有人全下时，牌桌上会列出每位玩家的胜率。和 AI 对手打完一场，AI 教练的复盘会把价钱不对的跟注和弃牌挑出来，两个数字摆在一起：你当时的胜率，和跟注需要的胜率。</p>
+    <h2>常见问题</h2>
+    <div class="faq"><details class="qa"><summary>什么是补牌（Outs）？</summary><p>补牌是牌堆里还能让你反超的牌。同花听牌有 9 张补牌，两头顺子听牌有 8 张，卡顺听牌有 4 张。</p></details><details class="qa"><summary>二四法则是什么？</summary><p>翻牌圈还有两张牌要发，把补牌数乘以 4；转牌圈还有一张，乘以 2。得到的数字接近你成牌的百分比。</p></details><details class="qa"><summary>底池赔率怎么算？</summary><p>用要跟的筹码除以跟注之后的底池。底池 100、对手下注 50，你跟 50 进一个 200 的底池，50 ÷ 200 = 25%，所以至少要有 25% 的胜率才值得跟。</p></details><details class="qa"><summary>同花听牌成牌的概率有多大？</summary><p>九张补牌，下一张成牌的概率大约 19.6%；如果转牌和河牌都能看到，从翻牌算到河牌大约 35%。</p></details><details class="qa"><summary>什么是隐含赔率？</summary><p>隐含赔率是你成牌之后预计还能从对手那里多赢到的筹码。现在的价钱略差一点，但成牌后能赢一个大底池时，跟注仍然可能是对的。</p></details></div><aside class="cta-band"><div><p class="kicker">现在就试</p><h3>在 3D 牌桌上看胜率一张牌一张牌地变。</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/?lang=zh" target="_blank" rel="noopener" aria-label="在浏览器里免费玩幸运德州">Play</a></aside><h2>延伸阅读</h2><div class="linkcards"><a class="linkcard" href="/zh/poker-starting-hands/"><b>德州扑克起手牌表</b><span>什么位置打什么牌，新手能直接用的范围。</span></a><a class="linkcard" href="/zh/texas-holdem-hand-rankings/"><b>德州扑克牌型大小</b><span>十种牌型从大到小，附概率和比牌规则。</span></a><a class="linkcard" href="/zh/learn-poker-with-ai/"><b>用 AI 教练学德州</b><span>练习路线，以及怎么看懂复盘报告。</span></a><a class="linkcard" href="/zh/lucky-poker/"><b>幸运德州 Lucky Poker</b><span>免费的 3D 德州扑克游戏，带新手教学和 AI 教练。现在可玩。</span></a></div>
+  </div>
+</main>
+
+<footer class="footer" lang="en">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about/">About</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </div>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+</body>
+</html>
