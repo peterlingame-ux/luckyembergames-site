@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Is Online Poker Rigged? How a Fair Shuffle Works</title>
+<meta name="description" content="Why bad beats feel suspicious online, what a fair shuffle needs (a secure random source, an unbiased algorithm, hidden cards kept on the server) and how Lucky Poker deals.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://luckyembergames.com/guides/is-online-poker-rigged/">
+<meta property="og:title" content="Is Online Poker Rigged? How a Fair Shuffle Works">
+<meta property="og:description" content="Why bad beats feel suspicious online, what a fair shuffle needs (a secure random source, an unbiased algorithm, hidden cards kept on the server) and how Lucky Poker deals.">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Is Online Poker Rigged? How a Fair Shuffle Works">
+<meta name="twitter:description" content="Why bad beats feel suspicious online, what a fair shuffle needs (a secure random source, an unbiased algorithm, hidden cards kept on the server) and how Lucky Poker deals.">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/guides/is-online-poker-rigged/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=24">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://luckyembergames.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://luckyembergames.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Is online poker rigged?", "item": "https://luckyembergames.com/guides/is-online-poker-rigged/"}]}, {"@type": "Article", "headline": "Is online poker rigged? How a fair shuffle works", "description": "Why bad beats feel suspicious online, what a fair shuffle needs (a secure random source, an unbiased algorithm, hidden cards kept on the server) and how Lucky Poker deals.", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "en", "mainEntityOfPage": "https://luckyembergames.com/guides/is-online-poker-rigged/", "image": "https://luckyembergames.com/img/og.jpg", "author": {"@type": "Organization", "name": "Lucky Ember Games", "url": "https://luckyembergames.com/"}, "publisher": {"@id": "https://luckyembergames.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is online poker rigged?", "acceptedAnswer": {"@type": "Answer", "text": "Bad beats alone are not evidence. Online tables deal many more hands an hour, and strong favourites still lose often: aces lose to kings about 18% of the time. Whether a game is fair depends on how it shuffles and deals, and on who checks it."}}, {"@type": "Question", "name": "What is a Fisher–Yates shuffle?", "acceptedAnswer": {"@type": "Answer", "text": "It is the standard way to shuffle a deck in software. The program walks through the deck once and swaps each card with a randomly chosen card from those not yet placed, which makes every possible order equally likely when the random numbers are good."}}, {"@type": "Question", "name": "How does Lucky Poker shuffle the cards?", "acceptedAnswer": {"@type": "Answer", "text": "Every hand uses a freshly shuffled deck. The shuffle is a Fisher–Yates shuffle driven by the system's cryptographically secure random number generator, and hands are dealt on the game server."}}, {"@type": "Question", "name": "Can AI opponents in Lucky Poker see my cards?", "acceptedAnswer": {"@type": "Answer", "text": "No. AI opponents decide from their own two cards, the community cards and the betting everyone can see. They do not know your cards or which cards are coming."}}, {"@type": "Question", "name": "Does Lucky Poker change the cards to keep me playing?", "acceptedAnswer": {"@type": "Answer", "text": "No. The game does not arrange cards to make anyone win or lose. The only pre-arranged hands are the two in the beginner lesson. Chips are free and have no cash value, so there is nothing to win or lose."}}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav scrolled" id="nav">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><a href="/guides/">Guides</a><span aria-current="page">Is online poker rigged?</span></nav><h1>Is online poker rigged? How a fair shuffle works</h1><p class="lede2">Everyone who plays poker online has lost with aces and wondered. The honest answer has two parts: the maths says those losses are normal, and a fair shuffle is something you can describe exactly. Here are both.</p><p class="byline">By Lucky Ember Games · Updated December 6, 2026</p>
+    <h2>Why it feels rigged</h2>
+    <ul>
+      <li><b>You see far more hands.</b> An online table deals two or three times as many hands an hour as a live one. Rare things happen more often simply because more happens.</li>
+      <li><b>Favourites lose a lot.</b> Aces against kings, all in before the flop, lose about 18% of the time: nearly one hand in five. A flush draw on the flop gets there by the river 35% of the time.</li>
+      <li><b>Memory is unfair.</b> You remember the river card that beat you. You forget the many times the favourite held up, including the times you were the one drawing.</li>
+    </ul>
+    <p>None of that proves a game is fair. It only means that painful hands are not evidence either way. What matters is how the cards are produced.</p>
+
+    <h2>What a fair shuffle needs</h2>
+    <ol>
+      <li><b>A random source nobody can predict.</b> Computers have two kinds of random numbers. Simple generators are fast but can be predicted by someone who has seen enough of their output. A cryptographically secure generator, the kind used to make encryption keys, cannot.</li>
+      <li><b>An algorithm that favours no order.</b> The standard is the Fisher–Yates shuffle: walk through the deck once, swapping each card with a randomly chosen card from those not yet placed. Done correctly, each of the 52! possible orders of a deck, a number with 68 digits, is equally likely.</li>
+      <li><b>No rounding bias.</b> Turning a raw random number into "a card position from 1 to 52" by simple division makes some positions slightly more likely than others. A careful implementation throws away the few raw values that would cause that.</li>
+      <li><b>Hidden cards that stay hidden.</b> The deck and the other players' cards must stay on the server. If they are never sent to your device, no modified app can read them.</li>
+      <li><b>No reason to cheat.</b> In real-money poker, look for a licence and independent testing of the random number generator. Those checks exist because money is at stake.</li>
+    </ol>
+
+    <h2>How Lucky Poker deals</h2>
+    <p><a href="/games/lucky-poker/">Lucky Poker</a> is a free practice game, not a real-money poker room, so it holds no gambling licence and no laboratory certificate. What we can do is say exactly how the cards are dealt:</p>
+    <ul>
+      <li><b>A fresh shuffle every hand</b>, using the Fisher–Yates method.</li>
+      <li><b>A secure random source.</b> The shuffle draws on the system's cryptographically secure random number generator and discards values that would cause rounding bias.</li>
+      <li><b>Dealt on the server.</b> Hands are dealt on the game server. Your device receives your own two cards. Other players' cards are sent only when they are shown.</li>
+      <li><b>AI players do not peek.</b> AI opponents decide from their own cards, the community cards and the betting that everyone can see.</li>
+      <li><b>No adjusted results.</b> The game does not arrange cards to make anyone win or lose. The only pre-arranged hands are the two in the beginner lesson, which are scripted so that each step can be taught.</li>
+      <li><b>Nothing to win.</b> Chips are free, cannot be bought and have no cash value.</li>
+    </ul>
+
+    <h2>Check it yourself</h2>
+    <p>You can test any poker game against the known odds. Over a few hundred hands you should be dealt a pocket pair about once in 17 hands and pocket aces about once in 221. A flush draw on the flop should complete by the river about 35% of the time. Small samples swing wildly, which is exactly why a handful of bad beats proves nothing.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq"><details class="qa"><summary>Is online poker rigged?</summary><p>Bad beats alone are not evidence. Online tables deal many more hands an hour, and strong favourites still lose often: aces lose to kings about 18% of the time. Whether a game is fair depends on how it shuffles and deals, and on who checks it.</p></details><details class="qa"><summary>What is a Fisher–Yates shuffle?</summary><p>It is the standard way to shuffle a deck in software. The program walks through the deck once and swaps each card with a randomly chosen card from those not yet placed, which makes every possible order equally likely when the random numbers are good.</p></details><details class="qa"><summary>How does Lucky Poker shuffle the cards?</summary><p>Every hand uses a freshly shuffled deck. The shuffle is a Fisher–Yates shuffle driven by the system's cryptographically secure random number generator, and hands are dealt on the game server.</p></details><details class="qa"><summary>Can AI opponents in Lucky Poker see my cards?</summary><p>No. AI opponents decide from their own two cards, the community cards and the betting everyone can see. They do not know your cards or which cards are coming.</p></details><details class="qa"><summary>Does Lucky Poker change the cards to keep me playing?</summary><p>No. The game does not arrange cards to make anyone win or lose. The only pre-arranged hands are the two in the beginner lesson. Chips are free and have no cash value, so there is nothing to win or lose.</p></details></div><aside class="cta-band"><div><p class="kicker">Practise it</p><h3>See for yourself: play a few hundred hands at a 3D table.</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/" target="_blank" rel="noopener" aria-label="Play Lucky Poker free in your browser">Play</a></aside><h2>Keep reading</h2><div class="linkcards"><a class="linkcard" href="/guides/poker-odds-outs-pot-odds/"><b>Poker odds, outs and pot odds</b><span>Count your outs, turn them into a percentage and decide whether a call pays.</span></a><a class="linkcard" href="/guides/texas-holdem-hand-rankings/"><b>Texas Hold'em hand rankings</b><span>Every hand from royal flush to high card, with examples and odds.</span></a><a class="linkcard" href="/guides/how-to-play-texas-holdem/"><b>How to play Texas Hold'em</b><span>The rules of a hand, step by step, for complete beginners.</span></a><a class="linkcard" href="/games/lucky-poker/"><b>Lucky Poker: Hold'em Practice</b><span>Our free 3D Texas Hold'em game with lessons and an AI coach. Playable now.</span></a></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about/">About</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </div>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Poker Odds for Beginners: Outs, Pot Odds and the Rule of 2 and 4</title>
+<meta name="description" content="Count your outs, turn them into a percentage with the rule of 2 and 4, and compare it with the pot odds. Tables for common draws and bet sizes, with examples.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<meta property="og:title" content="Poker Odds for Beginners: Outs, Pot Odds and the Rule of 2 and 4">
+<meta property="og:description" content="Count your outs, turn them into a percentage with the rule of 2 and 4, and compare it with the pot odds. Tables for common draws and bet sizes, with examples.">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Poker Odds for Beginners: Outs, Pot Odds and the Rule of 2 and 4">
+<meta name="twitter:description" content="Count your outs, turn them into a percentage with the rule of 2 and 4, and compare it with the pot odds. Tables for common draws and bet sizes, with examples.">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=24">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://luckyembergames.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://luckyembergames.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Poker odds and pot odds", "item": "https://luckyembergames.com/guides/poker-odds-outs-pot-odds/"}]}, {"@type": "Article", "headline": "Poker odds, outs and pot odds", "description": "Count your outs, turn them into a percentage with the rule of 2 and 4, and compare it with the pot odds. Tables for common draws and bet sizes, with examples.", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "en", "mainEntityOfPage": "https://luckyembergames.com/guides/poker-odds-outs-pot-odds/", "image": "https://luckyembergames.com/img/og.jpg", "author": {"@type": "Organization", "name": "Lucky Ember Games", "url": "https://luckyembergames.com/"}, "publisher": {"@id": "https://luckyembergames.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are outs in poker?", "acceptedAnswer": {"@type": "Answer", "text": "Outs are the cards still in the deck that would turn your hand into the likely winner. A flush draw has nine outs, an open-ended straight draw has eight and an inside straight draw has four."}}, {"@type": "Question", "name": "What is the rule of 2 and 4?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply your outs by 4 on the flop, when two cards are still to come, and by 2 on the turn, when one card is to come. The result is close to your percentage chance of hitting."}}, {"@type": "Question", "name": "How do I calculate pot odds?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the amount you have to call by the size of the pot after your call. If the pot is 100 and the bet is 50, you call 50 into a final pot of 200, so you need to win at least 25% of the time."}}, {"@type": "Question", "name": "How often does a flush draw come in?", "acceptedAnswer": {"@type": "Answer", "text": "With nine outs, about 19.6% of the time on the next card and about 35% by the river if you see both the turn and the river."}}, {"@type": "Question", "name": "What are implied odds?", "acceptedAnswer": {"@type": "Answer", "text": "Implied odds are the extra chips you expect to win on later streets when your draw comes in. They can justify a call that the pot odds alone do not."}}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav scrolled" id="nav">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><a href="/guides/">Guides</a><span aria-current="page">Poker odds and pot odds</span></nav><h1>Poker odds, outs and pot odds</h1><p class="lede2">Most decisions in Texas Hold'em come down to one comparison: how often will I win, and what price am I being offered? You can answer both in your head with two small tools, outs and pot odds.</p><p class="byline">By Lucky Ember Games · Updated December 6, 2026</p>
+    <h2>Outs: the cards that help you</h2>
+    <p>An <b>out</b> is a card still in the deck that would turn your hand into the likely winner. Holding <span class="hand"><span class="pc r">A♥</span><span class="pc r">8♥</span></span> on a board of <span class="hand"><span class="pc r">K♥</span><span class="pc r">7♥</span><span class="pc">2♣</span></span>, any of the nine remaining hearts makes a flush: you have nine outs.</p>
+    <div class="table-wrap"><table><thead><tr><th>Draw</th><th>Outs</th><th>Hit on the next card</th><th>Hit by the river (from the flop)</th></tr></thead><tbody>
+      <tr><td>Flush draw and open-ended straight draw</td><td>15</td><td>32.6%</td><td>54.1%</td></tr>
+      <tr><td>Flush draw</td><td>9</td><td>19.6%</td><td>35.0%</td></tr>
+      <tr><td>Open-ended straight draw</td><td>8</td><td>17.4%</td><td>31.5%</td></tr>
+      <tr><td>Two overcards to pair</td><td>6</td><td>13.0%</td><td>24.1%</td></tr>
+      <tr><td>One pair to two pair or three of a kind</td><td>5</td><td>10.9%</td><td>20.4%</td></tr>
+      <tr><td>Inside (gutshot) straight draw</td><td>4</td><td>8.7%</td><td>16.5%</td></tr>
+      <tr><td>Pocket pair to three of a kind</td><td>2</td><td>4.3%</td><td>8.4%</td></tr>
+    </tbody></table></div>
+    <p class="note">"Next card" is from the turn to the river (46 unseen cards). Count an out only if it really wins: a heart that completes your flush but pairs the board may give someone a full house.</p>
+
+    <h2>The rule of 2 and 4</h2>
+    <p>You do not need the table. Multiply your outs by <b>4</b> on the flop, when two cards are still to come, and by <b>2</b> on the turn, when one is. Nine outs is roughly 36% on the flop and 18% on the turn. The real figures are 35.0% and 19.6%, so the shortcut is close enough to decide with.</p>
+    <p>Use the flop number only when you will see both cards for one price, for example when someone is all in. If you may face another bet on the turn, think one card at a time and multiply by 2.</p>
+
+    <h2>Pot odds: the price of a call</h2>
+    <p><b>Pot odds</b> tell you how often you need to win for a call to break even. Divide the amount you have to call by the pot after your call.</p>
+    <p>The pot is 100 and your opponent bets 50. You must call 50 to win a pot that will be 200 with your call in it: 50 ÷ 200 = <b>25%</b>. If you win more often than one time in four, calling makes money over time. If not, fold.</p>
+    <div class="table-wrap"><table><thead><tr><th>Opponent bets</th><th>You need to win at least</th></tr></thead><tbody>
+      <tr><td>One third of the pot</td><td>20%</td></tr>
+      <tr><td>Half the pot</td><td>25%</td></tr>
+      <tr><td>Two thirds of the pot</td><td>28.6%</td></tr>
+      <tr><td>The whole pot</td><td>33.3%</td></tr>
+      <tr><td>Twice the pot</td><td>40%</td></tr>
+    </tbody></table></div>
+
+    <h2>Put the two together</h2>
+    <p>On the turn you hold a flush draw: nine outs, about 18%. Your opponent bets half the pot, so you need 25%. The price is not right and a fold is correct, unless you expect to win a good deal more on the river when the flush comes in. Those future winnings are called <b>implied odds</b>.</p>
+    <p>Change one thing: you also have an open-ended straight draw, 15 outs, about 30%. Now the same bet is a clear call.</p>
+
+    <h2>Before the flop: the common match-ups</h2>
+    <div class="table-wrap"><table><thead><tr><th>All in before the flop</th><th>Example</th><th>Roughly</th></tr></thead><tbody>
+      <tr><td>Higher pair against lower pair</td><td>K-K against 9-9</td><td>80% to 20%</td></tr>
+      <tr><td>Pair against two higher cards</td><td>Q-Q against A-K</td><td>55% to 45%</td></tr>
+      <tr><td>Pair against one higher card</td><td>J-J against A-9</td><td>70% to 30%</td></tr>
+      <tr><td>Same top card, better kicker</td><td>A-K against A-Q</td><td>70% to 30%</td></tr>
+      <tr><td>Two higher cards against two lower</td><td>A-K against 8-7</td><td>60% to 40%</td></tr>
+    </tbody></table></div>
+
+    <h2>Let the game do the sums while you learn</h2>
+    <p><a href="/games/lucky-poker/">Lucky Poker</a> shows your chance of winning as each card is dealt, so you can guess first and check yourself. When players are all in, a scoreboard shows everyone's share. After a session against AI opponents, the coach report lists the calls and folds where the price was wrong, with both numbers side by side: the chance you had and the chance you needed.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq"><details class="qa"><summary>What are outs in poker?</summary><p>Outs are the cards still in the deck that would turn your hand into the likely winner. A flush draw has nine outs, an open-ended straight draw has eight and an inside straight draw has four.</p></details><details class="qa"><summary>What is the rule of 2 and 4?</summary><p>Multiply your outs by 4 on the flop, when two cards are still to come, and by 2 on the turn, when one card is to come. The result is close to your percentage chance of hitting.</p></details><details class="qa"><summary>How do I calculate pot odds?</summary><p>Divide the amount you have to call by the size of the pot after your call. If the pot is 100 and the bet is 50, you call 50 into a final pot of 200, so you need to win at least 25% of the time.</p></details><details class="qa"><summary>How often does a flush draw come in?</summary><p>With nine outs, about 19.6% of the time on the next card and about 35% by the river if you see both the turn and the river.</p></details><details class="qa"><summary>What are implied odds?</summary><p>Implied odds are the extra chips you expect to win on later streets when your draw comes in. They can justify a call that the pot odds alone do not.</p></details></div><aside class="cta-band"><div><p class="kicker">Practise it</p><h3>Watch your win probability change card by card at a 3D table.</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/" target="_blank" rel="noopener" aria-label="Play Lucky Poker free in your browser">Play</a></aside><h2>Keep reading</h2><div class="linkcards"><a class="linkcard" href="/guides/poker-starting-hands/"><b>Texas Hold'em starting hands</b><span>Which hands to play from which seat: a simple chart for beginners.</span></a><a class="linkcard" href="/guides/texas-holdem-hand-rankings/"><b>Texas Hold'em hand rankings</b><span>Every hand from royal flush to high card, with examples and odds.</span></a><a class="linkcard" href="/guides/learn-poker-with-ai-coach/"><b>Learn poker with an AI coach</b><span>A practice routine, and how to read a coach report.</span></a><a class="linkcard" href="/games/lucky-poker/"><b>Lucky Poker: Hold'em Practice</b><span>Our free 3D Texas Hold'em game with lessons and an AI coach. Playable now.</span></a></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/about/">About</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </div>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+</body>
+</html>

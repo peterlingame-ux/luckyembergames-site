@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://luckyembergames.com/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://luckyembergames.com/games/lucky-poker/</loc><lastmod>2026-12-03</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://luckyembergames.com/</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://luckyembergames.com/"/><xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/"/></url>
+  <url><loc>https://luckyembergames.com/zh/</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://luckyembergames.com/"/><xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/"/></url>
+  <url><loc>https://luckyembergames.com/zh/texas-holdem-rules/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://luckyembergames.com/zh/safe-fair-poker/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://luckyembergames.com/games/lucky-poker/</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://luckyembergames.com/games/lucky-poker/"/><xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/lucky-poker/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/games/lucky-poker/"/></url>
+  <url><loc>https://luckyembergames.com/zh/lucky-poker/</loc><lastmod>2026-12-06</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://luckyembergames.com/games/lucky-poker/"/><xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/lucky-poker/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/games/lucky-poker/"/></url>
   <url><loc>https://luckyembergames.com/games/mistvale/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://luckyembergames.com/games/shanhai-beast-tamer/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://luckyembergames.com/games/crypto-bar/</loc><lastmod>2026-12-03</lastmod></url>
@@ -10,7 +14,12 @@
   <url><loc>https://luckyembergames.com/guides/short-deck-holdem-rules/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://luckyembergames.com/guides/shanhaijing-mythical-beasts/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://luckyembergames.com/guides/what-is-xianxia/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://luckyembergames.com/guides/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://luckyembergames.com/guides/play-poker-with-friends-online/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://luckyembergames.com/guides/poker-odds-outs-pot-odds/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://luckyembergames.com/guides/learn-poker-with-ai-coach/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://luckyembergames.com/guides/is-online-poker-rigged/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://luckyembergames.com/guides/poker-starting-hands/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://luckyembergames.com/guides/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://luckyembergames.com/about/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://luckyembergames.com/support.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://luckyembergames.com/privacy.html</loc><lastmod>2026-12-03</lastmod></url>

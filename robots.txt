@@ -20,5 +20,31 @@ User-agent: Applebot-Extended
 Allow: /
 User-agent: Bingbot
 Allow: /
+User-agent: Baiduspider
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: Sogou web spider
+Allow: /
+User-agent: 360Spider
+Allow: /
+User-agent: YisouSpider
+Allow: /
+User-agent: PetalBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
 
 Sitemap: https://luckyembergames.com/sitemap.xml

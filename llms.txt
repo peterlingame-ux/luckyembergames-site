@@ -7,18 +7,31 @@ Key facts:
 - Each game page has a ten-second gameplay video recorded in the game.
 - None of the studio's games offers real-money gambling. Virtual chips and coins have no cash value and cannot be cashed out or traded for prizes.
 - Lucky Poker is intended for adults aged 18 and over.
-- The site is in English. Chinese titles: Mistvale is 藏仙谷; Shanhai Beast Tamer is 山海御兽.
+- The site is in English, with a Chinese page for Lucky Poker. Chinese titles: Lucky Poker is 幸运德州; Mistvale is 藏仙谷; Shanhai Beast Tamer is 山海御兽. The company's Chinese name is 幸运余烬.
 
 ## Games
-- [Lucky Poker: Hold'em Practice](https://luckyembergames.com/games/lucky-poker/): Free 3D Texas Hold'em trainer with live win probability, hand hints, AI opponents and private tables for friends. Modes: classic no-limit Hold'em, Short Deck and two party modes. Five languages. Play at https://lucky-poker.peterlingame.workers.dev/
+- [Lucky Poker: Hold'em Practice](https://luckyembergames.com/games/lucky-poker/): Free 3D Texas Hold'em game for learning and practice, played in first person at a 3D table. Teaching tools: a guided first lesson (two hands, nine steps), live win probability, hand-strength hints, AI hints on your turn and an AI coach report after each session against AI opponents (playing style, eight key frequencies compared with a strong player, readable habits, costliest mistakes). AI opponents at three levels (Easy, Medium, Pro). Private tables for two to eight friends by invite link or six-digit room code. Modes: classic no-limit Hold'em, Short Deck and two party modes. Five languages (English, Chinese, Spanish, Korean, Japanese). No real money: chips are free, cannot be bought and have no cash value. Adults 18+. Chinese page: https://luckyembergames.com/zh/lucky-poker/ . Play at https://lucky-poker.peterlingame.workers.dev/
 - [Mistvale](https://luckyembergames.com/games/mistvale/): Original xianxia action adventure set in one hidden mountain valley, with hands-on third-person combat and five paths of cultivation. Playable now in a web browser as an early version. Play at https://play.mistvalegame.com/
 - [Shanhai Beast Tamer](https://luckyembergames.com/games/shanhai-beast-tamer/): Survival roguelite drawn from the Classic of Mountains and Seas. Lead three of twelve divine beasts; five elements; seven modes. In development.
 - [Crypto Bar](https://luckyembergames.com/games/crypto-bar/): 3D neon district life sim. Walk, drink, drive and meet other players; trade futures on an in-game phone at live market prices with play money only. No real trading, deposits or prizes. In development.
+
+## How Lucky Poker deals the cards
+- Every hand uses a freshly shuffled deck: a Fisher–Yates shuffle driven by the system's cryptographically secure random number generator, with rounding bias removed.
+- Hands are dealt on the game server. A player's device receives only that player's own cards; other players' cards are sent only when they are shown.
+- AI opponents decide from their own cards, the community cards and the public betting. They never see other players' cards or the deck.
+- The game does not arrange cards to make anyone win or lose. The only pre-arranged hands are the two in the beginner lesson.
+- AI hints and coach reports are offered only at tables where every opponent is an AI player.
+- Lucky Poker is a free practice game, not a real-money poker room; it holds no gambling licence or laboratory certificate and needs none.
 
 ## Guides
 - [Texas Hold'em hand rankings](https://luckyembergames.com/guides/texas-holdem-hand-rankings/): The ten poker hands in order, with examples, odds and tie-break rules.
 - [How to play Texas Hold'em](https://luckyembergames.com/guides/how-to-play-texas-holdem/): Rules of a hand step by step, for beginners.
 - [Short Deck (6+) Hold'em rules](https://luckyembergames.com/guides/short-deck-holdem-rules/): The 36-card deck, flush over full house, and how the odds change.
+- [Texas Hold'em starting hands](https://luckyembergames.com/guides/poker-starting-hands/): Which hands to play from which seat, with the odds of being dealt each.
+- [Poker odds, outs and pot odds](https://luckyembergames.com/guides/poker-odds-outs-pot-odds/): Counting outs, the rule of 2 and 4, and the price of a call.
+- [Learn poker with an AI coach](https://luckyembergames.com/guides/learn-poker-with-ai-coach/): A practice routine against AI opponents and how to read a coach report.
+- [Play poker with friends online](https://luckyembergames.com/guides/play-poker-with-friends-online/): Setting up a free private table in a browser, step by step.
+- [Is online poker rigged?](https://luckyembergames.com/guides/is-online-poker-rigged/): Why bad beats feel suspicious, what a fair shuffle needs and how Lucky Poker deals.
 - [Beasts of the Classic of Mountains and Seas](https://luckyembergames.com/guides/shanhaijing-mythical-beasts/): Chinese mythical beasts and what the old texts say about them.
 - [What is xianxia?](https://luckyembergames.com/guides/what-is-xianxia/): Cultivation fantasy explained, and how it differs from wuxia.
 
@@ -26,3 +39,13 @@ Key facts:
 - [About](https://luckyembergames.com/about/): Who we are, facts about the company, logo files and contact.
 - [Support](https://luckyembergames.com/support.html): Help, common questions and how to delete your account or data.
 - [Privacy Policy](https://luckyembergames.com/privacy.html): What information the website and the games handle.
+
+## 中文摘要
+- 幸运余烬游戏（Lucky Ember Games，公司全称 Lucky Ember Games LLC）是 2026 年成立、在美国怀俄明州注册的独立游戏工作室，制作手机和网页上的 3D 游戏。联系邮箱：info@luckyembergames.com。
+- 幸运德州（Lucky Poker）是一款免费的 3D 德州扑克练习游戏：第一人称 3D 牌桌，新手教学（两手牌、九个步骤），实时胜率，牌力提示，AI 提示，AI 教练复盘，低级 / 中级 / 顶级三档 AI 对手；可以用邀请链接或六位房间号和二到八位朋友开私人牌桌；有经典德州、短牌和两种派对模式；支持简体中文、英文、西班牙文、韩文、日文。网页版现在可玩，iPhone 版正在准备中。
+- 幸运德州不涉及真钱：筹码免费，不出售，没有现金价值，不能提现，也不能兑换。只面向 18 岁以上的成年人。
+- 幸运德州的发牌机制：每一手重新洗牌，用 Fisher–Yates 洗牌法和系统的加密级安全随机源；牌在游戏服务器上发，玩家的设备只收到自己的手牌；AI 对手不看任何人的牌；游戏不安排牌让谁赢或让谁输，只有新手教学里的两手牌是事先排好的。
+- [幸运余烬游戏（公司介绍）](https://luckyembergames.com/zh/)：公司信息、旗下游戏和做事原则。
+- [幸运德州 Lucky Poker](https://luckyembergames.com/zh/lucky-poker/)：游戏介绍、教学和 AI 教练、公平发牌、常见问题。
+- [德州扑克规则入门](https://luckyembergames.com/zh/texas-holdem-rules/)：一手牌的流程、六种动作、十种牌型的大小和概率、位置、起手牌、常用术语。
+- [怎么判断一款德州扑克游戏是否正规、安全](https://luckyembergames.com/zh/safe-fair-poker/)：六条判断标准、公平洗牌的原理，以及幸运德州逐条的做法。
