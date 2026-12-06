@@ -1,0 +1,392 @@
+// Lucky Ember Games：官网上的三个扑克小工具——胜率计算器、底池赔率计算器、盲注计时器。
+// 没有依赖。页面上放一个 <div class="tool" data-tool="odds|potodds|timer"></div>，这里把界面画进去。
+// 界面文字跟着 <html lang> 走：zh 开头显示中文，其余显示英文。
+(() => {
+  'use strict';
+  const zh = /^zh/i.test(document.documentElement.lang || '');
+  const T = (en, cn) => (zh ? cn : en);
+  const h = (tag, props, kids) => {
+    const e = document.createElement(tag);
+    for (const k in props || {}) {
+      const v = props[k];
+      if (v == null || v === false) continue;
+      if (k === 'class') e.className = v;
+      else if (k === 'text') e.textContent = v;
+      else if (k.slice(0, 2) === 'on') e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v === true ? '' : v);
+    }
+    for (const c of [].concat(kids == null ? [] : kids)) if (c != null) e.append(c);
+    return e;
+  };
+  const num = (n) => Math.round(n).toLocaleString('en-US');
+  const pct = (x, d = 1) => (x * 100).toFixed(d) + '%';
+
+  // <core> 牌和牌力：一张牌是 0-51 的整数，点数 = c >> 2（0 是 2，12 是 A），花色 = c & 3（♠♥♦♣）
+  const RL = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K', 'A'];
+  const SU = ['♠', '♥', '♦', '♣'];
+  const cardText = (c) => RL[c >> 2] + SU[c & 3];
+  const _rc = new Int8Array(13), _sc = new Int8Array(4), _sm = new Int32Array(4);
+  const score = (cat, a, b, c, d, e) => ((((cat * 13 + a) * 13 + b) * 13 + c) * 13 + d) * 13 + e;
+  const CAT_BASE = 13 ** 5;
+  function straightHigh(m) {
+    for (let x = 12; x >= 4; x--) if (((m >> (x - 4)) & 31) === 31) return x;
+    if ((m & 0x100f) === 0x100f) return 3; // A-2-3-4-5
+    return -1;
+  }
+  // 5 到 7 张牌里最大的五张，返回可以直接比大小的整数
+  function evaluate(cards) {
+    _rc.fill(0); _sc.fill(0); _sm.fill(0);
+    let mask = 0;
+    for (let i = 0; i < cards.length; i++) {
+      const c = cards[i], r = c >> 2, s = c & 3;
+      _rc[r]++; _sc[s]++; _sm[s] |= 1 << r; mask |= 1 << r;
+    }
+    let fs = -1;
+    for (let s = 0; s < 4; s++) if (_sc[s] >= 5) fs = s;
+    if (fs >= 0) {
+      const sh = straightHigh(_sm[fs]);
+      if (sh >= 0) return score(8, sh, 0, 0, 0, 0);
+    }
+    let quad = -1, t1 = -1, t2 = -1, p1 = -1, p2 = -1;
+    for (let r = 12; r >= 0; r--) {
+      const n = _rc[r];
+      if (n === 4) { if (quad < 0) quad = r; }
+      else if (n === 3) { if (t1 < 0) t1 = r; else if (t2 < 0) t2 = r; }
+      else if (n === 2) { if (p1 < 0) p1 = r; else if (p2 < 0) p2 = r; }
+    }
+    if (quad >= 0) {
+      let k = 0;
+      for (let r = 12; r >= 0; r--) if (r !== quad && _rc[r] > 0) { k = r; break; }
+      return score(7, quad, k, 0, 0, 0);
+    }
+    if (t1 >= 0 && (t2 >= 0 || p1 >= 0)) return score(6, t1, Math.max(t2, p1), 0, 0, 0);
+    if (fs >= 0) {
+      const k = [];
+      for (let r = 12; r >= 0 && k.length < 5; r--) if (_sm[fs] & (1 << r)) k.push(r);
+      return score(5, k[0], k[1], k[2], k[3], k[4]);
+    }
+    const kick = (n, ex1, ex2) => {
+      const k = [];
+      for (let r = 12; r >= 0 && k.length < n; r--) if (_rc[r] > 0 && r !== ex1 && r !== ex2) k.push(r);
+      while (k.length < 5) k.push(0);
+      return k;
+    };
+    const sh = straightHigh(mask);
+    if (sh >= 0) return score(4, sh, 0, 0, 0, 0);
+    if (t1 >= 0) { const k = kick(2, t1, -1); return score(3, t1, k[0], k[1], 0, 0); }
+    if (p1 >= 0 && p2 >= 0) { const k = kick(1, p1, p2); return score(2, p1, p2, k[0], 0, 0); }
+    if (p1 >= 0) { const k = kick(3, p1, -1); return score(1, p1, k[0], k[1], k[2], 0); }
+    const k = kick(5, -1, -1);
+    return score(0, k[0], k[1], k[2], k[3], k[4]);
+  }
+  // 胜率：players 是每人两张牌（-1 = 不知道，按随机牌算），board 是五张公共牌（-1 = 还没发）。
+  // 不知道的牌不超过两张时把所有可能数一遍（精确）；否则随机发 iters 次。
+  // onStep(结果, 是否算完) 会被调用多次；返回一个取消函数。
+  function equityJob(players, board, iters, onStep, chunk) {
+    const n = players.length;
+    const used = new Uint8Array(52);
+    const hands = players.map((p) => p.slice());
+    const bd = board.slice();
+    const slots = [];
+    hands.forEach((p, i) => p.forEach((c, j) => { if (c >= 0) used[c] = 1; else slots.push([i, j]); }));
+    bd.forEach((c, i) => { if (c >= 0) used[c] = 1; else slots.push([-1, i]); });
+    const deck = [];
+    for (let c = 0; c < 52; c++) if (!used[c]) deck.push(c);
+    const need = slots.length;
+    const win = new Float64Array(n), tie = new Float64Array(n), eq = new Float64Array(n);
+    const sc = new Array(n), seven = [0, 0, 0, 0, 0, 0, 0];
+    let total = 0, dead = false;
+    const put = (k, c) => { const s = slots[k]; if (s[0] < 0) bd[s[1]] = c; else hands[s[0]][s[1]] = c; };
+    const tally = () => {
+      let best = -1, cnt = 0;
+      for (let k = 0; k < 5; k++) seven[2 + k] = bd[k];
+      for (let p = 0; p < n; p++) {
+        seven[0] = hands[p][0]; seven[1] = hands[p][1];
+        const s = evaluate(seven); sc[p] = s;
+        if (s > best) { best = s; cnt = 1; } else if (s === best) cnt++;
+      }
+      for (let p = 0; p < n; p++) if (sc[p] === best) { if (cnt === 1) win[p]++; else tie[p]++; eq[p] += 1 / cnt; }
+      total++;
+    };
+    const out = (exact, done) => onStep({ win: Array.from(win, (x) => x / total), tie: Array.from(tie, (x) => x / total), eq: Array.from(eq, (x) => x / total), total, exact }, done);
+    if (need <= 2) {
+      if (need === 0) tally();
+      else if (need === 1) for (let i = 0; i < deck.length; i++) { put(0, deck[i]); tally(); }
+      else {
+        // 两张未知的牌属于同一处（都是公共牌，或同一个人的两张手牌）时先后顺序无所谓，只数一遍
+        const same = slots[0][0] === slots[1][0];
+        for (let i = 0; i < deck.length; i++) for (let j = same ? i + 1 : 0; j < deck.length; j++) { if (i === j) continue; put(0, deck[i]); put(1, deck[j]); tally(); }
+      }
+      out(true, true);
+      return () => {};
+    }
+    const CH = chunk || 4000;
+    const step = () => {
+      if (dead) return;
+      const m = Math.min(CH, iters - total);
+      for (let it = 0; it < m; it++) {
+        for (let i = 0; i < need; i++) {
+          const j = i + Math.floor(Math.random() * (deck.length - i));
+          const t = deck[i]; deck[i] = deck[j]; deck[j] = t;
+          put(i, deck[i]);
+        }
+        tally();
+      }
+      const done = total >= iters;
+      out(false, done);
+      if (!done) (typeof setTimeout === 'function' ? setTimeout : (f) => f())(step, 0);
+    };
+    step();
+    return () => { dead = true; };
+  }
+  // 补牌概率：outs 张补牌，way = 'both'（翻牌后看两张）、'turn'（翻牌后只看一张）、'river'（转牌后看最后一张）
+  function hitChance(outs, way) {
+    if (way === 'turn') return outs / 47;
+    if (way === 'river') return outs / 46;
+    return 1 - ((47 - outs) / 47) * ((46 - outs) / 46);
+  }
+  // </core>
+
+  const CAT = [T('High card', '高牌'), T('One pair', '一对'), T('Two pair', '两对'), T('Three of a kind', '三条'), T('Straight', '顺子'), T('Flush', '同花'), T('Full house', '葫芦'), T('Four of a kind', '四条'), T('Straight flush', '同花顺')];
+  const catName = (sc) => { const c = Math.floor(sc / CAT_BASE); return c === 8 && Math.floor(sc / 13 ** 4) % 13 === 12 ? T('Royal flush', '皇家同花顺') : CAT[c]; };
+
+  // ---------------------------------------------------------------- 胜率计算器
+  function oddsTool(root) {
+    const MAXP = 6, ITERS = 60000;
+    const st = { players: [[-1, -1], [-1, -1]], board: [-1, -1, -1, -1, -1], on: 'p0-0' };
+    let cancel = () => {};
+    const rows = h('div', { class: 't-rows' });
+    const boardRow = h('div', { class: 't-row t-board' });
+    const picker = h('div', { class: 't-picker', role: 'group', 'aria-label': T('Choose a card', '选一张牌') });
+    const status = h('p', { class: 't-status', 'aria-live': 'polite' });
+    const addBtn = h('button', { class: 't-btn', type: 'button', text: T('Add a player', '加一位玩家'), onclick: () => { if (st.players.length < MAXP) { st.players.push([-1, -1]); st.on = 'p' + (st.players.length - 1) + '-0'; draw(); } } });
+    const clearBtn = h('button', { class: 't-btn', type: 'button', text: T('Clear all', '全部清空'), onclick: () => { st.players = [[-1, -1], [-1, -1]]; st.board = [-1, -1, -1, -1, -1]; st.on = 'p0-0'; draw(); } });
+    root.append(rows, boardRow, h('div', { class: 't-ctrl l' }, [addBtn, clearBtn]), picker, status);
+
+    const order = () => { const o = []; st.players.forEach((p, i) => o.push('p' + i + '-0', 'p' + i + '-1')); for (let k = 0; k < 5; k++) o.push('b' + k); return o; };
+    const get = (id) => (id[0] === 'b' ? st.board[+id.slice(1)] : st.players[+id.slice(1, id.indexOf('-'))][+id.slice(-1)]);
+    const set = (id, c) => { if (id[0] === 'b') st.board[+id.slice(1)] = c; else st.players[+id.slice(1, id.indexOf('-'))][+id.slice(-1)] = c; };
+    const slotBtn = (id, label) => {
+      const c = get(id);
+      return h('button', {
+        class: 't-slot' + (c >= 0 ? ' f' + ((c & 3) === 1 || (c & 3) === 2 ? ' r' : '') : '') + (st.on === id ? ' on' : ''), type: 'button',
+        'aria-label': label + (c >= 0 ? ': ' + cardText(c) + T(' (tap to remove)', '（点一下拿掉）') : T(': empty', '：空')),
+        text: c >= 0 ? cardText(c) : '+',
+        onclick: () => { if (get(id) >= 0) set(id, -1); st.on = id; draw(); },
+      });
+    };
+    const resEls = [];
+    function draw() {
+      rows.textContent = ''; resEls.length = 0;
+      st.players.forEach((p, i) => {
+        const name = i === 0 ? T('You', '你') : T('Player ', '玩家 ') + (i + 1);
+        const res = { pct: h('span', { class: 't-pct', text: '–' }), sub: h('span', { class: 't-sub' }), bar: h('i') };
+        resEls.push(res);
+        rows.append(h('div', { class: 't-row' }, [
+          h('span', { class: 't-name', text: name }),
+          h('span', { class: 't-slots' }, [slotBtn('p' + i + '-0', name + T(', card 1', '的第一张牌')), slotBtn('p' + i + '-1', name + T(', card 2', '的第二张牌'))]),
+          h('span', { class: 't-res' }, [h('span', { class: 't-line' }, [res.pct, res.sub]), h('span', { class: 't-bar' }, res.bar)]),
+          i >= 2 ? h('button', { class: 't-x', type: 'button', 'aria-label': T('Remove ', '去掉') + name, text: '×', onclick: () => { st.players.splice(i, 1); st.on = 'p0-0'; draw(); } }) : null,
+        ]));
+      });
+      boardRow.textContent = '';
+      const names = [T('Flop 1', '翻牌 1'), T('Flop 2', '翻牌 2'), T('Flop 3', '翻牌 3'), T('Turn', '转牌'), T('River', '河牌')];
+      boardRow.append(h('span', { class: 't-name', text: T('Board', '公共牌') }), h('span', { class: 't-slots' }, names.map((nm, k) => slotBtn('b' + k, nm))));
+      addBtn.disabled = st.players.length >= MAXP;
+      const used = new Set([...st.players.flat(), ...st.board].filter((c) => c >= 0));
+      picker.textContent = '';
+      for (const s of [0, 1, 2, 3]) {
+        const line = h('div', { class: 't-suit' });
+        for (let r = 12; r >= 0; r--) {
+          const c = (r << 2) | s;
+          line.append(h('button', { class: 't-card' + (s === 1 || s === 2 ? ' r' : ''), type: 'button', disabled: used.has(c), 'aria-label': cardText(c), text: cardText(c), onclick: () => pick(c) }));
+        }
+        picker.append(line);
+      }
+      calc();
+    }
+    function pick(c) {
+      if (!st.on || get(st.on) >= 0) st.on = order().find((id) => get(id) < 0) || '';
+      if (!st.on) return;
+      set(st.on, c);
+      const o = order(), at = o.indexOf(st.on);
+      st.on = o.slice(at + 1).concat(o.slice(0, at)).find((id) => get(id) < 0) || '';
+      draw();
+    }
+    function calc() {
+      cancel();
+      const me = st.players[0];
+      const nb = st.board.filter((c) => c >= 0).length;
+      if (me[0] < 0 || me[1] < 0) {
+        resEls.forEach((r) => { r.pct.textContent = '–'; r.sub.textContent = ''; r.bar.style.width = '0'; });
+        status.textContent = T('Pick your two cards to start. Leave another player empty to play a random hand.', '先选你的两张手牌。别的玩家不选牌，就按随机手牌算。');
+        return;
+      }
+      if (nb === 1 || nb === 2) { status.textContent = T('The flop is three cards: pick three board cards, or none.', '翻牌是三张：公共牌要么不选，要么至少选三张。'); resEls.forEach((r) => { r.pct.textContent = '–'; r.sub.textContent = ''; r.bar.style.width = '0'; }); return; }
+      cancel = equityJob(st.players, st.board, ITERS, (r, done) => {
+        st.players.forEach((p, i) => {
+          const el = resEls[i];
+          el.pct.textContent = pct(r.eq[i]);
+          let sub = T('win ', '赢 ') + pct(r.win[i]) + T(' · tie ', ' · 平 ') + pct(r.tie[i]);
+          if (nb >= 3 && p[0] >= 0 && p[1] >= 0) sub += ' · ' + catName(evaluate(p.concat(st.board.filter((c) => c >= 0))));
+          else if (p[0] < 0 && p[1] < 0) sub += ' · ' + T('random hand', '随机手牌');
+          el.sub.textContent = sub;
+          el.bar.style.width = (r.eq[i] * 100).toFixed(1) + '%';
+        });
+        status.textContent = r.exact
+          ? T('Exact: every possible outcome counted (' + num(r.total) + ').', '精确结果：把所有可能都数了一遍（' + num(r.total) + ' 种）。')
+          : done ? T('Simulated ' + num(r.total) + ' random deals. Accurate to about ±0.4 points.', '随机发了 ' + num(r.total) + ' 次牌，误差大约 ±0.4 个百分点。')
+            : T('Simulating… ', '正在模拟…… ') + num(r.total);
+      });
+    }
+    draw();
+  }
+
+  // ---------------------------------------------------------------- 底池赔率计算器
+  function potTool(root) {
+    const DRAWS = [
+      [9, T('Flush draw', '同花听牌')], [8, T('Open-ended straight draw', '两头顺子听牌')], [4, T('Gutshot straight draw', '卡顺听牌')],
+      [6, T('Two overcards', '两张高牌')], [15, T('Flush draw + open-ended straight draw', '同花听牌 + 两头顺')], [12, T('Flush draw + gutshot', '同花听牌 + 卡顺')],
+      [7, T('Set, to a full house or better', '暗三条，听葫芦或四条')], [5, T('One pair, to two pair or trips', '一对，听两对或三条')], [-1, T('Other: enter the outs', '其他：自己填补牌数')],
+    ];
+    const field = (label, input) => h('div', { class: 't-field' }, [h('label', { for: input.id, text: label }), input]);
+    const pot = h('input', { id: 'po-pot', type: 'number', inputmode: 'numeric', min: '0', step: '1', value: '150' });
+    const call = h('input', { id: 'po-call', type: 'number', inputmode: 'numeric', min: '0', step: '1', value: '50' });
+    const draw = h('select', { id: 'po-draw' }, DRAWS.map(([o, name]) => h('option', { value: String(o), text: o > 0 ? name + T(' (' + o + ' outs)', '（' + o + ' 张补牌）') : name })));
+    const outs = h('input', { id: 'po-outs', type: 'number', inputmode: 'numeric', min: '1', max: '21', step: '1', value: '9' });
+    const way = h('select', { id: 'po-way' }, [
+      h('option', { value: 'both', text: T('On the flop, seeing both the turn and river', '在翻牌圈，能看到转牌和河牌两张') }),
+      h('option', { value: 'turn', text: T('On the flop, next card only', '在翻牌圈，只看下一张') }),
+      h('option', { value: 'river', text: T('On the turn, one card to come', '在转牌圈，还剩河牌一张') }),
+    ]);
+    const o1 = h('dd'), o2 = h('dd'), o3 = h('dd'), o3s = h('span', { class: 't-sub' });
+    const verdict = h('p', { class: 't-verdict', 'aria-live': 'polite' });
+    root.append(
+      h('div', { class: 't-grid' }, [field(T('Pot now, including the bet you face', '现在的底池（含对手这一注）'), pot), field(T('Amount you have to call', '你要跟的筹码'), call)]),
+      h('div', { class: 't-grid' }, [field(T('Your draw', '你在听什么牌'), draw), field(T('Outs', '补牌数'), outs)]),
+      field(T('Cards to come', '还能看几张牌'), way),
+      h('dl', { class: 't-out' }, [
+        h('div', {}, [h('dt', { text: T('Pot odds', '底池赔率') }), o1]),
+        h('div', {}, [h('dt', { text: T('Equity you need', '至少需要的胜率') }), o2]),
+        h('div', {}, [h('dt', { text: T('Chance to hit', '中牌的概率') }), o3, o3s]),
+      ]),
+      verdict,
+    );
+    const run = () => {
+      if (+draw.value > 0) outs.value = draw.value;
+      outs.disabled = +draw.value > 0;
+      const P = Math.max(0, +pot.value || 0), C = Math.max(0, +call.value || 0), O = Math.min(21, Math.max(0, Math.round(+outs.value || 0)));
+      if (!(C > 0) || !(P > 0)) { o1.textContent = o2.textContent = '–'; o3.textContent = '–'; o3s.textContent = ''; verdict.className = 't-verdict'; verdict.textContent = T('Enter the pot and the amount to call.', '填上底池和要跟的筹码。'); return; }
+      const need = C / (P + C), ratio = P / C, hit = hitChance(O, way.value);
+      o1.textContent = (Math.round(ratio * 10) / 10).toString().replace(/\.0$/, '') + T(' to 1', ' : 1');
+      o2.textContent = pct(need);
+      o3.textContent = O > 0 ? pct(hit) : '–';
+      o3s.textContent = O > 0 ? T('rule of ' + (way.value === 'both' ? 4 : 2) + ': about ' + O * (way.value === 'both' ? 4 : 2) + '%', '二四法则估算（补牌数 × ' + (way.value === 'both' ? 4 : 2) + '）：约 ' + O * (way.value === 'both' ? 4 : 2) + '%') : '';
+      if (!(O > 0)) { verdict.className = 't-verdict'; verdict.textContent = T('You need to win more than ' + pct(need) + ' of the time for a call to pay.', '胜率要超过 ' + pct(need) + '，跟注才划算。'); return; }
+      const ok = hit >= need;
+      verdict.className = 't-verdict ' + (ok ? 'ok' : 'no');
+      verdict.textContent = ok
+        ? T('The price is right: you hit ' + pct(hit) + ' of the time and only need ' + pct(need) + '. Calling pays in the long run.', '价钱合适：中牌概率 ' + pct(hit) + '，只需要 ' + pct(need) + '。长期看跟注是赚的。')
+        : T('The price is too high: you hit ' + pct(hit) + ' of the time but need ' + pct(need) + '. Fold, unless you expect to win a lot more when you hit.', '价钱太贵：中牌概率 ' + pct(hit) + '，却需要 ' + pct(need) + '。除非中牌后还能再赢一大笔，否则弃牌。');
+    };
+    for (const e of [pot, call, draw, outs, way]) { e.addEventListener('input', run); e.addEventListener('change', run); }
+    run();
+  }
+
+  // ---------------------------------------------------------------- 盲注计时器
+  function timerTool(root) {
+    const SETS = {
+      s3000: { name: T('3,000 chips each, blinds from 25 / 50', '每人 3,000 筹码，盲注从 25 / 50 起'), lv: [[25, 50], [50, 100], [75, 150], [100, 200], [150, 300], [200, 400], [300, 600], [400, 800], [500, 1000], [700, 1400], [1000, 2000]] },
+      s1500: { name: T('1,500 chips each, blinds from 10 / 20', '每人 1,500 筹码，盲注从 10 / 20 起'), lv: [[10, 20], [15, 30], [25, 50], [50, 100], [75, 150], [100, 200], [150, 300], [200, 400], [300, 600], [400, 800], [500, 1000]] },
+      s200: { name: T('200 chips each, blinds from 1 / 2', '每人 200 筹码，盲注从 1 / 2 起'), lv: [[1, 2], [2, 4], [3, 6], [4, 8], [6, 12], [8, 16], [10, 20], [15, 30], [20, 40], [30, 60], [50, 100]] },
+    };
+    const KEY = 'le-blinds-timer';
+    let st = { set: 's3000', mins: 15, level: 0, left: 15 * 60, running: false, endAt: 0, sound: true };
+    try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && SETS[s.set]) st = Object.assign(st, s); } catch (e) { /* 存不了就算了 */ }
+    const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { /* ignore */ } };
+    const lv = () => SETS[st.set].lv;
+    const bl = (i) => { const x = lv()[Math.min(i, lv().length - 1)]; return num(x[0]) + ' / ' + num(x[1]); };
+
+    const elLevel = h('p', { class: 't-level' }), elTime = h('p', { class: 't-time', role: 'timer' }), elBlinds = h('p', { class: 't-blinds' }), elNext = h('p', { class: 't-next' });
+    const bGo = h('button', { class: 't-btn pri', type: 'button', onclick: () => (st.running ? pause() : start()) });
+    const bPrev = h('button', { class: 't-btn', type: 'button', text: T('Previous level', '上一级'), onclick: () => jump(-1) });
+    const bNext = h('button', { class: 't-btn', type: 'button', text: T('Next level', '下一级'), onclick: () => jump(1) });
+    const bReset = h('button', { class: 't-btn', type: 'button', text: T('Reset', '重置'), onclick: () => { pause(); st.level = 0; st.left = st.mins * 60; paint(); save(); } });
+    const bSound = h('button', { class: 't-btn', type: 'button', onclick: () => { st.sound = !st.sound; if (st.sound) beep(1); paint(); save(); } });
+    const bFull = h('button', { class: 't-btn', type: 'button', text: T('Full screen', '全屏'), onclick: () => { if (document.fullscreenElement) document.exitFullscreen(); else if (root.requestFullscreen) root.requestFullscreen().catch(() => {}); } });
+    const selSet = h('select', { id: 'bt-set' }, Object.keys(SETS).map((k) => h('option', { value: k, text: SETS[k].name })));
+    const selMin = h('select', { id: 'bt-min' }, [5, 8, 10, 12, 15, 20, 30].map((m) => h('option', { value: String(m), text: m + T(' minutes', ' 分钟') })));
+    const tbody = h('tbody');
+    root.append(
+      h('div', { class: 't-clock' }, [elLevel, elTime, elBlinds, elNext]),
+      h('div', { class: 't-ctrl' }, [bGo, bPrev, bNext, bReset, bSound, bFull]),
+      h('div', { class: 't-grid t-set' }, [
+        h('div', { class: 't-field' }, [h('label', { for: 'bt-set', text: T('Blind structure', '盲注结构') }), selSet]),
+        h('div', { class: 't-field' }, [h('label', { for: 'bt-min', text: T('Level length', '每级时长') }), selMin]),
+      ]),
+      h('div', { class: 'table-wrap' }, h('table', { style: 'min-width:0' }, [h('thead', {}, h('tr', {}, [h('th', { text: T('Level', '级别') }), h('th', { text: T('Small blind', '小盲') }), h('th', { text: T('Big blind', '大盲') }), h('th', { text: T('Starts at', '开始于') })])), tbody])),
+    );
+    selSet.value = st.set; selMin.value = String(st.mins);
+    selSet.addEventListener('change', () => { st.set = selSet.value; st.level = Math.min(st.level, lv().length - 1); paint(); save(); });
+    selMin.addEventListener('change', () => { const was = st.running; pause(); st.mins = +selMin.value; st.left = st.mins * 60; if (was) start(); else { paint(); save(); } });
+
+    let ac = null, wake = null, tick = 0, warned = false;
+    function beep(times) {
+      if (!st.sound) return;
+      try {
+        ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+        if (ac.state === 'suspended') ac.resume();
+        for (let i = 0; i < times; i++) {
+          const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + i * 0.32;
+          o.type = 'sine'; o.frequency.value = times > 1 ? 880 : 660;
+          g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.35, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.26);
+          o.connect(g).connect(ac.destination); o.start(t); o.stop(t + 0.28);
+        }
+      } catch (e) { /* 没有声音设备 */ }
+    }
+    const lock = async () => { try { if (navigator.wakeLock && !wake) { wake = await navigator.wakeLock.request('screen'); wake.addEventListener('release', () => { wake = null; }); } } catch (e) { /* 不支持就算了 */ } };
+    const unlock = () => { try { if (wake) wake.release(); } catch (e) { /* ignore */ } wake = null; };
+    function start() { st.running = true; st.endAt = Date.now() + st.left * 1000; warned = st.left <= 60; beep(1); lock(); clearInterval(tick); tick = setInterval(update, 250); paint(); save(); }
+    function pause() { if (st.running) st.left = Math.max(0, Math.round((st.endAt - Date.now()) / 1000)); st.running = false; clearInterval(tick); unlock(); paint(); save(); }
+    function jump(d) { st.level = Math.max(0, Math.min(lv().length - 1, st.level + d)); st.left = st.mins * 60; if (st.running) st.endAt = Date.now() + st.left * 1000; warned = false; paint(); save(); }
+    function update() {
+      if (!st.running) return;
+      let ms = st.endAt - Date.now();
+      // 时间到了就升一级；页面在后台停了很久的话，一次补升好几级
+      while (ms <= 0) {
+        if (st.level >= lv().length - 1) { st.left = 0; st.running = false; clearInterval(tick); unlock(); beep(3); paint(); save(); return; }
+        st.level++; st.endAt += st.mins * 60000; ms = st.endAt - Date.now(); warned = false;
+        if (ms > st.mins * 60000 - 2000) beep(3);
+        save();
+      }
+      st.left = Math.ceil(ms / 1000);
+      if (!warned && st.left <= 60 && st.mins > 1) { warned = true; beep(1); }
+      paint();
+    }
+    function paint() {
+      const m = Math.floor(st.left / 60), s = st.left % 60;
+      elLevel.textContent = T('Level ', '第 ') + (st.level + 1) + T(' of ' + lv().length, ' 级 / 共 ' + lv().length + ' 级');
+      elTime.textContent = String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+      elTime.classList.toggle('warn', st.left <= 60);
+      elBlinds.textContent = T('Blinds ', '盲注 ') + bl(st.level);
+      elNext.textContent = st.level >= lv().length - 1 ? T('Final level', '最后一级') : T('Next: ', '下一级：') + bl(st.level + 1);
+      bGo.textContent = st.running ? T('Pause', '暂停') : st.left < st.mins * 60 || st.level > 0 ? T('Resume', '继续') : T('Start', '开始');
+      bSound.textContent = st.sound ? T('Sound: on', '提示音：开') : T('Sound: off', '提示音：关');
+      bPrev.disabled = st.level === 0; bNext.disabled = st.level >= lv().length - 1;
+      tbody.textContent = '';
+      lv().forEach((x, i) => {
+        const at = i * st.mins;
+        tbody.append(h('tr', { class: i === st.level ? 'cur' : '' }, [h('td', { text: String(i + 1) }), h('td', { text: num(x[0]) }), h('td', { text: num(x[1]) }), h('td', { text: Math.floor(at / 60) + ':' + String(at % 60).padStart(2, '0') })]));
+      });
+      document.title = (st.running ? elTime.textContent + ' · ' + bl(st.level) + ' · ' : '') + baseTitle;
+    }
+    const baseTitle = document.title;
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && st.running) { update(); lock(); } });
+    if (st.running) { if (st.endAt > Date.now() - 6 * 3600 * 1000) { tick = setInterval(update, 250); update(); } else { st.running = false; st.level = 0; st.left = st.mins * 60; } }
+    paint();
+  }
+
+  const TOOLS = { odds: oddsTool, potodds: potTool, timer: timerTool };
+  const boot = () => document.querySelectorAll('.tool[data-tool]').forEach((el) => { const f = TOOLS[el.dataset.tool]; if (f && !el.dataset.ready) { el.dataset.ready = '1'; el.textContent = ''; f(el); } });
+  if (typeof document !== 'undefined') { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot(); }
+})();

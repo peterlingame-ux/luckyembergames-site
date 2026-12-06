@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Poker Odds Calculator: Texas Hold'em Hand vs Hand Equity</title>
+<meta name="description" content="Free Texas Hold'em odds calculator. Pick your cards, your opponents' cards and the board to see each hand's chance of winning. Runs in your browser.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://luckyembergames.com/tools/poker-odds-calculator/">
+<meta property="og:title" content="Poker Odds Calculator: Texas Hold'em Hand vs Hand Equity">
+<meta property="og:description" content="Free Texas Hold'em odds calculator. Pick your cards, your opponents' cards and the board to see each hand's chance of winning. Runs in your browser.">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Poker Odds Calculator: Texas Hold'em Hand vs Hand Equity">
+<meta name="twitter:description" content="Free Texas Hold'em odds calculator. Pick your cards, your opponents' cards and the board to see each hand's chance of winning. Runs in your browser.">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/tools/poker-odds-calculator/">
+<link rel="alternate" hreflang="en" href="https://luckyembergames.com/tools/poker-odds-calculator/">
+<link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/poker-odds-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/tools/poker-odds-calculator/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=24">
+<link rel="stylesheet" href="/css/tools.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://luckyembergames.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://luckyembergames.com/tools/"},{"@type":"ListItem","position":3,"name":"Odds calculator","item":"https://luckyembergames.com/tools/poker-odds-calculator/"}]},{"@type":"WebApplication","name":"Texas Hold'em Odds Calculator","url":"https://luckyembergames.com/tools/poker-odds-calculator/","description":"Free Texas Hold'em odds calculator. Pick your cards, your opponents' cards and the board to see each hand's chance of winning. Runs in your browser.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"en","image":"https://luckyembergames.com/img/og.jpg","datePublished":"2026-12-07","dateModified":"2026-12-07","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Lucky Ember Games","url":"https://luckyembergames.com/"},"publisher":{"@id":"https://luckyembergames.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is equity in poker?","acceptedAnswer":{"@type":"Answer","text":"Equity is your average share of the pot if the hand were played out many times from this point with no more betting. It is your chance of winning plus your share of any ties."}},{"@type":"Question","name":"How accurate is this odds calculator?","acceptedAnswer":{"@type":"Answer","text":"With two or fewer unknown cards it counts every possible outcome, so the result is exact. Otherwise it simulates 60,000 random deals, which is accurate to within about 0.4 percentage points."}},{"@type":"Question","name":"What are the odds of pocket aces against pocket kings?","acceptedAnswer":{"@type":"Answer","text":"All in before the flop, pocket aces beat pocket kings about 82% of the time and kings win about 18%. The exact figure shifts slightly with the suits."}},{"@type":"Question","name":"Can I calculate my odds against a random hand?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pick your own two cards and leave the other player's cards empty. An empty hand is dealt at random in every simulated deal."}},{"@type":"Question","name":"How many players can I compare?","acceptedAnswer":{"@type":"Answer","text":"Up to six hands at once. Each can be two known cards or a random hand."}},{"@type":"Question","name":"Is the calculator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is free, needs no account and nothing to install, and the cards you enter stay on your device."}}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav scrolled" id="nav">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><a href="/tools/">Tools</a><span aria-current="page">Odds calculator</span></nav><h1>Texas Hold'em odds calculator</h1><p class="lede2">Pick the cards and see how often each hand wins. Leave an opponent's cards empty to play against a random hand. It is free, it runs in your browser and there is nothing to install.</p><p class="byline">By Lucky Ember Games · Updated December 7, 2026</p>
+<div class="tool" data-tool="odds"><noscript><p>This tool needs JavaScript turned on in your browser.</p></noscript></div>
+<h2>How to use the calculator</h2>
+    <ol>
+      <li><b>Pick your two hole cards.</b> Tap a slot, then tap a card. The next empty slot is selected for you.</li>
+      <li><b>Give the other players their cards</b>, or leave them empty. An empty hand counts as a random hand, which is what you face when you know nothing about an opponent.</li>
+      <li><b>Add the board</b> if the hand has reached the flop, the turn or the river. Leave it empty for pre-flop odds.</li>
+      <li><b>Read the result.</b> The large number is each hand's equity. Tap a card you have placed to take it back, and use "Add a player" to compare up to six hands.</li>
+    </ol>
+
+    <h2>What the numbers mean</h2>
+    <ul>
+      <li><b>Win</b> is how often the hand takes the whole pot.</li>
+      <li><b>Tie</b> is how often it shares the pot with at least one other hand.</li>
+      <li><b>Equity</b>, the large figure, is the hand's average share of the pot: its wins plus its share of the ties. With 60% equity you collect, on average, 60% of the chips in the middle when the hand is played out from this point.</li>
+    </ul>
+    <p>Equity tells you how strong a hand is against the cards you entered. Whether a call is right also depends on the price, which is what the <a href="/tools/pot-odds-calculator/">pot odds calculator</a> works out.</p>
+
+    <h2>Common pre-flop match-ups</h2>
+    <p>These are exact figures for two hands that are all in before the flop, with every possible board counted. The numbers move by a point or so with the suits.</p>
+    <div class="table-wrap"><table style="min-width:600px"><thead><tr><th>Match-up</th><th>Example</th><th>Equity</th></tr></thead><tbody><tr><td>Higher pair against lower pair</td><td><span class="hand"><span class="pc">A♠</span><span class="pc r">A♥</span></span> vs <span class="hand"><span class="pc">K♠</span><span class="pc r">K♥</span></span></td><td>82.6% / 17.4%</td></tr><tr><td>Pair against a hand that shares one card</td><td><span class="hand"><span class="pc">K♠</span><span class="pc r">K♦</span></span> vs <span class="hand"><span class="pc r">A♥</span><span class="pc">K♣</span></span></td><td>70.0% / 30.0%</td></tr><tr><td>Same high card, better kicker</td><td><span class="hand"><span class="pc">A♠</span><span class="pc r">K♦</span></span> vs <span class="hand"><span class="pc r">A♥</span><span class="pc">Q♣</span></span></td><td>74.0% / 26.0%</td></tr><tr><td>Two high cards against two lower cards</td><td><span class="hand"><span class="pc">A♠</span><span class="pc r">K♦</span></span> vs <span class="hand"><span class="pc r">7♥</span><span class="pc r">6♥</span></span></td><td>57.7% / 42.3%</td></tr><tr><td>Pair against two higher cards</td><td><span class="hand"><span class="pc">8♠</span><span class="pc r">8♦</span></span> vs <span class="hand"><span class="pc r">A♥</span><span class="pc">K♣</span></span></td><td>55.6% / 44.4%</td></tr><tr><td>Two suited higher cards against a pair</td><td><span class="hand"><span class="pc r">A♥</span><span class="pc r">K♥</span></span> vs <span class="hand"><span class="pc">Q♠</span><span class="pc r">Q♦</span></span></td><td>46.2% / 53.8%</td></tr></tbody></table></div>
+
+    <h2>On the flop: a made hand against a draw</h2>
+    <div class="table-wrap"><table style="min-width:600px"><thead><tr><th>Situation</th><th>Hands and board</th><th>Equity</th></tr></thead><tbody><tr><td>Top pair against a flush draw</td><td><span class="hand"><span class="pc">A♠</span><span class="pc r">K♦</span></span> vs <span class="hand"><span class="pc r">9♥</span><span class="pc r">8♥</span></span> on <span class="hand"><span class="pc r">K♥</span><span class="pc">7♣</span><span class="pc r">2♥</span></span></td><td>60.2% / 39.8%</td></tr><tr><td>Overpair against a flush draw</td><td><span class="hand"><span class="pc">A♠</span><span class="pc r">A♦</span></span> vs <span class="hand"><span class="pc r">J♥</span><span class="pc r">10♥</span></span> on <span class="hand"><span class="pc r">Q♥</span><span class="pc r">7♥</span><span class="pc">2♣</span></span></td><td>61.3% / 38.7%</td></tr><tr><td>Overpair against an open-ended straight draw</td><td><span class="hand"><span class="pc">A♠</span><span class="pc r">A♥</span></span> vs <span class="hand"><span class="pc">J♣</span><span class="pc">10♣</span></span> on <span class="hand"><span class="pc">9♠</span><span class="pc r">8♦</span><span class="pc">2♣</span></span></td><td>63.1% / 36.9%</td></tr><tr><td>The first hand again, after a blank turn</td><td><span class="hand"><span class="pc">A♠</span><span class="pc r">K♦</span></span> vs <span class="hand"><span class="pc r">9♥</span><span class="pc r">8♥</span></span> on <span class="hand"><span class="pc r">K♥</span><span class="pc">7♣</span><span class="pc r">2♥</span><span class="pc">4♠</span></span></td><td>79.5% / 20.5%</td></tr></tbody></table></div>
+    <p>The draw loses about half of its equity when the turn card misses. That is why a draw is worth more with two cards to come, and why the price you are offered matters so much.</p>
+
+    <h2>Against random hands</h2>
+    <p>Leave the other players empty to see how a starting hand does against unknown cards. Every extra opponent takes equity away, even from aces.</p>
+    <div class="table-wrap"><table><thead><tr><th>Your hand</th><th>1 opponent</th><th>2 opponents</th><th>3 opponents</th><th>5 opponents</th></tr></thead><tbody><tr><td><span class="hand"><span class="pc">A♠</span><span class="pc r">A♥</span></span></td><td>85.2%</td><td>73.4%</td><td>63.9%</td><td>49.2%</td></tr><tr><td><span class="hand"><span class="pc r">A♥</span><span class="pc r">K♥</span></span></td><td>67.0%</td><td>50.7%</td><td>41.4%</td><td>31.0%</td></tr><tr><td><span class="hand"><span class="pc">7♠</span><span class="pc r">2♦</span></span></td><td>34.6%</td><td>20.5%</td><td>14.2%</td><td>8.6%</td></tr></tbody></table></div>
+    <p class="note">These figures assume every opponent stays to the showdown with any two cards. Real opponents fold their weak hands, so the hands you actually meet are stronger than random.</p>
+
+    <h2>How the calculator works</h2>
+    <p>When two cards or fewer are unknown, for example two known hands on the flop, the calculator counts every possible outcome and the result is exact. Otherwise it deals the unknown cards at random 60,000 times and counts what happens; that figure is accurate to within about 0.4 percentage points. Hands are ranked by the standard rules: the best five cards out of seven, and equal hands split the pot. The order of hands is in our <a href="/guides/texas-holdem-hand-rankings/">hand rankings guide</a>.</p>
+    <p>Everything is worked out on your own device. The cards you enter are not sent anywhere.</p>
+<h2>Frequently asked questions</h2><div class="faq"><details class="qa"><summary>What is equity in poker?</summary><p>Equity is your average share of the pot if the hand were played out many times from this point with no more betting. It is your chance of winning plus your share of any ties.</p></details><details class="qa"><summary>How accurate is this odds calculator?</summary><p>With two or fewer unknown cards it counts every possible outcome, so the result is exact. Otherwise it simulates 60,000 random deals, which is accurate to within about 0.4 percentage points.</p></details><details class="qa"><summary>What are the odds of pocket aces against pocket kings?</summary><p>All in before the flop, pocket aces beat pocket kings about 82% of the time and kings win about 18%. The exact figure shifts slightly with the suits.</p></details><details class="qa"><summary>Can I calculate my odds against a random hand?</summary><p>Yes. Pick your own two cards and leave the other player's cards empty. An empty hand is dealt at random in every simulated deal.</p></details><details class="qa"><summary>How many players can I compare?</summary><p>Up to six hands at once. Each can be two known cards or a random hand.</p></details><details class="qa"><summary>Is the calculator free?</summary><p>Yes. It is free, needs no account and nothing to install, and the cards you enter stay on your device.</p></details></div><aside class="cta-band"><div><p class="kicker">See your odds while you play</p><h3>In Lucky Poker your win odds are shown at the table when you practise against AI opponents. Free chips, no real money, adults 18+.</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/" target="_blank" rel="noopener" aria-label="Play Lucky Poker free in your browser">Play</a></aside><h2>Keep reading</h2><div class="linkcards"><a class="linkcard" href="/tools/pot-odds-calculator/"><b>Pot odds calculator</b><span>Is the call worth the price? Outs, equity and a verdict.</span></a><a class="linkcard" href="/tools/poker-blinds-timer/"><b>Poker blinds timer</b><span>A free tournament clock for home games.</span></a><a class="linkcard" href="/guides/poker-odds-outs-pot-odds/"><b>Poker odds, outs and pot odds</b><span>Count your outs and turn them into a percentage.</span></a><a class="linkcard" href="/guides/poker-starting-hands/"><b>Texas Hold'em starting hands</b><span>Which hands to play from which seat.</span></a><a class="linkcard" href="/guides/texas-holdem-cheat-sheet/"><b>Texas Hold'em cheat sheet</b><span>Hand ranks, starting hands and odds on one page.</span></a></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Tools</a>
+        <a href="/about/">About</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </div>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+<script src="/js/tools.js?v=1" defer></script>
+</body>
+</html>

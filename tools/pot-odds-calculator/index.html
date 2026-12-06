@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pot Odds Calculator: Should You Call? Outs and Equity</title>
+<meta name="description" content="Free pot odds calculator. Enter the pot and the bet you face to see your pot odds, the equity you need to call and the chance that your draw gets there.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://luckyembergames.com/tools/pot-odds-calculator/">
+<meta property="og:title" content="Pot Odds Calculator: Should You Call? Outs and Equity">
+<meta property="og:description" content="Free pot odds calculator. Enter the pot and the bet you face to see your pot odds, the equity you need to call and the chance that your draw gets there.">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pot Odds Calculator: Should You Call? Outs and Equity">
+<meta name="twitter:description" content="Free pot odds calculator. Enter the pot and the bet you face to see your pot odds, the equity you need to call and the chance that your draw gets there.">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/tools/pot-odds-calculator/">
+<link rel="alternate" hreflang="en" href="https://luckyembergames.com/tools/pot-odds-calculator/">
+<link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/pot-odds-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/tools/pot-odds-calculator/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=24">
+<link rel="stylesheet" href="/css/tools.css?v=1">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://luckyembergames.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://luckyembergames.com/tools/"},{"@type":"ListItem","position":3,"name":"Pot odds calculator","item":"https://luckyembergames.com/tools/pot-odds-calculator/"}]},{"@type":"WebApplication","name":"Pot Odds Calculator","url":"https://luckyembergames.com/tools/pot-odds-calculator/","description":"Free pot odds calculator. Enter the pot and the bet you face to see your pot odds, the equity you need to call and the chance that your draw gets there.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"en","image":"https://luckyembergames.com/img/og.jpg","datePublished":"2026-12-07","dateModified":"2026-12-07","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Lucky Ember Games","url":"https://luckyembergames.com/"},"publisher":{"@id":"https://luckyembergames.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are pot odds?","acceptedAnswer":{"@type":"Answer","text":"Pot odds are the price of a call: the size of the pot compared with the amount you have to put in. If the pot is 150 and you must call 50, you are getting 3 to 1."}},{"@type":"Question","name":"How do you calculate pot odds?","acceptedAnswer":{"@type":"Answer","text":"Divide the amount you must call by the pot after your call. Calling 50 into a pot of 150 gives 50 ÷ 200 = 25%. That is the share of the time you need to win for the call to break even."}},{"@type":"Question","name":"Do I count my opponent’s bet as part of the pot?","acceptedAnswer":{"@type":"Answer","text":"Yes. The pot includes everything already in the middle and the bet you are facing. Your own call is added only in the bottom half of the formula."}},{"@type":"Question","name":"What is the rule of 2 and 4?","acceptedAnswer":{"@type":"Answer","text":"A shortcut for the chance of hitting a draw. Multiply your outs by 2 with one card to come, or by 4 on the flop if you will see both the turn and the river. Nine outs gives about 18% and 36%."}},{"@type":"Question","name":"What are implied odds?","acceptedAnswer":{"@type":"Answer","text":"The extra chips you expect to win on later betting rounds if your draw comes in. They make some calls profitable that the pot odds alone would not."}},{"@type":"Question","name":"Should I use two cards to come or one?","acceptedAnswer":{"@type":"Answer","text":"Use both cards only when you will see the turn and the river for one price, usually because a player is all in. If more betting can follow, compare the odds for the next card only."}}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav scrolled" id="nav">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><a href="/tools/">Tools</a><span aria-current="page">Pot odds calculator</span></nav><h1>Pot odds calculator</h1><p class="lede2">Enter the pot and the bet you are facing. The calculator shows the price you are being offered, the equity you need to break even, and whether your draw comes in often enough to call.</p><p class="byline">By Lucky Ember Games · Updated December 7, 2026</p>
+<div class="tool" data-tool="potodds"><noscript><p>This tool needs JavaScript turned on in your browser.</p></noscript></div>
+<h2>How to use it</h2>
+    <ol>
+      <li><b>Pot now.</b> Count everything in the middle, including the bet your opponent has just made.</li>
+      <li><b>Amount to call.</b> What you must put in to stay in the hand.</li>
+      <li><b>Your draw.</b> Choose it from the list, or choose "Other" and enter your outs: the cards left in the deck that would give you the winning hand.</li>
+      <li><b>Cards to come.</b> Use "both the turn and river" only when you will see both cards for this one price, usually because someone is all in. Otherwise judge one card at a time.</li>
+    </ol>
+
+    <h2>The formula</h2>
+    <p><b>Equity you need = amount to call ÷ (pot now + amount to call).</b></p>
+    <p>The pot holds 100 and your opponent bets 50, so the pot is now 150 and you must call 50. You are risking 50 to win 150, which is pot odds of 3 to 1. The equity you need is 50 ÷ (150 + 50) = 25%. If you will win more than one time in four, calling makes money in the long run; if less, it loses.</p>
+    <div class="table-wrap"><table style="min-width:0"><thead><tr><th>Bet you face</th><th>Pot odds</th><th>Equity you need</th></tr></thead><tbody><tr><td>A quarter of the pot</td><td>5 to 1</td><td>16.7%</td></tr><tr><td>A third of the pot</td><td>4 to 1</td><td>20.0%</td></tr><tr><td>Half the pot</td><td>3 to 1</td><td>25.0%</td></tr><tr><td>Two thirds of the pot</td><td>2.5 to 1</td><td>28.6%</td></tr><tr><td>The whole pot</td><td>2 to 1</td><td>33.3%</td></tr><tr><td>Twice the pot</td><td>1.5 to 1</td><td>40.0%</td></tr></tbody></table></div>
+
+    <h2>How often a draw comes in</h2>
+    <div class="table-wrap"><table><thead><tr><th>Draw</th><th>Outs</th><th>Flop to turn</th><th>Turn to river</th><th>Flop to river</th></tr></thead><tbody><tr><td>Gutshot straight draw</td><td>4</td><td>8.5%</td><td>8.7%</td><td>16.5%</td></tr><tr><td>Open-ended straight draw</td><td>8</td><td>17.0%</td><td>17.4%</td><td>31.5%</td></tr><tr><td>Flush draw</td><td>9</td><td>19.1%</td><td>19.6%</td><td>35.0%</td></tr><tr><td>Flush draw + gutshot</td><td>12</td><td>25.5%</td><td>26.1%</td><td>45.0%</td></tr><tr><td>Flush draw + open-ended straight draw</td><td>15</td><td>31.9%</td><td>32.6%</td><td>54.1%</td></tr></tbody></table></div>
+    <p>A quick estimate at the table is the <b>rule of 2 and 4</b>: multiply your outs by 2 for one card to come, or by 4 on the flop when you will see both. The calculator shows the exact figure next to the estimate. More draws and how to count outs are in <a href="/guides/poker-odds-outs-pot-odds/">poker odds, outs and pot odds</a>.</p>
+
+    <h2>A worked example</h2>
+    <p>You hold <span class="hand"><span class="pc r">A♥</span><span class="pc r">J♥</span></span> and the flop is <span class="hand"><span class="pc r">K♥</span><span class="pc r">8♥</span><span class="pc">3♣</span></span>: a flush draw with nine outs. The pot is 100 and your opponent bets 50.</p>
+    <ul>
+      <li><b>The price.</b> You call 50 into a pot of 150, so you need 25% equity.</li>
+      <li><b>If more betting can follow,</b> judge the next card only: you hit on the turn 19.1% of the time. That is less than 25%, so on pot odds alone the call does not pay.</li>
+      <li><b>If the bet puts one of you all in,</b> you will see both cards for the same 50. You hit 35.0% of the time, more than 25%, and calling is clearly right.</li>
+    </ul>
+
+    <h2>What pot odds leave out</h2>
+    <ul>
+      <li><b>Implied odds.</b> Chips you expect to win on later streets when you hit. They can justify a call that pot odds alone do not, most of all when both stacks are deep.</li>
+      <li><b>Outs that are not clean.</b> A card that completes your flush may also pair the board and give your opponent a full house. Count fewer outs when that is possible.</li>
+      <li><b>Winning without hitting.</b> Sometimes your hand is already best, or a bet of your own makes the other player fold. Pot odds only measure calling.</li>
+    </ul>
+<h2>Frequently asked questions</h2><div class="faq"><details class="qa"><summary>What are pot odds?</summary><p>Pot odds are the price of a call: the size of the pot compared with the amount you have to put in. If the pot is 150 and you must call 50, you are getting 3 to 1.</p></details><details class="qa"><summary>How do you calculate pot odds?</summary><p>Divide the amount you must call by the pot after your call. Calling 50 into a pot of 150 gives 50 ÷ 200 = 25%. That is the share of the time you need to win for the call to break even.</p></details><details class="qa"><summary>Do I count my opponent’s bet as part of the pot?</summary><p>Yes. The pot includes everything already in the middle and the bet you are facing. Your own call is added only in the bottom half of the formula.</p></details><details class="qa"><summary>What is the rule of 2 and 4?</summary><p>A shortcut for the chance of hitting a draw. Multiply your outs by 2 with one card to come, or by 4 on the flop if you will see both the turn and the river. Nine outs gives about 18% and 36%.</p></details><details class="qa"><summary>What are implied odds?</summary><p>The extra chips you expect to win on later betting rounds if your draw comes in. They make some calls profitable that the pot odds alone would not.</p></details><details class="qa"><summary>Should I use two cards to come or one?</summary><p>Use both cards only when you will see the turn and the river for one price, usually because a player is all in. If more betting can follow, compare the odds for the next card only.</p></details></div><aside class="cta-band"><div><p class="kicker">Practise the maths at a real table</p><h3>Lucky Poker shows your win odds while you play AI opponents, so you can check your own estimate. Free chips, no real money, adults 18+.</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/" target="_blank" rel="noopener" aria-label="Play Lucky Poker free in your browser">Play</a></aside><h2>Keep reading</h2><div class="linkcards"><a class="linkcard" href="/tools/poker-odds-calculator/"><b>Texas Hold'em odds calculator</b><span>Pick the cards and see how often each hand wins.</span></a><a class="linkcard" href="/guides/poker-odds-outs-pot-odds/"><b>Poker odds, outs and pot odds</b><span>Count your outs and turn them into a percentage.</span></a><a class="linkcard" href="/guides/how-to-win-at-texas-holdem/"><b>How to win at Texas Hold'em</b><span>Ten strategy tips for beginners.</span></a><a class="linkcard" href="/guides/texas-holdem-cheat-sheet/"><b>Texas Hold'em cheat sheet</b><span>Hand ranks, starting hands and odds on one page.</span></a><a class="linkcard" href="/tools/poker-blinds-timer/"><b>Poker blinds timer</b><span>A free tournament clock for home games.</span></a></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Tools</a>
+        <a href="/about/">About</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </div>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+<script src="/js/tools.js?v=1" defer></script>
+</body>
+</html>
