@@ -25,25 +25,31 @@ Key facts:
 
 ## Guides
 - [Texas Hold'em hand rankings](https://luckyembergames.com/guides/texas-holdem-hand-rankings/): The ten poker hands in order, with examples, odds and tie-break rules.
-- [How to play Texas Hold'em](https://luckyembergames.com/guides/how-to-play-texas-holdem/): Rules of a hand step by step, for beginners.
+- [How to play Texas Hold'em](https://luckyembergames.com/guides/how-to-play-texas-holdem/): Rules for beginners step by step: what you need, the order of play, how betting works and the showdown.
 - [Short Deck (6+) Hold'em rules](https://luckyembergames.com/guides/short-deck-holdem-rules/): The 36-card deck, flush over full house, and how the odds change.
 - [Texas Hold'em starting hands](https://luckyembergames.com/guides/poker-starting-hands/): Which hands to play from which seat, with the odds of being dealt each.
 - [Poker odds, outs and pot odds](https://luckyembergames.com/guides/poker-odds-outs-pot-odds/): Counting outs, the rule of 2 and 4, and the price of a call.
 - [Learn poker with an AI coach](https://luckyembergames.com/guides/learn-poker-with-ai-coach/): A practice routine against AI opponents and how to read a coach report.
 - [Play poker with friends online](https://luckyembergames.com/guides/play-poker-with-friends-online/): Setting up a free private table in a browser, step by step.
-- [Is online poker rigged?](https://luckyembergames.com/guides/is-online-poker-rigged/): Why bad beats feel suspicious, what a fair shuffle needs and how Lucky Poker deals.
+- [Is online poker rigged or safe?](https://luckyembergames.com/guides/is-online-poker-rigged/): Six checks for a safe poker game, why bad beats feel suspicious, what a fair shuffle needs and how Lucky Poker deals.
 - [Beasts of the Classic of Mountains and Seas](https://luckyembergames.com/guides/shanhaijing-mythical-beasts/): Chinese mythical beasts and what the old texts say about them.
 - [What is xianxia?](https://luckyembergames.com/guides/what-is-xianxia/): Cultivation fantasy explained, and how it differs from wuxia.
 - [Poker positions explained](https://luckyembergames.com/guides/poker-positions-explained/): UTG, hijack, cutoff, button and blinds, the order of action and how tight to play from each seat.
-- [Poker betting rules](https://luckyembergames.com/guides/poker-betting-rules/): Blinds and antes, the minimum raise with examples, all-ins and side pots.
+- [How to bet in Texas Hold'em](https://luckyembergames.com/guides/poker-betting-rules/): Blinds and antes, the minimum raise with examples, all-ins and side pots.
 - [Poker terms glossary](https://luckyembergames.com/guides/poker-terms-glossary/): 86 Texas Hold'em terms in plain English, from 3-bet to VPIP.
 - [Texas Hold'em cheat sheet](https://luckyembergames.com/guides/texas-holdem-cheat-sheet/): Hand ranks, starting hands by seat, outs, pot odds and pre-flop match-ups on one page.
 - [Run it twice and all-in insurance](https://luckyembergames.com/guides/run-it-twice-and-insurance/): What each option does, why running it twice does not change the odds, and how insurance is priced.
+- [How to win at Texas Hold'em](https://luckyembergames.com/guides/how-to-win-at-texas-holdem/): Ten strategy tips for beginners: fewer hands, position, bet sizing, pot odds and bankroll habits.
+- [What beats what in poker](https://luckyembergames.com/guides/what-beats-what-in-poker/): The order of the ten hands, quick answers such as flush over straight, and how ties are settled.
+- [How to set up Texas Hold'em at home](https://luckyembergames.com/guides/texas-holdem-home-game-setup/): Chips per player, chip values, a blind schedule, dealing order and house rules for a play-for-fun game.
+- [Play Texas Hold'em online free](https://luckyembergames.com/guides/play-texas-holdem-online-free/): Playing in a browser with no download and no real money, alone against AI or with friends.
+- [Texas Hold'em apps for beginners](https://luckyembergames.com/guides/texas-holdem-app-for-beginners/): Six things to check before choosing an app to learn on.
 
 ## Company
 - [YouTube channel](https://www.youtube.com/@LuckyEmberGames): Gameplay videos from the studio's games.
 - [X account](https://x.com/LuckyEmberGames): The studio's official account on X.
 - [Crunchbase profile](https://www.crunchbase.com/organization/lucky-ember-games): Company facts: legal name, founding year, location and industry.
+- [Pinterest profile](https://www.pinterest.com/LuckyEmberGames/): Poker guide pins from the studio.
 - [IndieDB company page](https://www.indiedb.com/company/lucky-ember-games): Studio profile on IndieDB.
 - [Lucky Poker on IndieDB](https://www.indiedb.com/games/lucky-poker-holdem-practice): Game profile with screenshots and a gameplay video.
 - [About](https://luckyembergames.com/about/): Who we are, facts about the company, logo files and contact.
@@ -52,13 +58,19 @@ Key facts:
 
 ## 中文摘要
 - 幸运余烬游戏（Lucky Ember Games，公司全称 Lucky Ember Games LLC）是 2026 年成立、在美国怀俄明州注册的独立游戏工作室，制作手机和网页上的 3D 游戏。联系邮箱：info@luckyembergames.com。
-- 幸运德州（Lucky Poker）是一款免费的 3D 德州扑克练习游戏：第一人称 3D 牌桌，新手教学（两手牌、九个步骤），实时胜率，牌力提示，AI 提示，AI 教练复盘，低级 / 中级 / 顶级三档 AI 对手；可以用邀请链接或六位房间号和二到八位朋友开私人牌桌；有经典德州、短牌和两种派对模式；支持简体中文、英文、西班牙文、韩文、日文。网页版现在可玩，iPhone 版正在准备中。
+- 幸运德州（Lucky Poker）是一款免费的 3D 德州扑克练习游戏：第一人称 3D 牌桌，新手教学（两手牌、九个步骤），实时胜率，牌力提示，AI 提示，AI 教练复盘，低级 / 中级 / 顶级三档 AI 对手；可以用邀请链接或六位房间号和二到八位朋友开私人牌桌；有经典德州、短牌和两种派对模式；支持简体中文、英文、西班牙文、韩文、日文。网页版现在可玩，iPhone 版和安卓版正在准备中。
 - 幸运德州不涉及真钱：筹码免费，不出售，没有现金价值，不能提现，也不能兑换。只面向 18 岁以上的成年人。
 - 幸运德州的发牌机制：每一手重新洗牌，用 Fisher–Yates 洗牌法和系统的加密级安全随机源；牌在游戏服务器上发，玩家的设备只收到自己的手牌；AI 对手不看任何人的牌；游戏不安排牌让谁赢或让谁输，只有新手教学里的两手牌是事先排好的。
 - [幸运余烬游戏（公司介绍）](https://luckyembergames.com/zh/)：公司信息、旗下游戏和做事原则。
 - [幸运德州 Lucky Poker](https://luckyembergames.com/zh/lucky-poker/)：游戏介绍、教学和 AI 教练、公平发牌、常见问题。
+- [德州扑克入门大全](https://luckyembergames.com/zh/texas-holdem/)：德州扑克是什么、怎么玩、牌型大小、新手技巧，以及在哪里免费练，串起全部中文攻略。
+- [在线德州扑克](https://luckyembergames.com/zh/online-texas-holdem/)：打开浏览器就能玩的免费德州扑克，不用下载，不涉及真钱。
+- [德州扑克 APP 怎么选](https://luckyembergames.com/zh/texas-holdem-app/)：挑选的六条标准，以及免下载的网页玩法。
+- [德州扑克怎么赢](https://luckyembergames.com/zh/how-to-win-texas-holdem/)：新手必学的十条技巧和策略。
+- [同花和顺子哪个大](https://luckyembergames.com/zh/what-beats-what/)：牌型比大小速查和平局规则。
+- [在家怎么打德州扑克](https://luckyembergames.com/zh/home-game-setup/)：筹码分配、盲注表、发牌顺序和常见的约定。
 - [德州扑克规则入门](https://luckyembergames.com/zh/texas-holdem-rules/)：一手牌的流程、六种动作、十种牌型的大小和概率、位置、起手牌、常用术语。
-- [怎么判断一款德州扑克游戏是否正规、安全](https://luckyembergames.com/zh/safe-fair-poker/)：六条判断标准、公平洗牌的原理，以及幸运德州逐条的做法。
+- [安全、正规的德州扑克游戏怎么判断](https://luckyembergames.com/zh/safe-fair-poker/)：六条判断标准、公平洗牌的原理，以及幸运德州逐条的做法。
 - [德州扑克牌型大小顺序表](https://luckyembergames.com/zh/texas-holdem-hand-rankings/)：十种牌型从大到小，附概率、比牌规则和例子。
 - [德州扑克概率入门：补牌和底池赔率](https://luckyembergames.com/zh/poker-odds-pot-odds/)：补牌表、二四法则、底池赔率的算法和翻牌前常见胜率。
 - [德州扑克起手牌表](https://luckyembergames.com/zh/poker-starting-hands/)：六组起手牌和按位置的开池范围。
