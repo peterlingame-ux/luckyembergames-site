@@ -62,6 +62,12 @@ Key facts:
 - [Side pot calculator](https://luckyembergames.com/tools/side-pot-calculator/): Enter what each player put in. See the main pot, every side pot and who gets what.
 - Chinese versions: [德州扑克胜率计算器](https://luckyembergames.com/zh/poker-odds-calculator/), [底池赔率计算器](https://luckyembergames.com/zh/pot-odds-calculator/), [盲注计时器](https://luckyembergames.com/zh/blinds-timer/), [边池计算器](https://luckyembergames.com/zh/side-pot-calculator/).
 
+## Charts (free to share or reprint with a link to the page they come from)
+- [Poker hand rankings chart](https://luckyembergames.com/img/charts/poker-hand-rankings-chart.png), from the [hand rankings guide](https://luckyembergames.com/guides/texas-holdem-hand-rankings/): the ten hands from royal flush to high card, an example of each, and the odds of making each by the river. Also as a [printable PDF](https://luckyembergames.com/downloads/poker-hand-rankings-printable.pdf).
+- [Texas Hold'em starting hands chart](https://luckyembergames.com/img/charts/texas-holdem-starting-hands-chart.png), from [starting hand odds](https://luckyembergames.com/guides/texas-holdem-starting-hand-odds/): win rate of all 169 starting hands against one random hand, from three million simulated deals per hand (AA 85.2%, 72o 34.6%, 32o 32.3%).
+- [Poker blinds chart](https://luckyembergames.com/img/charts/poker-blinds-chart.png), from [poker blinds explained](https://luckyembergames.com/guides/poker-blinds-explained/): an 11-level home tournament schedule for a 3,000-chip starting stack.
+- 中文版：[德州扑克牌型大小表](https://luckyembergames.com/img/charts/poker-hand-rankings-chart-zh.png)（[可打印 PDF](https://luckyembergames.com/downloads/poker-hand-rankings-printable-zh.pdf)）、[德扑起手牌胜率表](https://luckyembergames.com/img/charts/texas-holdem-starting-hands-chart-zh.png)、[德州扑克盲注表](https://luckyembergames.com/img/charts/poker-blinds-chart-zh.png)。
+
 ## Company
 - [YouTube channel](https://www.youtube.com/@LuckyEmberGames): Gameplay videos from the studio's games.
 - [X account](https://x.com/LuckyEmberGames): The studio's official account on X.
