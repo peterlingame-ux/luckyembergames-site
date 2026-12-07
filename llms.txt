@@ -68,6 +68,12 @@ Key facts:
 - [Poker blinds chart](https://luckyembergames.com/img/charts/poker-blinds-chart.png), from [poker blinds explained](https://luckyembergames.com/guides/poker-blinds-explained/): an 11-level home tournament schedule for a 3,000-chip starting stack.
 - 中文版：[德州扑克牌型大小表](https://luckyembergames.com/img/charts/poker-hand-rankings-chart-zh.png)（[可打印 PDF](https://luckyembergames.com/downloads/poker-hand-rankings-printable-zh.pdf)）、[德扑起手牌胜率表](https://luckyembergames.com/img/charts/texas-holdem-starting-hands-chart-zh.png)、[德州扑克盲注表](https://luckyembergames.com/img/charts/poker-blinds-chart-zh.png)。
 
+## Videos (one-minute lessons, no sound)
+
+- [How to play Texas Hold'em in 60 seconds](https://luckyembergames.com/guides/how-to-play-texas-holdem/): One hand of Texas Hold'em played step by step in the guided first lesson of Lucky Poker: the two hole cards, the blinds, a fold, a raise, the flop, the turn, the river and the showdown. Also on YouTube: https://youtube.com/shorts/zZDW_cKNw2U
+- [Poker hand rankings in 60 seconds](https://luckyembergames.com/guides/texas-holdem-hand-rankings/): All ten Texas Hold'em hands from high card up to a royal flush, each with an example and the chance of making it by the river. Also on YouTube: https://youtube.com/shorts/xe2hGZgpy6Q
+- [Best and worst starting hands in Texas Hold'em](https://luckyembergames.com/guides/texas-holdem-starting-hand-odds/): The five best and five worst Texas Hold'em starting hands against one random hand, how much being suited helps, and how the win rate of pocket aces falls as more players join. Also on YouTube: https://youtube.com/shorts/4MQe78qo-aQ
+
 ## Company
 - [YouTube channel](https://www.youtube.com/@LuckyEmberGames): Gameplay videos from the studio's games.
 - [X account](https://x.com/LuckyEmberGames): The studio's official account on X.
