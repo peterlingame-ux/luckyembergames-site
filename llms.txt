@@ -36,7 +36,7 @@ Key facts:
 - [What is xianxia?](https://luckyembergames.com/guides/what-is-xianxia/): Cultivation fantasy explained, and how it differs from wuxia.
 - [Poker positions explained](https://luckyembergames.com/guides/poker-positions-explained/): UTG, hijack, cutoff, button and blinds, the order of action and how tight to play from each seat.
 - [How to bet in Texas Hold'em](https://luckyembergames.com/guides/poker-betting-rules/): Blinds and antes, the minimum raise with examples, all-ins and side pots.
-- [Poker terms glossary](https://luckyembergames.com/guides/poker-terms-glossary/): 86 Texas Hold'em terms in plain English, from 3-bet to VPIP.
+- [Poker terms glossary](https://luckyembergames.com/guides/poker-terms-glossary/): 146 Texas Hold'em terms and abbreviations in plain English, from 3-bet to ICM.
 - [Texas Hold'em cheat sheet](https://luckyembergames.com/guides/texas-holdem-cheat-sheet/): Hand ranks, starting hands by seat, outs, pot odds and pre-flop match-ups on one page.
 - [Run it twice and all-in insurance](https://luckyembergames.com/guides/run-it-twice-and-insurance/): What each option does, why running it twice does not change the odds, and how insurance is priced.
 - [How to win at Texas Hold'em](https://luckyembergames.com/guides/how-to-win-at-texas-holdem/): Ten strategy tips for beginners: fewer hands, position, bet sizing, pot odds and bankroll habits.
@@ -44,12 +44,23 @@ Key facts:
 - [How to set up Texas Hold'em at home](https://luckyembergames.com/guides/texas-holdem-home-game-setup/): Chips per player, chip values, a blind schedule, dealing order and house rules for a play-for-fun game.
 - [Play Texas Hold'em online free](https://luckyembergames.com/guides/play-texas-holdem-online-free/): Playing in a browser with no download and no real money, alone against AI or with friends.
 - [Texas Hold'em apps for beginners](https://luckyembergames.com/guides/texas-holdem-app-for-beginners/): Six things to check before choosing an app to learn on.
+- [Poker blinds explained](https://luckyembergames.com/guides/poker-blinds-explained/): Small blind, big blind, who posts them and in what order, plus antes and straddles.
+- [How to deal Texas Hold'em](https://luckyembergames.com/guides/how-to-deal-texas-holdem/): Shuffle, cut, dealing order, burn cards, and what to do after a misdeal.
+- [Poker showdown rules](https://luckyembergames.com/guides/poker-showdown-rules/): Who shows first, when you may muck, all-ins, split pots and side pots.
+- [Texas Hold'em with 2 players](https://luckyembergames.com/guides/texas-holdem-2-players-heads-up/): Heads-up rules for the blinds and the order of play, and how the game changes from 2 to 10 players.
+- [Texas Hold'em vs poker](https://luckyembergames.com/guides/texas-holdem-vs-poker/): How hold'em differs from Omaha, five-card draw and seven-card stud, and what no-limit means.
+- [Poker tournament vs cash game](https://luckyembergames.com/guides/poker-tournament-vs-cash-game/): Rising blinds, formats, the bubble and the paid places, and how the play differs.
+- [Poker chip values and colors](https://luckyembergames.com/guides/poker-chip-values/): What each color is worth, how many chips per player, and splits for 300 and 500 chip sets.
+- [Starting hand odds: all 169 hands](https://luckyembergames.com/guides/texas-holdem-starting-hand-odds/): Win rates of every starting hand against 1, 2, 5 and 8 random opponents.
+- [Poker odds chart](https://luckyembergames.com/guides/poker-odds-chart/): Starting hands, the flop, draws and made hands: the probabilities in seven tables.
+- [Practice poker against AI](https://luckyembergames.com/guides/practice-poker-against-ai/): Free single-player Texas Hold'em in a browser, with a routine you can follow alone.
 
 ## Tools
 - [Texas Hold'em odds calculator](https://luckyembergames.com/tools/poker-odds-calculator/): Free hand-versus-hand equity calculator for up to six hands, known or random, with or without a board. Exact when two or fewer cards are unknown, otherwise 60,000 simulated deals.
 - [Pot odds calculator](https://luckyembergames.com/tools/pot-odds-calculator/): Enter the pot and the bet to call; shows pot odds, the equity needed and the chance a draw comes in.
 - [Poker blinds timer](https://luckyembergames.com/tools/poker-blinds-timer/): Free tournament clock for home games with three blind structures and adjustable level length.
-- Chinese versions: [德州扑克胜率计算器](https://luckyembergames.com/zh/poker-odds-calculator/), [底池赔率计算器](https://luckyembergames.com/zh/pot-odds-calculator/), [盲注计时器](https://luckyembergames.com/zh/blinds-timer/).
+- [Side pot calculator](https://luckyembergames.com/tools/side-pot-calculator/): Enter what each player put in. See the main pot, every side pot and who gets what.
+- Chinese versions: [德州扑克胜率计算器](https://luckyembergames.com/zh/poker-odds-calculator/), [底池赔率计算器](https://luckyembergames.com/zh/pot-odds-calculator/), [盲注计时器](https://luckyembergames.com/zh/blinds-timer/), [边池计算器](https://luckyembergames.com/zh/side-pot-calculator/).
 
 ## Company
 - [YouTube channel](https://www.youtube.com/@LuckyEmberGames): Gameplay videos from the studio's games.
@@ -84,7 +95,20 @@ Key facts:
 - [德州扑克概率入门：补牌和底池赔率](https://luckyembergames.com/zh/poker-odds-pot-odds/)：补牌表、二四法则、底池赔率的算法和翻牌前常见胜率。
 - [德州扑克起手牌表](https://luckyembergames.com/zh/poker-starting-hands/)：六组起手牌和按位置的开池范围。
 - [德州扑克位置详解](https://luckyembergames.com/zh/poker-positions/)：UTG、HJ、CO、BTN、SB、BB 的中英文叫法、行动顺序和打法。
-- [德州扑克术语大全（中英文对照）](https://luckyembergames.com/zh/poker-terms/)：87 个常用术语，分位置、动作、牌面、下注和筹码、打法和数据五组。
+- [德州扑克术语大全（中英文对照）](https://luckyembergames.com/zh/poker-terms/)：156 个常用术语和英文缩写，分位置、动作、牌面、下注和筹码、比赛、打法和数据、牌型英文七组。
 - [短牌德州（6+）规则](https://luckyembergames.com/zh/short-deck-rules/)：36 张牌、同花大于葫芦、前注加庄位盲注，以及概率的变化。
 - [怎么和朋友线上打德州扑克](https://luckyembergames.com/zh/play-poker-with-friends/)：五步开一张免费的私人牌桌，和推荐的设置。
 - [用 AI 教练学德州扑克](https://luckyembergames.com/zh/learn-poker-with-ai/)：六步练习路线，复盘报告里的八个数字怎么看。
+- [德扑是什么意思](https://luckyembergames.com/zh/what-is-texas-holdem/)：德扑就是德州扑克；和梭哈、炸金花、奥马哈差在哪。
+- [大小盲注规则](https://luckyembergames.com/zh/poker-blinds/)：谁下小盲和大盲、下多少、怎么轮，附盲注表。
+- [发牌顺序和发牌规则](https://luckyembergames.com/zh/how-to-deal-texas-holdem/)：先发谁、怎么切牌、销几张牌，发错了怎么办。
+- [加注和 All in 规则](https://luckyembergames.com/zh/poker-betting-rules/)：最小加注怎么算，全下之后主池和边池怎么分。
+- [摊牌规则](https://luckyembergames.com/zh/showdown-rules/)：谁先亮牌、可以不亮吗、牌一样大怎么分。
+- [德州扑克几个人玩](https://luckyembergames.com/zh/how-many-players/)：2 到 10 人都行；两个人单挑的规则。
+- [起手牌胜率表](https://luckyembergames.com/zh/starting-hand-win-rates/)：169 种手牌对 1、2、5、8 个对手的胜率。
+- [德州扑克概率表完整版](https://luckyembergames.com/zh/poker-probability-table/)：起手牌、翻牌、补牌和成牌概率，七张表。
+- [筹码分配和面值](https://luckyembergames.com/zh/poker-chip-values/)：每人发多少、颜色怎么分，300 和 500 枚套装的配比表。
+- [锦标赛规则](https://luckyembergames.com/zh/poker-tournament-rules/)：和现金桌的区别，MTT、SNG、泡沫、钱圈。
+- [德扑保险和发两次](https://luckyembergames.com/zh/run-it-twice-insurance/)：保险赔率表怎么看，发两次（跑马）的规则。
+- [德州扑克单机版网页版](https://luckyembergames.com/zh/single-player-texas-holdem/)：免下载，一个人和 AI 对打练牌。
+- [边池计算器](https://luckyembergames.com/zh/side-pot-calculator/)：全下之后主池、边池怎么分，每人拿回多少。

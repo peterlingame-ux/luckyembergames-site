@@ -77,3 +77,37 @@
   .t-btn { padding: 0 16px; }
   .t-res { flex-basis: 100%; }
 }
+/* 边池计算器 */
+.t-prow { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1.15fr) auto auto; gap: 10px 12px; align-items: end; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.t-prow:first-child { padding-top: 0; }
+.t-prow.off .t-field input { opacity: .5; }
+.t-prow .t-x { margin-bottom: 8px; }
+.t-prow .t-x:disabled { opacity: .25; cursor: default; border-color: var(--line2); color: var(--muted); }
+.t-check { display: flex; align-items: center; gap: 8px; height: 52px; font-size: 14.5px; color: var(--soft); white-space: nowrap; cursor: pointer; }
+.t-check input { width: 20px; height: 20px; margin: 0; accent-color: #ff8a3c; }
+.t-plist + .t-ctrl { margin-top: 16px; }
+.t-pots { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 22px; }
+.t-pot { display: grid; gap: 6px; align-content: start; padding: 16px 18px; border: 1px solid var(--line2); border-radius: 16px; background: rgba(255, 255, 255, .02); }
+.t-pot b { font: 600 11px/1.3 var(--body); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+.t-pot.solo b { color: var(--dim); }
+.t-pot .t-win { color: #a9e6c1; }
+.t-pay { margin-top: 16px; }
+.t-pay:empty { display: none; }
+:lang(zh) .t-pot b { letter-spacing: .06em; font-size: 13px; }
+@media (max-width: 640px) {
+  .t-prow { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
+  .t-prow .t-field:nth-child(2) { grid-column: 2 / 4; }
+  .t-prow .t-x { justify-self: end; margin-bottom: 4px; }
+}
+/* 169 种起手牌胜率方格 */
+.page table.eq-grid { min-width: 728px; border-collapse: separate; border-spacing: 2px; table-layout: fixed; }
+.eq-grid td { padding: 7px 2px 6px; border: 0; border-radius: 6px; text-align: center; font: 500 12px/1.25 var(--body); font-variant-numeric: tabular-nums; color: var(--soft); }
+.eq-grid td b { display: block; font-weight: 600; font-size: 13px; color: var(--ink); }
+.eq-grid .e0 { background: rgba(255, 138, 60, .05); }
+.eq-grid .e1 { background: rgba(255, 138, 60, .13); }
+.eq-grid .e2 { background: rgba(255, 138, 60, .26); }
+.eq-grid .e3 { background: rgba(255, 138, 60, .44); }
+.eq-grid .e4 { background: rgba(255, 138, 60, .68); }
+.eq-grid .e5 { background: #ffa257; }
+.eq-grid .e4, .eq-grid .e4 b { color: #1a0d05; }
+.eq-grid .e5, .eq-grid .e5 b { color: #1a0d05; }

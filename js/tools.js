@@ -1,5 +1,5 @@
-// Lucky Ember Games：官网上的三个扑克小工具——胜率计算器、底池赔率计算器、盲注计时器。
-// 没有依赖。页面上放一个 <div class="tool" data-tool="odds|potodds|timer"></div>，这里把界面画进去。
+// Lucky Ember Games：官网上的扑克小工具——胜率计算器、底池赔率计算器、盲注计时器、边池计算器。
+// 没有依赖。页面上放一个 <div class="tool" data-tool="odds|potodds|timer|sidepot"></div>，这里把界面画进去。
 // 界面文字跟着 <html lang> 走：zh 开头显示中文，其余显示英文。
 (() => {
   'use strict';
@@ -386,7 +386,126 @@
     paint();
   }
 
-  const TOOLS = { odds: oddsTool, potodds: potTool, timer: timerTool };
+  // ---------------------------------------------------------------- 边池计算器
+  // <pots> players：每人这手牌一共放进去多少（put）、有没有弃牌（folded）、摊牌名次（rank，1 最大，0 没定）
+  // 返回主池和各个边池：金额、谁有资格赢
+  function sidePots(players) {
+    const levels = [...new Set(players.filter((p) => !p.folded && p.put > 0).map((p) => p.put))].sort((a, b) => a - b);
+    const pots = [];
+    let prev = 0;
+    for (const L of levels) {
+      let amount = 0;
+      const elig = [];
+      players.forEach((p, i) => { amount += Math.max(0, Math.min(p.put, L) - prev); if (!p.folded && p.put >= L) elig.push(i); });
+      if (amount > 0) pots.push({ amount, elig });
+      prev = L;
+    }
+    // 弃牌的人放得比所有没弃牌的人都多的那部分，算进最后一个池
+    let extra = 0;
+    for (const p of players) extra += Math.max(0, p.put - prev);
+    if (extra > 0 && pots.length) pots[pots.length - 1].amount += extra;
+    return pots;
+  }
+  // 按名次分：名次数字小的牌大，名次相同平分；除不尽的零头按列表顺序一人一个
+  function potPayouts(players, pots) {
+    const won = players.map(() => 0);
+    let open = 0, odd = false;
+    for (const pot of pots) {
+      if (pot.elig.length === 1) { won[pot.elig[0]] += pot.amount; pot.winners = pot.elig; continue; }
+      if (pot.elig.some((i) => !(players[i].rank > 0))) { open++; pot.winners = null; continue; }
+      const best = Math.min(...pot.elig.map((i) => players[i].rank));
+      const w = pot.elig.filter((i) => players[i].rank === best);
+      const share = Math.floor(pot.amount / w.length);
+      let rem = pot.amount - share * w.length;
+      if (rem > 0) odd = true;
+      for (const i of w) { won[i] += share + (rem > 0 ? 1 : 0); if (rem > 0) rem--; }
+      pot.winners = w;
+    }
+    return { won, open, odd };
+  }
+  // </pots>
+
+  function sidePotTool(root) {
+    const MAXP = 9;
+    const blank = (n) => ({ name: T('Player ', '玩家 ') + n, put: 0, folded: false, rank: 0 });
+    const def = () => [500, 1500, 1500].map((put, i) => Object.assign(blank(i + 1), { put }));
+    let ps = def();
+    const ord = (n) => n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th');
+    const nm = (i) => ps[i].name.trim() || T('Player ', '玩家 ') + (i + 1);
+    const join = (ids) => ids.map(nm).join(T(', ', '、'));
+    const list = h('div', { class: 't-plist' });
+    const outPots = h('div', { class: 't-pots' });
+    const outPay = h('div', { class: 't-pay' });
+    const status = h('p', { class: 't-status', 'aria-live': 'polite' });
+    const addBtn = h('button', { type: 'button', class: 't-btn', text: T('Add a player', '加一个人'), onclick: () => { if (ps.length < MAXP) { ps.push(blank(ps.length + 1)); draw(); } } });
+    const resetBtn = h('button', { type: 'button', class: 't-btn', text: T('Reset', '重置'), onclick: () => { ps = def(); draw(); } });
+    root.append(list, h('div', { class: 't-ctrl l' }, [addBtn, resetBtn]), outPots, outPay, status);
+
+    function calc() {
+      const pots = sidePots(ps);
+      outPots.textContent = '';
+      outPay.textContent = '';
+      const total = ps.reduce((s, p) => s + p.put, 0);
+      if (!pots.length) { status.textContent = T('Enter how many chips each player put into the pot during this hand.', '填上每个人这手牌一共放进底池多少筹码。'); return; }
+      const res = potPayouts(ps, pots);
+      let side = 0;
+      pots.forEach((pot, k) => {
+        const solo = pot.elig.length === 1;
+        const sideNo = !(solo && pots.length > 1) && k > 0 ? ++side : 0;
+        const title = solo && pots.length > 1 ? T('Not called', '没人跟的部分') : k === 0 ? T('Main pot', '主池') : T('Side pot ' + sideNo, '边池 ' + sideNo);
+        const who = solo ? T('Goes to ' + nm(pot.elig[0]) + ' without a showdown', '不用比牌，直接归' + nm(pot.elig[0]))
+          : T('Can be won by: ', '有资格赢的人：') + join(pot.elig);
+        const win = !solo && pot.winners ? h('span', { class: 't-sub t-win', text: (pot.winners.length > 1 ? T('Split between ', '平分：') : T('Won by ', '赢家：')) + join(pot.winners) }) : null;
+        outPots.append(h('div', { class: 't-pot' + (solo ? ' solo' : '') }, [h('b', { text: title }), h('span', { class: 't-pct', text: num(pot.amount) }), h('span', { class: 't-sub', text: who }), win]));
+      });
+      const anyRank = ps.some((p) => p.rank > 0);
+      if (anyRank || pots.some((p) => p.elig.length === 1)) {
+        const rows = ps.map((p, i) => {
+          const net = res.won[i] - p.put;
+          return h('tr', {}, [h('td', { text: nm(i) + (p.folded ? T(' (folded)', '（已弃牌）') : '') }), h('td', { text: num(p.put) }), h('td', { text: res.open && !p.folded ? (res.won[i] ? num(res.won[i]) + ' +' : '…') : num(res.won[i]) }), h('td', { text: res.open && !p.folded ? '…' : (net > 0 ? '+' : net < 0 ? '−' : '') + num(Math.abs(net)) })]);
+        });
+        outPay.append(h('div', { class: 'table-wrap' }, h('table', { style: 'min-width:0' }, [
+          h('thead', {}, h('tr', {}, [h('th', { text: T('Player', '玩家') }), h('th', { text: T('Put in', '放进去') }), h('th', { text: T('Gets back', '拿回') }), h('th', { text: T('Net', '净输赢') })])),
+          h('tbody', {}, rows),
+        ])));
+      }
+      const live = ps.filter((p) => !p.folded && p.put > 0).length;
+      status.textContent = T('Total in the middle: ' + num(total) + '. ', '底池合计 ' + num(total) + '。')
+        + (live < 2 ? '' : res.open ? T('Set a showdown rank for every player still in to see who gets what. Give tied hands the same rank.', '给每个没弃牌的人选一个摊牌名次，就能看到每人拿回多少。牌一样大的选同一个名次。')
+          : T('Every pot is settled.', '每个池都分完了。') + (res.odd ? T(' An odd chip that cannot be split goes to the earlier player in this list; at a real table it goes to the first player left of the button.', ' 除不尽的零头给了列表里靠前的人；牌桌上一般给庄位左手边的第一个人。') : ''));
+    }
+
+    function draw() {
+      list.textContent = '';
+      ps.forEach((p, i) => {
+        const name = h('input', { type: 'text', id: 'sp-n' + i, value: p.name, maxlength: '14', autocomplete: 'off', oninput: (e) => { p.name = e.target.value; calc(); } });
+        const put = h('input', { type: 'number', id: 'sp-c' + i, inputmode: 'numeric', min: '0', step: '1', value: String(p.put), oninput: (e) => { p.put = Math.max(0, Math.floor(+e.target.value || 0)); calc(); } });
+        const rank = h('select', { id: 'sp-r' + i, onchange: (e) => { p.rank = +e.target.value; calc(); } }, [
+          h('option', { value: '0', text: T('Not set', '未定') }),
+          ...ps.map((_, k) => h('option', { value: String(k + 1), text: T(k === 0 ? 'Best hand' : ord(k + 1) + ' best', k === 0 ? '牌最大' : '第 ' + (k + 1) + ' 大') })),
+        ]);
+        if (p.rank > ps.length) p.rank = 0;
+        rank.value = String(p.rank);
+        rank.disabled = p.folded;
+        const fold = h('input', { type: 'checkbox', id: 'sp-f' + i, onchange: (e) => { p.folded = e.target.checked; if (p.folded) p.rank = 0; draw(); } });
+        fold.checked = p.folded;
+        const x = h('button', { type: 'button', class: 't-x', 'aria-label': T('Remove ' + nm(i), '删掉' + nm(i)), text: '×', onclick: () => { if (ps.length > 2) { ps.splice(i, 1); draw(); } } });
+        x.disabled = ps.length <= 2;
+        list.append(h('div', { class: 't-prow' + (p.folded ? ' off' : '') }, [
+          h('div', { class: 't-field' }, [h('label', { for: name.id, text: T('Player', '玩家') }), name]),
+          h('div', { class: 't-field' }, [h('label', { for: put.id, text: T('Chips put in', '放进去的筹码') }), put]),
+          h('div', { class: 't-field' }, [h('label', { for: rank.id, text: T('Showdown rank', '摊牌名次') }), rank]),
+          h('label', { class: 't-check', for: fold.id }, [fold, T('Folded', '已弃牌')]),
+          x,
+        ]));
+      });
+      addBtn.disabled = ps.length >= MAXP;
+      calc();
+    }
+    draw();
+  }
+
+  const TOOLS = { odds: oddsTool, potodds: potTool, timer: timerTool, sidepot: sidePotTool };
   const boot = () => document.querySelectorAll('.tool[data-tool]').forEach((el) => { const f = TOOLS[el.dataset.tool]; if (f && !el.dataset.ready) { el.dataset.ready = '1'; el.textContent = ''; f(el); } });
   if (typeof document !== 'undefined') { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot(); }
 })();

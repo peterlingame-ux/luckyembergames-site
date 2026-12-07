@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>德州扑克边池计算器：All in 之后主池、边池怎么分</title>
+<meta name="description" content="免费的德州扑克（德扑）边池计算器：填上每个人放进底池的筹码、谁弃了牌，自动算出主池和每个边池、谁有资格赢、每人拿回多少。">
+<meta name="keywords" content="德州扑克边池计算器, 德扑边池计算, 德扑边池怎么结算, 德州扑克all in分钱, 德扑allin赢了怎么分, 德扑边池规则, 德扑边池是什么意思, 主池边池怎么算, 幸运德州">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://luckyembergames.com/zh/side-pot-calculator/">
+<meta property="og:title" content="德州扑克边池计算器：All in 之后主池、边池怎么分">
+<meta property="og:description" content="免费的德州扑克（德扑）边池计算器：填上每个人放进底池的筹码、谁弃了牌，自动算出主池和每个边池、谁有资格赢、每人拿回多少。">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="德州扑克边池计算器：All in 之后主池、边池怎么分">
+<meta name="twitter:description" content="免费的德州扑克（德扑）边池计算器：填上每个人放进底池的筹码、谁弃了牌，自动算出主池和每个边池、谁有资格赢、每人拿回多少。">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/zh/side-pot-calculator/">
+<link rel="alternate" hreflang="en" href="https://luckyembergames.com/tools/side-pot-calculator/">
+<link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/side-pot-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/tools/side-pot-calculator/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=24">
+<link rel="stylesheet" href="/css/tools.css?v=2">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"幸运余烬游戏","item":"https://luckyembergames.com/zh/"},{"@type":"ListItem","position":2,"name":"边池计算器","item":"https://luckyembergames.com/zh/side-pot-calculator/"}]},{"@type":"WebApplication","name":"德州扑克边池计算器","url":"https://luckyembergames.com/zh/side-pot-calculator/","description":"免费的德州扑克（德扑）边池计算器：填上每个人放进底池的筹码、谁弃了牌，自动算出主池和每个边池、谁有资格赢、每人拿回多少。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"zh-Hans","image":"https://luckyembergames.com/img/og.jpg","datePublished":"2026-12-07","dateModified":"2026-12-07","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Lucky Ember Games","alternateName":"幸运余烬游戏","url":"https://luckyembergames.com/"},"publisher":{"@id":"https://luckyembergames.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"德扑的边池是什么意思？","acceptedAnswer":{"@type":"Answer","text":"有人全下的筹码比别人下的少时，别人多下的那部分单独放成一个池，叫边池。全下的人赢不了边池，只能赢主池。"}},{"@type":"Question","name":"德州扑克 All in 赢了怎么分钱？","acceptedAnswer":{"@type":"Answer","text":"全下的人最多从每个对手那里赢走和自己全下数目一样多的筹码，这部分合起来是主池。其余的筹码是边池，归剩下几个人里牌最大的。"}},{"@type":"Question","name":"边池怎么计算？","acceptedAnswer":{"@type":"Answer","text":"先在没弃牌的人里找出放得最少的数，每人拿出这么多合成主池；剩下的筹码在其余的人之间重复这一步，每切一次多一个边池。"}},{"@type":"Question","name":"全下的人能赢边池吗？","acceptedAnswer":{"@type":"Answer","text":"不能。一个池只有把这一层筹码放够的人才有资格赢。筹码最少的人就算牌最大，也只能拿主池。"}},{"@type":"Question","name":"弃牌的人放进去的筹码怎么办？","acceptedAnswer":{"@type":"Answer","text":"留在池里，不退。弃牌的人不能赢任何一个池，但他的筹码照样一层一层分进主池和边池。"}},{"@type":"Question","name":"最大的那一注没人跟怎么办？","acceptedAnswer":{"@type":"Answer","text":"没人跟的部分不算进任何池，摊牌之前就退给下注的人。"}}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav scrolled" id="nav" lang="en">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="当前位置"><a href="/zh/">幸运余烬游戏</a><span aria-current="page">边池计算器</span></nav><h1>德州扑克边池计算器</h1><p class="lede2">填上每个人这手牌一共放进底池多少筹码，计算器会算出主池和每一个边池，告诉你每个池谁有资格赢；再给没弃牌的人选好摊牌名次，就能看到每个人拿回多少。德扑里有人 All in 之后怎么分钱，用它一算就清楚。</p><p class="byline">幸运余烬游戏 · 2026 年 12 月 7 日更新</p>
+<div class="tool" data-tool="sidepot"><noscript><p>这个工具需要打开浏览器的 JavaScript 才能用。</p></noscript></div>
+<h2>怎么用</h2>
+    <ol>
+      <li><b>放进去的筹码。</b>每个人这手牌从头到尾一共放进底池多少，盲注和前注也算。</li>
+      <li><b>已弃牌。</b>中途弃牌的人打上勾。他放进去的筹码留在池里，但他不能赢。</li>
+      <li><b>摊牌名次。</b>牌最大的选“牌最大”，其次选“第 2 大”，依次往下。两个人牌一样大，就选同一个名次，这个池会平分。</li>
+    </ol>
+    <p>打开时默认的例子是最常见的情况：一个人全下 500，另外两个人各放了 1,500。主池是 1,500，边池是 2,000。</p>
+
+    <h2>边池是怎么来的</h2>
+    <p>规则只有一句：<b>你最多只能从每个对手那里赢走和你自己放进去一样多的筹码。</b>有人筹码不够、全下的数目比别人少，底池就要在他这个数目上切一刀。</p>
+    <ol>
+      <li>在没弃牌的人里找出放得最少的那个数。每个人都拿出这么多（弃牌的人放得不够就全拿出来），合起来是<b>主池</b>，没弃牌的人都有资格赢。</li>
+      <li>剩下的筹码，在还有筹码剩在里面的人中间重复上一步，得到第一个<b>边池</b>。第一步里全下的那个人和这个池没有关系。</li>
+      <li>一直切到筹码分完。如果最上面一层只来自一个人，说明这部分没人跟，直接退给他。</li>
+    </ol>
+    <p>摊牌时先分边池，从最后形成的那个分起，最后分主池。</p>
+
+    <h2>四个例子</h2>
+    <div class="table-wrap"><table style="min-width:600px"><thead><tr><th>每人放进去</th><th>分成几个池</th><th>如果筹码最少的人牌最大</th></tr></thead><tbody><tr><td>甲 500（全下）、乙 1,500、丙 1,500</td><td>主池 1,500（甲乙丙）· 边池 2,000（乙丙）</td><td>甲赢 1,500。乙、丙里牌大的赢 2,000。</td></tr><tr><td>甲 300、乙 800、丙 2,000、丁 2,000</td><td>主池 1,200（四人）· 边池 1,500（乙丙丁）· 边池 2,400（丙丁）</td><td>甲赢 1,200。乙丙丁里最大的赢 1,500。丙、丁里大的赢 2,400。</td></tr><tr><td>甲放了 200 后弃牌、乙 500（全下）、丙 1,200、丁 1,200</td><td>主池 1,700（乙丙丁）· 边池 1,400（丙丁）</td><td>乙赢 1,700，里面包括甲留下的 200。丙、丁里大的赢 1,400。</td></tr><tr><td>甲 500（全下）、乙 900（全下）、丙 2,500</td><td>主池 1,500（甲乙丙）· 边池 800（乙丙）· 1,600 退给丙</td><td>甲赢 1,500。乙、丙里大的赢 800。没人跟的 1,600 退回给丙。</td></tr></tbody></table></div>
+
+    <h2>最容易弄错的地方</h2>
+    <ul>
+      <li><b>“全下的人赢了，就全拿走。”</b>不对。他只能拿主池，边池归其余几个人里牌最大的。</li>
+      <li><b>忘了弃牌的人的筹码。</b>弃牌的人放进去的筹码不退，和别人的一样一层一层分进各个池。</li>
+      <li><b>只算最后一轮的下注。</b>要按每个人整手牌一共放进去的数来算。</li>
+      <li><b>除不尽的零头。</b>平分时多出来的一个筹码，一般给庄位左手边的第一个人。</li>
+    </ul>
+    <p>加注要加多少、全下的数目不够一次完整加注时怎么办，这些下注规则见<a href="/zh/poker-betting-rules/">德州扑克加注规则和 All in 规则</a>；摊牌时谁先亮牌、牌一样大怎么办，见<a href="/zh/showdown-rules/">摊牌规则</a>。</p>
+
+    <h2>或者让游戏替你算</h2>
+    <p>在<a href="/zh/lucky-poker/">幸运德州</a>里，不管是和 AI 对手打还是和朋友开私人牌桌，主池、边池都由游戏自动算好、自动分。浏览器里打开就能玩，筹码免费。幸运德州只面向 18 岁以上的成年人，不涉及真钱，筹码没有现金价值。</p>
+<h2>常见问题</h2><div class="faq"><details class="qa"><summary>德扑的边池是什么意思？</summary><p>有人全下的筹码比别人下的少时，别人多下的那部分单独放成一个池，叫边池。全下的人赢不了边池，只能赢主池。</p></details><details class="qa"><summary>德州扑克 All in 赢了怎么分钱？</summary><p>全下的人最多从每个对手那里赢走和自己全下数目一样多的筹码，这部分合起来是主池。其余的筹码是边池，归剩下几个人里牌最大的。</p></details><details class="qa"><summary>边池怎么计算？</summary><p>先在没弃牌的人里找出放得最少的数，每人拿出这么多合成主池；剩下的筹码在其余的人之间重复这一步，每切一次多一个边池。</p></details><details class="qa"><summary>全下的人能赢边池吗？</summary><p>不能。一个池只有把这一层筹码放够的人才有资格赢。筹码最少的人就算牌最大，也只能拿主池。</p></details><details class="qa"><summary>弃牌的人放进去的筹码怎么办？</summary><p>留在池里，不退。弃牌的人不能赢任何一个池，但他的筹码照样一层一层分进主池和边池。</p></details><details class="qa"><summary>最大的那一注没人跟怎么办？</summary><p>没人跟的部分不算进任何池，摊牌之前就退给下注的人。</p></details></div><aside class="cta-band"><div><p class="kicker">不想自己算</p><h3>幸运德州会自动分好主池和边池。筹码免费，不涉及真钱，仅限 18 岁以上。</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/?lang=zh" target="_blank" rel="noopener" aria-label="在浏览器里免费玩幸运德州">Play</a></aside><h2>延伸阅读</h2><div class="linkcards"><a class="linkcard" href="/zh/poker-betting-rules/"><b>加注规则和 All in 规则</b><span>最小加注多少，All in 之后怎么分。</span></a><a class="linkcard" href="/zh/showdown-rules/"><b>德州扑克摊牌规则</b><span>谁先亮牌，牌一样大怎么分。</span></a><a class="linkcard" href="/zh/pot-odds-calculator/"><b>底池赔率计算器</b><span>输入底池和要跟的注，看该不该跟。</span></a><a class="linkcard" href="/zh/texas-holdem-rules/"><b>德州扑克规则</b><span>新手十分钟看懂怎么玩。</span></a></div>
+  </div>
+</main>
+
+<footer class="footer" lang="en">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Tools</a>
+        <a href="/about/">About</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </div>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+<script src="/js/tools.js?v=2" defer></script>
+</body>
+</html>

@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>德州扑克概率入门：补牌、底池赔率和二四法则（附速查表）</title>
-<meta name="description" content="德州扑克怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。">
-<meta name="keywords" content="德州扑克概率, 德州扑克概率表, 底池赔率, 底池赔率怎么算, 补牌, Outs, 二四法则, 隐含赔率, 幸运德州">
+<title>德州扑克概率怎么算：德扑补牌、底池赔率和二四法则（附速查表）</title>
+<meta name="description" content="德州扑克（德扑）怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。">
+<meta name="keywords" content="德州扑克概率, 德扑概率, 德州扑克概率表, 底池赔率, 底池赔率怎么算, 德扑赔率, 补牌, Outs, 二四法则, 隐含赔率, 幸运德州">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#05070f">
 <meta property="og:site_name" content="Lucky Ember Games">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:url" content="https://luckyembergames.com/zh/poker-odds-pot-odds/">
-<meta property="og:title" content="德州扑克概率入门：补牌、底池赔率和二四法则（附速查表）">
-<meta property="og:description" content="德州扑克怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。">
+<meta property="og:title" content="德州扑克概率怎么算：德扑补牌、底池赔率和二四法则（附速查表）">
+<meta property="og:description" content="德州扑克（德扑）怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。">
 <meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="德州扑克概率入门：补牌、底池赔率和二四法则（附速查表）">
-<meta name="twitter:description" content="德州扑克怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。">
+<meta name="twitter:title" content="德州扑克概率怎么算：德扑补牌、底池赔率和二四法则（附速查表）">
+<meta name="twitter:description" content="德州扑克（德扑）怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。">
 <meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
@@ -33,7 +33,7 @@
 <link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css?v=24">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "幸运余烬游戏", "item": "https://luckyembergames.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "概率和底池赔率", "item": "https://luckyembergames.com/zh/poker-odds-pot-odds/"}]}, {"@type": "Article", "headline": "德州扑克概率入门：补牌和底池赔率", "description": "德州扑克怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://luckyembergames.com/zh/poker-odds-pot-odds/", "image": "https://luckyembergames.com/img/og.jpg", "author": {"@type": "Organization", "name": "Lucky Ember Games", "alternateName": "幸运余烬游戏", "url": "https://luckyembergames.com/"}, "publisher": {"@id": "https://luckyembergames.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "什么是补牌（Outs）？", "acceptedAnswer": {"@type": "Answer", "text": "补牌是牌堆里还能让你反超的牌。同花听牌有 9 张补牌，两头顺子听牌有 8 张，卡顺听牌有 4 张。"}}, {"@type": "Question", "name": "二四法则是什么？", "acceptedAnswer": {"@type": "Answer", "text": "翻牌圈还有两张牌要发，把补牌数乘以 4；转牌圈还有一张，乘以 2。得到的数字接近你成牌的百分比。"}}, {"@type": "Question", "name": "底池赔率怎么算？", "acceptedAnswer": {"@type": "Answer", "text": "用要跟的筹码除以跟注之后的底池。底池 100、对手下注 50，你跟 50 进一个 200 的底池，50 ÷ 200 = 25%，所以至少要有 25% 的胜率才值得跟。"}}, {"@type": "Question", "name": "同花听牌成牌的概率有多大？", "acceptedAnswer": {"@type": "Answer", "text": "九张补牌，下一张成牌的概率大约 19.6%；如果转牌和河牌都能看到，从翻牌算到河牌大约 35%。"}}, {"@type": "Question", "name": "什么是隐含赔率？", "acceptedAnswer": {"@type": "Answer", "text": "隐含赔率是你成牌之后预计还能从对手那里多赢到的筹码。现在的价钱略差一点，但成牌后能赢一个大底池时，跟注仍然可能是对的。"}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"幸运余烬游戏","item":"https://luckyembergames.com/zh/"},{"@type":"ListItem","position":2,"name":"概率和底池赔率","item":"https://luckyembergames.com/zh/poker-odds-pot-odds/"}]},{"@type":"Article","headline":"德州扑克概率入门：补牌和底池赔率","description":"德州扑克（德扑）怎么算概率？先数补牌，用“二四法则”换成胜率，再和底池赔率比一比。附常见听牌的成牌概率表、不同下注大小需要的胜率表，以及翻牌前全下的常见胜率。","datePublished":"2026-12-06","dateModified":"2026-12-07","inLanguage":"zh-Hans","mainEntityOfPage":"https://luckyembergames.com/zh/poker-odds-pot-odds/","image":"https://luckyembergames.com/img/og.jpg","author":{"@type":"Organization","name":"Lucky Ember Games","alternateName":"幸运余烬游戏","url":"https://luckyembergames.com/"},"publisher":{"@id":"https://luckyembergames.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"什么是补牌（Outs）？","acceptedAnswer":{"@type":"Answer","text":"补牌是牌堆里还能让你反超的牌。同花听牌有 9 张补牌，两头顺子听牌有 8 张，卡顺听牌有 4 张。"}},{"@type":"Question","name":"二四法则是什么？","acceptedAnswer":{"@type":"Answer","text":"翻牌圈还有两张牌要发，把补牌数乘以 4；转牌圈还有一张，乘以 2。得到的数字接近你成牌的百分比。"}},{"@type":"Question","name":"底池赔率怎么算？","acceptedAnswer":{"@type":"Answer","text":"用要跟的筹码除以跟注之后的底池。底池 100、对手下注 50，你跟 50 进一个 200 的底池，50 ÷ 200 = 25%，所以至少要有 25% 的胜率才值得跟。"}},{"@type":"Question","name":"同花听牌成牌的概率有多大？","acceptedAnswer":{"@type":"Answer","text":"九张补牌，下一张成牌的概率大约 19.6%；如果转牌和河牌都能看到，从翻牌算到河牌大约 35%。"}},{"@type":"Question","name":"什么是隐含赔率？","acceptedAnswer":{"@type":"Answer","text":"隐含赔率是你成牌之后预计还能从对手那里多赢到的筹码。现在的价钱略差一点，但成牌后能赢一个大底池时，跟注仍然可能是对的。"}}]}]}
 </script>
 </head>
 <body>
@@ -55,7 +55,7 @@
 
 <main class="page" id="main">
   <div class="wrap">
-<nav class="crumbs" aria-label="当前位置"><a href="/zh/">幸运余烬游戏</a><span aria-current="page">概率和底池赔率</span></nav><h1>德州扑克概率入门：补牌和底池赔率</h1><p class="lede2">德州扑克里的大多数决定，归根到底是一次比较：我有多大机会赢，对手开的是什么价钱。两样小工具就能在心里算出来：补牌和底池赔率。</p><p class="byline">幸运余烬游戏 · 2026 年 12 月 6 日更新</p>
+<nav class="crumbs" aria-label="当前位置"><a href="/zh/">幸运余烬游戏</a><span aria-current="page">概率和底池赔率</span></nav><h1>德州扑克概率入门：补牌和底池赔率</h1><p class="lede2">德州扑克（德扑）里的大多数决定，归根到底是一次比较：我有多大机会赢，对手开的是什么价钱。两样小工具就能在心里算出来：补牌和底池赔率。</p><p class="byline">幸运余烬游戏 · 2026 年 12 月 7 日更新</p>
     <h2>补牌：能帮到你的牌</h2>
     <p><b>补牌</b>（Outs）是牌堆里还能让你反超的牌。你拿着 <span class="hand"><span class="pc r">A♥</span><span class="pc r">8♥</span></span>，公共牌是 <span class="hand"><span class="pc r">K♥</span><span class="pc r">7♥</span><span class="pc">2♣</span></span>，剩下的九张红心任何一张都能让你成同花，所以你有九张补牌。</p>
     <div class="table-wrap"><table><thead><tr><th>听牌</th><th>补牌数</th><th>下一张成牌</th><th>到河牌成牌（从翻牌算）</th></tr></thead><tbody>
@@ -95,6 +95,7 @@
     <h2>学的时候，让游戏帮你算</h2>
     <p><a href="/zh/lucky-poker/">幸运德州</a>每发一张牌都会显示你现在的胜率，你可以先自己估一个数，再对答案。有人全下时，牌桌上会列出每位玩家的胜率。和 AI 对手打完一场，AI 教练的复盘会把价钱不对的跟注和弃牌挑出来，两个数字摆在一起：你当时的胜率，和跟注需要的胜率。</p>
     <p>想拿自己打过的牌算一算，可以用免费的<a href="/zh/pot-odds-calculator/">底池赔率计算器</a>；想知道两手牌谁的胜算大，用<a href="/zh/poker-odds-calculator/">德州扑克胜率计算器</a>。</p>
+    <p class="next"><b>接着看：</b><a href="/zh/poker-probability-table/">德州扑克概率表完整版</a>、<a href="/zh/starting-hand-win-rates/">起手牌胜率表</a>、<a href="/zh/run-it-twice-insurance/">德扑保险和发两次</a>。</p>
     <h2>常见问题</h2>
     <div class="faq"><details class="qa"><summary>什么是补牌（Outs）？</summary><p>补牌是牌堆里还能让你反超的牌。同花听牌有 9 张补牌，两头顺子听牌有 8 张，卡顺听牌有 4 张。</p></details><details class="qa"><summary>二四法则是什么？</summary><p>翻牌圈还有两张牌要发，把补牌数乘以 4；转牌圈还有一张，乘以 2。得到的数字接近你成牌的百分比。</p></details><details class="qa"><summary>底池赔率怎么算？</summary><p>用要跟的筹码除以跟注之后的底池。底池 100、对手下注 50，你跟 50 进一个 200 的底池，50 ÷ 200 = 25%，所以至少要有 25% 的胜率才值得跟。</p></details><details class="qa"><summary>同花听牌成牌的概率有多大？</summary><p>九张补牌，下一张成牌的概率大约 19.6%；如果转牌和河牌都能看到，从翻牌算到河牌大约 35%。</p></details><details class="qa"><summary>什么是隐含赔率？</summary><p>隐含赔率是你成牌之后预计还能从对手那里多赢到的筹码。现在的价钱略差一点，但成牌后能赢一个大底池时，跟注仍然可能是对的。</p></details></div><aside class="cta-band"><div><p class="kicker">现在就试</p><h3>在 3D 牌桌上看胜率一张牌一张牌地变。</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/?lang=zh" target="_blank" rel="noopener" aria-label="在浏览器里免费玩幸运德州">Play</a></aside><h2>延伸阅读</h2><div class="linkcards"><a class="linkcard" href="/zh/poker-starting-hands/"><b>德州扑克起手牌表</b><span>什么位置打什么牌，新手能直接用的范围。</span></a><a class="linkcard" href="/zh/texas-holdem-hand-rankings/"><b>德州扑克牌型大小</b><span>十种牌型从大到小，附概率和比牌规则。</span></a><a class="linkcard" href="/zh/learn-poker-with-ai/"><b>用 AI 教练学德州</b><span>练习路线，以及怎么看懂复盘报告。</span></a><a class="linkcard" href="/zh/lucky-poker/"><b>幸运德州 Lucky Poker</b><span>免费的 3D 德州扑克游戏，带新手教学和 AI 教练。现在可玩。</span></a><a class="linkcard" href="/zh/how-to-win-texas-holdem/"><b>德州扑克怎么赢</b><span>新手必学的十条技巧和策略。</span></a><a class="linkcard" href="/zh/texas-holdem/"><b>德州扑克入门大全</b><span>规则、牌型、技巧和在线练习，一页串起来。</span></a><a class="linkcard" href="/zh/pot-odds-calculator/"><b>底池赔率计算器</b><span>这一注该不该跟？填上底池和下注就知道。</span></a><a class="linkcard" href="/zh/poker-odds-calculator/"><b>德州扑克胜率计算器</b><span>选好牌，看每手牌赢的概率。</span></a></div>
   </div>
