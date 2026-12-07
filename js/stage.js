@@ -8,11 +8,24 @@
 //       鼠标指到图标 → 图标放大、显示游戏名；点图标 → 跳到那款游戏；
 //       往下滚 → 火种上移淡出，滚到哪款游戏，火光就染上那款游戏的颜色；滚到“联系我们”火种再燃一次。
 // 图标是从页面里读的（每个 .game 的图标、名字、状态），以后页面上加一款游戏，这里自动多一个图标。
-// 不支持 WebGL2 时留着样式里的静态底图；系统设了“减少动态效果”时只画一帧（已经烧起来的样子）。
+// 不支持 WebGL2、或者没有显卡加速时留着样式里的静态底图；系统设了“减少动态效果”时只画一帧（已经烧起来的样子）。
 import * as THREE from '../vendor/three.module.js';
 
 const canvas = document.getElementById('stage');
-if (canvas) boot().catch(() => { /* 画不出来就用样式里的底图 */ });
+if (canvas && accelerated()) boot().catch(() => { /* 画不出来就用样式里的底图 */ });
+
+// 没有显卡加速（浏览器用处理器硬算）的机器上，这个画面一帧要零点几秒，整页都跟着卡：这种机器不画，露出静态底图。
+// 有显卡的手机和电脑不受影响。谷歌的测评机和抓取程序也属于没有显卡的这一类。
+function accelerated() {
+  try {
+    const gl = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: true });
+    if (!gl) return false;
+    let name = String(gl.getParameter(gl.RENDERER) || '');
+    if (/^webkit webgl$/i.test(name)) { const info = gl.getExtension('WEBGL_debug_renderer_info'); if (info) name = String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL) || ''); }
+    const lose = gl.getExtension('WEBGL_lose_context'); if (lose) lose.loseContext();
+    return !/swiftshader|llvmpipe|softpipe|software|basic render/i.test(name);
+  } catch (e) { return false; }
+}
 
 async function boot() {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
