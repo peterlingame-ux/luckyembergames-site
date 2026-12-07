@@ -1,0 +1,12 @@
+/* 幸运德州的商店入口（tools/site-store-badges.mjs 生成）。
+   上架前是两枚“准备中”的小标；上架后换成苹果和谷歌的官方下载徽章。
+   徽章是官方原图，不许改色、变形、加动画；两枚一样高，四周至少留出四分之一徽章高度的空。 */
+.stores { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; margin: 24px 0 0; }
+.store-badge { display: inline-flex; border-radius: 8px; }
+.store-badge img { display: block; width: auto; height: 46px; }
+.store-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.store-soon { display: inline-flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 16px; border-radius: 10px; border: 1px dashed var(--line2); font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.store-soon b { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: none; color: var(--ink); }
+.store-legal { flex-basis: 100%; max-width: 720px; margin: 4px 0 0; font-size: 11px; line-height: 1.55; color: var(--dim); }
+.game .stores { margin: 20px 0 0; }
+.game-copy > .stores { order: 6; } /* 首页手机版各块按顺序号排：跟在“开始玩”按钮后面、小字说明前面 */
