@@ -1,0 +1,61 @@
+FOR IMMEDIATE RELEASE
+
+Lucky Ember Games announces Lucky Poker: Hold'em Practice, a free 3D Texas Hold'em table that teaches while you play
+
+Playable now in the browser with nothing to install. iPhone and Android versions are in preparation.
+
+SHERIDAN, Wyo. – December 7, 2026 – Independent studio Lucky Ember Games today announced Lucky Poker: Hold'em Practice, a free 3D Texas Hold'em game built for learning. Players sit at the table in first person and play real hands against AI opponents or friends, while the game puts on screen the numbers a beginner usually has to guess at: the chance of winning, the strength of the hand, and every player's equity when the chips go in.
+
+Lucky Poker is playable now in any modern browser at https://luckyembergames.com/games/lucky-poker/. iPhone and Android versions are in preparation.
+
+A table that explains itself
+
+- A two-minute first lesson. Two guided hands teach the five things a new player has to do: fold a bad hand, raise a strong one, bet, check and call.
+- Live win odds and hand strength. On every turn the game shows what you hold and how often it wins from here.
+- An AI hint before you act. Not sure whether to fold, call or raise? Ask. Hints are available at tables with AI opponents only.
+- An AI coach after you play. After a session against AI opponents, the coach reviews your habits: how often you enter pots, when you raise, and where you give chips away.
+- An all-in scoreboard. When the chips go in, every player's equity is shown and updated card by card.
+- Hand rankings one tap away, for Hold'em and for Short Deck, and a history of the last 30 hands.
+
+Fair dealing, said plainly
+
+Every hand is shuffled fresh and dealt by the game server, and nobody's cards are sent to another player's device before showdown. The AI never sees your cards. There are three AI levels: easy, medium and pro. The pro level works out what you might hold from the way you bet, as a strong human player does.
+
+A 3D room with table service
+
+Lucky Poker is played from a first-person seat in a 3D room. The camera turns to whoever is acting, so players watch each other make their moves. Table service is one tap away: order a cold beer, a cocktail, a hot tea or a coffee and a waiter carries it to the seat, or send one to another player at the table. Drinks are for atmosphere and do not change the cards.
+
+Friends, modes and table rules
+
+A private table seats two to eight players. Open one, send the invite link or the six-digit room code, and friends join from their own phones or computers. Empty seats can be filled by AI or left empty.
+
+The game offers classic no-limit Texas Hold'em, Short Deck (6+) and two party modes for a table of friends. In one party mode the lowest stack is knocked out after each round until one player is left; in the other, the last player who has not won a pot pays a bounty to everyone else. Hosts can set the blinds, ante, table size and number of AI opponents, and turn on Run It Twice, all-in insurance, a fold limit, an action timer and a session length.
+
+Practice only, no real money
+
+Lucky Poker is intended for adults aged 18 and over. It does not offer real-money gambling or any chance to win money or prizes. Chips are free, have no cash value and cannot be exchanged for anything.
+
+"A beginner at a card table has to guess at the odds," said Lucky Ember Games. "We wanted a table where you can see them, and a coach that tells you afterwards what your habits are."
+
+Availability
+
+- Web: available now, free, no download: https://luckyembergames.com/games/lucky-poker/
+- iPhone and Android: in preparation
+- Languages: English, Chinese, Spanish, Korean and Japanese
+- Price: free
+
+Press kit
+
+Screenshots in landscape and portrait, the logo, the game icon and a gameplay video are at https://luckyembergames.com/press/
+
+About Lucky Ember Games
+
+Lucky Ember Games is an independent video game studio founded in 2026. It designs, builds and operates its own 3D games for phones and the web. Lucky Poker: Hold'em Practice is its first release. The studio is also making Mistvale, a xianxia action adventure, Shanhai Beast Tamer, a survival roguelite, and Crypto Bar, a neon district life sim. None of its games offers real-money gambling. The company is registered in the United States as Lucky Ember Games LLC.
+
+Contact
+
+Lucky Ember Games
+info@luckyembergames.com
+https://luckyembergames.com/
+
+###

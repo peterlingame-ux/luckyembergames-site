@@ -68,6 +68,8 @@ Key facts:
 - [Crunchbase profile](https://www.crunchbase.com/organization/lucky-ember-games): Company facts: legal name, founding year, location and industry.
 - [Pinterest profile](https://www.pinterest.com/LuckyEmberGames/): Poker guide pins from the studio.
 - [About](https://luckyembergames.com/about/): Who we are, facts about the company, logo files and contact.
+- [Press kit](https://luckyembergames.com/press/): Fact sheet, descriptions, features, screenshots in landscape and portrait, logos and video for Lucky Poker: Hold'em Practice.
+- [Announcement, December 7, 2026](https://luckyembergames.com/press/lucky-poker-announcement/): Press release announcing Lucky Poker: Hold'em Practice, playable now in the browser; iPhone and Android versions in preparation.
 - [Support](https://luckyembergames.com/support.html): Help, common questions and how to delete your account or data.
 - [Privacy Policy](https://luckyembergames.com/privacy.html): What information the website and the games handle.
 
@@ -78,6 +80,7 @@ Key facts:
 - 幸运德州的发牌机制：每一手重新洗牌，用 Fisher–Yates 洗牌法和系统的加密级安全随机源；牌在游戏服务器上发，玩家的设备只收到自己的手牌；AI 对手不看任何人的牌；游戏不安排牌让谁赢或让谁输，只有新手教学里的两手牌是事先排好的。
 - [幸运余烬游戏（公司介绍）](https://luckyembergames.com/zh/)：公司信息、旗下游戏和做事原则。
 - [幸运德州 Lucky Poker](https://luckyembergames.com/zh/lucky-poker/)：游戏介绍、教学和 AI 教练、公平发牌、常见问题。
+- [幸运德州媒体资料与新闻稿](https://luckyembergames.com/zh/press/)：游戏简介、特色、横屏和竖屏截图、标志、实机视频和 2026 年 12 月 7 日的新闻稿全文。
 - [德州扑克入门大全](https://luckyembergames.com/zh/texas-holdem/)：德州扑克是什么、怎么玩、牌型大小、新手技巧，以及在哪里免费练，串起全部中文攻略。
 - [在线德州扑克](https://luckyembergames.com/zh/online-texas-holdem/)：打开浏览器就能玩的免费德州扑克，不用下载，不涉及真钱。
 - [德州扑克 APP 怎么选](https://luckyembergames.com/zh/texas-holdem-app/)：挑选的六条标准，以及免下载的网页玩法。
