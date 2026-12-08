@@ -14,6 +14,7 @@ Key facts:
 - [Mistvale](https://luckyembergames.com/games/mistvale/): Original xianxia action adventure set in one hidden mountain valley, with hands-on third-person combat and five paths of cultivation. Playable now in a web browser as an early version. Play at https://play.mistvalegame.com/
 - [Shanhai Beast Tamer](https://luckyembergames.com/games/shanhai-beast-tamer/): Survival roguelite drawn from the Classic of Mountains and Seas. Lead three of twelve divine beasts; five elements; seven modes. In development.
 - [Crypto Bar](https://luckyembergames.com/games/crypto-bar/): 3D neon district life sim. Walk, drink, drive and meet other players; trade futures on an in-game phone at live market prices with play money only. No real trading, deposits or prizes. In development.
+- [Official Lucky Poker links](https://luckyembergames.com/official/): the only official places to find the game (website luckyembergames.com, the browser game at lucky-poker.peterlingame.workers.dev, the App Store and Google Play pages of Lucky Poker: Hold'em Practice by Lucky Ember Games, package com.luckyembergames.luckypoker, App Store ID 6840369358), the official accounts, and how to tell it from the many unrelated apps called "Lucky Poker". Lucky Poker never takes deposits, never pays cash or rewards, has no agents or support chat groups, and does not distribute an APK. Chinese page: https://luckyembergames.com/zh/official/
 
 ## How Lucky Poker deals the cards
 - Every hand uses a freshly shuffled deck: a Fisher–Yates shuffle driven by the system's cryptographically secure random number generator, with rounding bias removed.
@@ -93,9 +94,10 @@ Key facts:
 - [幸运余烬游戏（公司介绍）](https://luckyembergames.com/zh/)：公司信息、旗下游戏和做事原则。
 - [幸运德州 Lucky Poker](https://luckyembergames.com/zh/lucky-poker/)：游戏介绍、教学和 AI 教练、公平发牌、常见问题。
 - [幸运德州媒体资料与新闻稿](https://luckyembergames.com/zh/press/)：游戏简介、特色、横屏和竖屏截图、标志、实机视频和 2026 年 12 月 7 日的新闻稿全文。
+- [幸运德州官方入口：怎么认正版，防冒充](https://luckyembergames.com/zh/official/)：官方网站、网页版入口、应用商店页面、官方账号和联系邮箱；同名的应用和安装包很多，这里说明怎么核对，以及我们绝不会做的五件事（不收钱、不能提现、没有代理和客服群、不发安装包、不要证件和验证码）。
 - [德州扑克入门大全](https://luckyembergames.com/zh/texas-holdem/)：德州扑克是什么、怎么玩、牌型大小、新手技巧，以及在哪里免费练，串起全部中文攻略。
-- [在线德州扑克](https://luckyembergames.com/zh/online-texas-holdem/)：打开浏览器就能玩的免费德州扑克，不用下载，不涉及真钱。
-- [德州扑克 APP 怎么选](https://luckyembergames.com/zh/texas-holdem-app/)：挑选的六条标准，以及免下载的网页玩法。
+- [在线德州扑克（德州扑克在线玩）](https://luckyembergames.com/zh/online-texas-holdem/)：打开浏览器就能在线玩的免费德州扑克，不用下载，一个人对 AI 或和朋友开桌都行，不涉及真钱。
+- [德州APP怎么选](https://luckyembergames.com/zh/texas-holdem-app/)：下载德州扑克 APP 前看的六条标准、幸运德州 APP 的官方下载入口，以及免下载的网页玩法。
 - [德州扑克怎么赢](https://luckyembergames.com/zh/how-to-win-texas-holdem/)：新手必学的十条技巧和策略。
 - [同花和顺子哪个大](https://luckyembergames.com/zh/what-beats-what/)：牌型比大小速查和平局规则。
 - [在家怎么打德州扑克](https://luckyembergames.com/zh/home-game-setup/)：筹码分配、盲注表、发牌顺序和常见的约定。
