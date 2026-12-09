@@ -48,6 +48,7 @@ Key facts:
 - [Poker blinds explained](https://luckyembergames.com/guides/poker-blinds-explained/): Small blind, big blind, who posts them and in what order, plus antes and straddles.
 - [How to deal Texas Hold'em](https://luckyembergames.com/guides/how-to-deal-texas-holdem/): Shuffle, cut, dealing order, burn cards, and what to do after a misdeal.
 - [Poker showdown rules](https://luckyembergames.com/guides/poker-showdown-rules/): Who shows first, when you may muck, all-ins, split pots and side pots.
+- [What is a kicker in poker](https://luckyembergames.com/guides/what-is-a-kicker-in-poker/): The side card that breaks ties: how many kickers each hand has, how they are compared, six worked examples.
 - [Texas Hold'em with 2 players](https://luckyembergames.com/guides/texas-holdem-2-players-heads-up/): Heads-up rules for the blinds and the order of play, and how the game changes from 2 to 10 players.
 - [Texas Hold'em vs poker](https://luckyembergames.com/guides/texas-holdem-vs-poker/): How hold'em differs from Omaha, five-card draw and seven-card stud, and what no-limit means.
 - [Poker tournament vs cash game](https://luckyembergames.com/guides/poker-tournament-vs-cash-game/): Rising blinds, formats, the bubble and the paid places, and how the play differs.
