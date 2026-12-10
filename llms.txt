@@ -58,6 +58,10 @@ Key facts:
 - [Poker odds chart](https://luckyembergames.com/guides/poker-odds-chart/): Starting hands, the flop, draws and made hands: the probabilities in seven tables.
 - [Practice poker against AI](https://luckyembergames.com/guides/practice-poker-against-ai/): Free single-player Texas Hold'em in a browser, with a routine you can follow alone.
 
+## Magazine
+- [Lucky Poker Magazine](https://luckyembergames.com/magazine/): Free digital magazine about Texas Hold'em from Lucky Ember Games. Issue 01 (December 2026, 32 pages) as a PDF in English, Simplified Chinese and Traditional Chinese.
+- [Why is it called Texas Hold'em?](https://luckyembergames.com/magazine/why-is-it-called-texas-holdem/): The cover story of issue 01. Named after Texas; by tradition first dealt in Robstown in the early 1900s (Texas H.C.R. No. 109, 2007); at first just called hold'em; taken to Las Vegas in the 1960s (accounts say 1963 or 1967); who added "Texas" is not on record. Sources listed.
+
 ## Tools
 - [Texas Hold'em odds calculator](https://luckyembergames.com/tools/poker-odds-calculator/): Free hand-versus-hand equity calculator for up to six hands, known or random, with or without a board. Exact when two or fewer cards are unknown, otherwise 60,000 simulated deals.
 - [Pot odds calculator](https://luckyembergames.com/tools/pot-odds-calculator/): Enter the pot and the bet to call; shows pot odds, the equity needed and the chance a draw comes in.
@@ -131,3 +135,5 @@ Key facts:
 - [德扑保险和发两次](https://luckyembergames.com/zh/run-it-twice-insurance/)：保险赔率表怎么看，发两次（跑马）的规则。
 - [德州扑克单机版网页版](https://luckyembergames.com/zh/single-player-texas-holdem/)：免下载，一个人和 AI 对打练牌。
 - [边池计算器](https://luckyembergames.com/zh/side-pot-calculator/)：全下之后主池、边池怎么分，每人拿回多少。
+- [《幸运德州》杂志](https://luckyembergames.com/zh/magazine/)：幸运余烬游戏出品的免费德州扑克（德扑）电子杂志，创刊号 2026 年 12 月出刊，32 页，简体、繁体、英文三个版本的 PDF 免费下载。
+- [德州扑克为什么叫“德州”](https://luckyembergames.com/zh/magazine/why-is-it-called-texas-holdem/)：创刊号封面故事。“德州”指德克萨斯州；按传统说法第一手牌 20 世纪初发在罗布斯敦（2007 年德州议会 HCR 109 号决议）；起初只叫 hold'em；六十年代传到拉斯维加斯（一说 1963 年，一说 1967 年）；谁加上“德州”没有记载。附资料来源。
