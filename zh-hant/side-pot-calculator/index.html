@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>德州撲克邊池計算器：All in 之後主池、邊池怎麼分</title>
+<meta name="description" content="免費的德州撲克（德撲）邊池計算器：填上每個人放進底池的籌碼、誰棄了牌，自動算出主池和每個邊池、誰有資格贏、每人拿回多少。">
+<meta name="keywords" content="德州撲克邊池計算器, 德撲邊池計算, 德撲邊池怎麼結算, 德州撲克all in分錢, 德撲allin贏了怎麼分, 德撲邊池規則, 德撲邊池是什麼意思, 主池邊池怎麼算, 幸運德州">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://luckyembergames.com/zh-hant/side-pot-calculator/">
+<meta property="og:title" content="德州撲克邊池計算器：All in 之後主池、邊池怎麼分">
+<meta property="og:description" content="免費的德州撲克（德撲）邊池計算器：填上每個人放進底池的籌碼、誰棄了牌，自動算出主池和每個邊池、誰有資格贏、每人拿回多少。">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="德州撲克邊池計算器：All in 之後主池、邊池怎麼分">
+<meta name="twitter:description" content="免費的德州撲克（德撲）邊池計算器：填上每個人放進底池的籌碼、誰棄了牌，自動算出主池和每個邊池、誰有資格贏、每人拿回多少。">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/zh-hant/side-pot-calculator/">
+<link rel="alternate" hreflang="en" href="https://luckyembergames.com/tools/side-pot-calculator/">
+<link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/side-pot-calculator/">
+<link rel="alternate" hreflang="zh-Hant" href="https://luckyembergames.com/zh-hant/side-pot-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/tools/side-pot-calculator/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=24">
+<link rel="stylesheet" href="/css/tools.css?v=2">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"幸運餘燼遊戲","item":"https://luckyembergames.com/zh-hant/"},{"@type":"ListItem","position":2,"name":"邊池計算器","item":"https://luckyembergames.com/zh-hant/side-pot-calculator/"}]},{"@type":"WebApplication","name":"德州撲克邊池計算器","url":"https://luckyembergames.com/zh-hant/side-pot-calculator/","description":"免費的德州撲克（德撲）邊池計算器：填上每個人放進底池的籌碼、誰棄了牌，自動算出主池和每個邊池、誰有資格贏、每人拿回多少。","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"zh-Hant","image":"https://luckyembergames.com/img/og.jpg","datePublished":"2026-12-07","dateModified":"2026-12-07","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Lucky Ember Games","alternateName":"幸運餘燼遊戲","url":"https://luckyembergames.com/"},"publisher":{"@id":"https://luckyembergames.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"德撲的邊池是什麼意思？","acceptedAnswer":{"@type":"Answer","text":"有人全下的籌碼比別人下的少時，別人多下的那部分單獨放成一個池，叫邊池。全下的人贏不了邊池，只能贏主池。"}},{"@type":"Question","name":"德州撲克 All in 贏了怎麼分錢？","acceptedAnswer":{"@type":"Answer","text":"全下的人最多從每個對手那裡贏走和自己全下數目一樣多的籌碼，這部分合起來是主池。其餘的籌碼是邊池，歸剩下幾個人裡牌最大的。"}},{"@type":"Question","name":"邊池怎麼計算？","acceptedAnswer":{"@type":"Answer","text":"先在沒棄牌的人裡找出放得最少的數，每人拿出這麼多合成主池；剩下的籌碼在其餘的人之間重複這一步，每切一次多一個邊池。"}},{"@type":"Question","name":"全下的人能贏邊池嗎？","acceptedAnswer":{"@type":"Answer","text":"不能。一個池只有把這一層籌碼放夠的人才有資格贏。籌碼最少的人就算牌最大，也只能拿主池。"}},{"@type":"Question","name":"棄牌的人放進去的籌碼怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"留在池裡，不退。棄牌的人不能贏任何一個池，但他的籌碼照樣一層一層分進主池和邊池。"}},{"@type":"Question","name":"最大的那一注沒人跟怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"沒人跟的部分不算進任何池，攤牌之前就退給下注的人。"}}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav scrolled" id="nav" lang="en">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="當前位置"><a href="/zh-hant/">幸運餘燼遊戲</a><span aria-current="page">邊池計算器</span></nav><h1>德州撲克邊池計算器</h1><p class="lede2">填上每個人這手牌一共放進底池多少籌碼，計算器會算出主池和每一個邊池，告訴你每個池誰有資格贏；再給沒棄牌的人選好攤牌名次，就能看到每個人拿回多少。德撲裡有人 All in 之後怎麼分錢，用它一算就清楚。</p><p class="byline">幸運餘燼遊戲 · 2026 年 12 月 7 日更新</p>
+<div class="tool" data-tool="sidepot"><noscript><p>這個工具需要打開瀏覽器的 JavaScript 才能用。</p></noscript></div>
+<h2>怎麼用</h2>
+    <ol>
+      <li><b>放進去的籌碼。</b>每個人這手牌從頭到尾一共放進底池多少，盲注和前注也算。</li>
+      <li><b>已棄牌。</b>中途棄牌的人打上勾。他放進去的籌碼留在池裡，但他不能贏。</li>
+      <li><b>攤牌名次。</b>牌最大的選「牌最大」，其次選「第 2 大」，依次往下。兩個人牌一樣大，就選同一個名次，這個池會平分。</li>
+    </ol>
+    <p>打開時預設的例子是最常見的情況：一個人全下 500，另外兩個人各放了 1,500。主池是 1,500，邊池是 2,000。</p>
+
+    <h2>邊池是怎麼來的</h2>
+    <p>規則只有一句：<b>你最多只能從每個對手那裡贏走和你自己放進去一樣多的籌碼。</b>有人籌碼不夠、全下的數目比別人少，底池就要在他這個數目上切一刀。</p>
+    <ol>
+      <li>在沒棄牌的人裡找出放得最少的那個數。每個人都拿出這麼多（棄牌的人放得不夠就全拿出來），合起來是<b>主池</b>，沒棄牌的人都有資格贏。</li>
+      <li>剩下的籌碼，在還有籌碼剩在裡面的人中間重複上一步，得到第一個<b>邊池</b>。第一步裡全下的那個人和這個池沒有關係。</li>
+      <li>一直切到籌碼分完。如果最上面一層只來自一個人，說明這部分沒人跟，直接退給他。</li>
+    </ol>
+    <p>攤牌時先分邊池，從最後形成的那個分起，最後分主池。</p>
+
+    <h2>四個例子</h2>
+    <div class="table-wrap"><table style="min-width:600px"><thead><tr><th>每人放進去</th><th>分成幾個池</th><th>如果籌碼最少的人牌最大</th></tr></thead><tbody><tr><td>甲 500（全下）、乙 1,500、丙 1,500</td><td>主池 1,500（甲乙丙）· 邊池 2,000（乙丙）</td><td>甲贏 1,500。乙、丙裡牌大的贏 2,000。</td></tr><tr><td>甲 300、乙 800、丙 2,000、丁 2,000</td><td>主池 1,200（四人）· 邊池 1,500（乙丙丁）· 邊池 2,400（丙丁）</td><td>甲贏 1,200。乙丙丁裡最大的贏 1,500。丙、丁裡大的贏 2,400。</td></tr><tr><td>甲放了 200 後棄牌、乙 500（全下）、丙 1,200、丁 1,200</td><td>主池 1,700（乙丙丁）· 邊池 1,400（丙丁）</td><td>乙贏 1,700，裡面包括甲留下的 200。丙、丁裡大的贏 1,400。</td></tr><tr><td>甲 500（全下）、乙 900（全下）、丙 2,500</td><td>主池 1,500（甲乙丙）· 邊池 800（乙丙）· 1,600 退給丙</td><td>甲贏 1,500。乙、丙裡大的贏 800。沒人跟的 1,600 退回給丙。</td></tr></tbody></table></div>
+
+    <h2>最容易弄錯的地方</h2>
+    <ul>
+      <li><b>「全下的人贏了，就全拿走。」</b>不對。他只能拿主池，邊池歸其餘幾個人裡牌最大的。</li>
+      <li><b>忘了棄牌的人的籌碼。</b>棄牌的人放進去的籌碼不退，和別人的一樣一層一層分進各個池。</li>
+      <li><b>只算最後一輪的下注。</b>要按每個人整手牌一共放進去的數來算。</li>
+      <li><b>除不盡的零頭。</b>平分時多出來的一個籌碼，一般給莊位左手邊的第一個人。</li>
+    </ul>
+    <p>加注要加多少、全下的數目不夠一次完整加注時怎麼辦，這些下注規則見<a href="/zh-hant/poker-betting-rules/">德州撲克加注規則和 All in 規則</a>；攤牌時誰先亮牌、牌一樣大怎麼辦，見<a href="/zh-hant/showdown-rules/">攤牌規則</a>。</p>
+
+    <h2>或者讓遊戲替你算</h2>
+    <p>在<a href="/zh-hant/lucky-poker/">幸運德州</a>裡，不管是和 AI 對手打還是和朋友開私人牌桌，主池、邊池都由遊戲自動算好、自動分。瀏覽器裡打開就能玩，籌碼免費。幸運德州只面向 18 歲以上的成年人，不涉及真錢，籌碼沒有現金價值。</p>
+<h2>常見問題</h2><div class="faq"><details class="qa"><summary>德撲的邊池是什麼意思？</summary><p>有人全下的籌碼比別人下的少時，別人多下的那部分單獨放成一個池，叫邊池。全下的人贏不了邊池，只能贏主池。</p></details><details class="qa"><summary>德州撲克 All in 贏了怎麼分錢？</summary><p>全下的人最多從每個對手那裡贏走和自己全下數目一樣多的籌碼，這部分合起來是主池。其餘的籌碼是邊池，歸剩下幾個人裡牌最大的。</p></details><details class="qa"><summary>邊池怎麼計算？</summary><p>先在沒棄牌的人裡找出放得最少的數，每人拿出這麼多合成主池；剩下的籌碼在其餘的人之間重複這一步，每切一次多一個邊池。</p></details><details class="qa"><summary>全下的人能贏邊池嗎？</summary><p>不能。一個池只有把這一層籌碼放夠的人才有資格贏。籌碼最少的人就算牌最大，也只能拿主池。</p></details><details class="qa"><summary>棄牌的人放進去的籌碼怎麼辦？</summary><p>留在池裡，不退。棄牌的人不能贏任何一個池，但他的籌碼照樣一層一層分進主池和邊池。</p></details><details class="qa"><summary>最大的那一注沒人跟怎麼辦？</summary><p>沒人跟的部分不算進任何池，攤牌之前就退給下注的人。</p></details></div><aside class="cta-band"><div><p class="kicker">不想自己算</p><h3>幸運德州會自動分好主池和邊池。籌碼免費，不涉及真錢，僅限 18 歲以上。</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/?lang=zh" target="_blank" rel="noopener" aria-label="在瀏覽器裡免費玩幸運德州">Play</a></aside><h2>延伸閱讀</h2><div class="linkcards"><a class="linkcard" href="/zh-hant/poker-betting-rules/"><b>加注規則和 All in 規則</b><span>最小加注多少，All in 之後怎麼分。</span></a><a class="linkcard" href="/zh-hant/showdown-rules/"><b>德州撲克攤牌規則</b><span>誰先亮牌，牌一樣大怎麼分。</span></a><a class="linkcard" href="/zh-hant/pot-odds-calculator/"><b>底池賠率計算器</b><span>輸入底池和要跟的注，看該不該跟。</span></a><a class="linkcard" href="/zh-hant/texas-holdem-rules/"><b>德州撲克規則</b><span>新手十分鐘看懂怎麼玩。</span></a></div>
+  </div>
+</main>
+
+<footer class="footer" lang="en">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Tools</a>
+        <a href="/about/">About</a>
+        <a href="/official/">Official Links</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">中文</a>
+        <a href="/zh/side-pot-calculator/" lang="zh-Hans" hreflang="zh-Hans">简体</a>
+      </nav>
+    </div>
+    <nav class="foot-zh" aria-label="中文導覽" lang="zh-Hant" style="margin:0 0 26px;letter-spacing:.08em">
+      <a href="/zh-hant/lucky-poker/">幸運德州</a>
+      <a href="/zh-hant/online-texas-holdem/">線上德州撲克</a>
+      <a href="/zh-hant/texas-holdem-app/">德州APP</a>
+      <a href="/zh-hant/texas-holdem/">德州撲克入門</a>
+      <a href="/zh-hant/texas-holdem-club/">德州撲克俱樂部</a>
+      <a href="/zh-hant/safe-fair-poker/">安全的德州撲克</a>
+      <a href="/zh-hant/official/">官方入口</a>
+    </nav>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+<script src="/js/tools.zh-hant.js?v=2" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bf2f543717dc4c08b3b5018f16dffd1b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

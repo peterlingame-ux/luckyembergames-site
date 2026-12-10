@@ -8,6 +8,7 @@ Key facts:
 - None of the studio's games offers real-money gambling. Virtual chips and coins have no cash value and cannot be cashed out or traded for prizes.
 - Lucky Poker is intended for adults aged 18 and over.
 - The site is in English, with a Chinese section at https://luckyembergames.com/zh/ (the game, the rules, hand rankings, odds, starting hands, positions, a glossary and more). Chinese titles: Lucky Poker is 幸运德州; Mistvale is 藏仙谷; Shanhai Beast Tamer is 山海御兽. The company's Chinese name is 幸运余烬.
+- Every Chinese page also has a Traditional Chinese version under https://luckyembergames.com/zh-hant/ (same addresses with /zh-hant/ in place of /zh/, same content in Traditional script, Taiwan wording: 德州撲克, 德撲, 線上德州撲克, 德州撲克俱樂部).
 
 ## Games
 - [Lucky Poker: Hold'em Practice](https://luckyembergames.com/games/lucky-poker/): Free 3D Texas Hold'em game for learning and practice, played in first person at a 3D table. Teaching tools: a guided first lesson (two hands, nine steps), live win probability, hand-strength hints, AI hints on your turn and an AI coach report after each session against AI opponents (playing style, eight key frequencies compared with a strong player, readable habits, costliest mistakes). AI opponents at three levels (Easy, Medium, Pro). Private tables for two to eight friends by invite link or six-digit room code. Modes: classic no-limit Hold'em, Short Deck and two party modes. Five languages (English, Chinese, Spanish, Korean, Japanese). No real money: chips are free, cannot be bought and have no cash value. Adults 18+. Chinese page: https://luckyembergames.com/zh/lucky-poker/ . Play at https://lucky-poker.peterlingame.workers.dev/
@@ -100,6 +101,7 @@ Key facts:
 - [德州扑克入门大全](https://luckyembergames.com/zh/texas-holdem/)：德州扑克是什么、怎么玩、牌型大小、新手技巧，以及在哪里免费练，串起全部中文攻略。
 - [在线德州扑克（德州扑克在线玩）](https://luckyembergames.com/zh/online-texas-holdem/)：打开浏览器就能在线玩的免费德州扑克，不用下载，一个人对 AI 或和朋友开桌都行，不涉及真钱。
 - [德州APP怎么选](https://luckyembergames.com/zh/texas-holdem-app/)：下载德州扑克 APP 前看的六条标准、幸运德州 APP 的官方下载入口，以及免下载的网页玩法。
+- [德州扑克俱乐部是什么](https://luckyembergames.com/zh/texas-holdem-club/)：线下俱乐部、APP 里的线上俱乐部和朋友私人局的区别，线上俱乐部私下用真钱结算的风险，以及怎么用私人牌桌和朋友开一个不涉及真钱的德扑俱乐部局。
 - [德州扑克怎么赢](https://luckyembergames.com/zh/how-to-win-texas-holdem/)：新手必学的十条技巧和策略。
 - [同花和顺子哪个大](https://luckyembergames.com/zh/what-beats-what/)：牌型比大小速查和平局规则。
 - [在家怎么打德州扑克](https://luckyembergames.com/zh/home-game-setup/)：筹码分配、盲注表、发牌顺序和常见的约定。

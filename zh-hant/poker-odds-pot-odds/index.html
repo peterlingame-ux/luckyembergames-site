@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>德州撲克機率怎麼算：德撲補牌、底池賠率和二四法則（附速查表）</title>
+<meta name="description" content="德州撲克（德撲）怎麼算機率？先數補牌，用「二四法則」換成勝率，再和底池賠率比一比。附常見聽牌的成牌機率表、不同下注大小需要的勝率表，以及翻牌前全下的常見勝率。">
+<meta name="keywords" content="德州撲克機率, 德撲機率, 德州撲克機率表, 底池賠率, 底池賠率怎麼算, 德撲賠率, 補牌, Outs, 二四法則, 隱含賠率, 幸運德州">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://luckyembergames.com/zh-hant/poker-odds-pot-odds/">
+<meta property="og:title" content="德州撲克機率怎麼算：德撲補牌、底池賠率和二四法則（附速查表）">
+<meta property="og:description" content="德州撲克（德撲）怎麼算機率？先數補牌，用「二四法則」換成勝率，再和底池賠率比一比。附常見聽牌的成牌機率表、不同下注大小需要的勝率表，以及翻牌前全下的常見勝率。">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="德州撲克機率怎麼算：德撲補牌、底池賠率和二四法則（附速查表）">
+<meta name="twitter:description" content="德州撲克（德撲）怎麼算機率？先數補牌，用「二四法則」換成勝率，再和底池賠率比一比。附常見聽牌的成牌機率表、不同下注大小需要的勝率表，以及翻牌前全下的常見勝率。">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/zh-hant/poker-odds-pot-odds/">
+<link rel="alternate" hreflang="en" href="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/poker-odds-pot-odds/">
+<link rel="alternate" hreflang="zh-Hant" href="https://luckyembergames.com/zh-hant/poker-odds-pot-odds/">
+<link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=24">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"幸運餘燼遊戲","item":"https://luckyembergames.com/zh-hant/"},{"@type":"ListItem","position":2,"name":"機率和底池賠率","item":"https://luckyembergames.com/zh-hant/poker-odds-pot-odds/"}]},{"@type":"Article","headline":"德州撲克機率入門：補牌和底池賠率","description":"德州撲克（德撲）怎麼算機率？先數補牌，用「二四法則」換成勝率，再和底池賠率比一比。附常見聽牌的成牌機率表、不同下注大小需要的勝率表，以及翻牌前全下的常見勝率。","datePublished":"2026-12-06","dateModified":"2026-12-07","inLanguage":"zh-Hant","mainEntityOfPage":"https://luckyembergames.com/zh-hant/poker-odds-pot-odds/","image":"https://luckyembergames.com/img/og.jpg","author":{"@type":"Organization","name":"Lucky Ember Games","alternateName":"幸運餘燼遊戲","url":"https://luckyembergames.com/"},"publisher":{"@id":"https://luckyembergames.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"什麼是補牌（Outs）？","acceptedAnswer":{"@type":"Answer","text":"補牌是牌堆裡還能讓你反超的牌。同花聽牌有 9 張補牌，兩頭順子聽牌有 8 張，卡順聽牌有 4 張。"}},{"@type":"Question","name":"二四法則是什麼？","acceptedAnswer":{"@type":"Answer","text":"翻牌圈還有兩張牌要發，把補牌數乘以 4；轉牌圈還有一張，乘以 2。得到的數字接近你成牌的百分比。"}},{"@type":"Question","name":"底池賠率怎麼算？","acceptedAnswer":{"@type":"Answer","text":"用要跟的籌碼除以跟注之後的底池。底池 100、對手下注 50，你跟 50 進一個 200 的底池，50 ÷ 200 = 25%，所以至少要有 25% 的勝率才值得跟。"}},{"@type":"Question","name":"同花聽牌成牌的機率有多大？","acceptedAnswer":{"@type":"Answer","text":"九張補牌，下一張成牌的機率大約 19.6%；如果轉牌和河牌都能看到，從翻牌算到河牌大約 35%。"}},{"@type":"Question","name":"什麼是隱含賠率？","acceptedAnswer":{"@type":"Answer","text":"隱含賠率是你成牌之後預計還能從對手那裡多贏到的籌碼。現在的價錢略差一點，但成牌後能贏一個大底池時，跟注仍然可能是對的。"}}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav scrolled" id="nav" lang="en">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="當前位置"><a href="/zh-hant/">幸運餘燼遊戲</a><span aria-current="page">機率和底池賠率</span></nav><h1>德州撲克機率入門：補牌和底池賠率</h1><p class="lede2">德州撲克（德撲）裡的大多數決定，歸根到底是一次比較：我有多大機會贏，對手開的是什麼價錢。兩樣小工具就能在心裡算出來：補牌和底池賠率。</p><p class="byline">幸運餘燼遊戲 · 2026 年 12 月 7 日更新</p>
+    <h2>補牌：能幫到你的牌</h2>
+    <p><b>補牌</b>（Outs）是牌堆裡還能讓你反超的牌。你拿著 <span class="hand"><span class="pc r">A♥</span><span class="pc r">8♥</span></span>，公共牌是 <span class="hand"><span class="pc r">K♥</span><span class="pc r">7♥</span><span class="pc">2♣</span></span>，剩下的九張紅心任何一張都能讓你成同花，所以你有九張補牌。</p>
+    <div class="table-wrap"><table><thead><tr><th>聽牌</th><th>補牌數</th><th>下一張成牌</th><th>到河牌成牌（從翻牌算）</th></tr></thead><tbody>
+      <tr><td><b>同花聽牌 + 兩頭順子聽牌</b></td><td>15</td><td>32.6%</td><td>54.1%</td></tr>
+      <tr><td><b>同花聽牌</b></td><td>9</td><td>19.6%</td><td>35.0%</td></tr>
+      <tr><td><b>兩頭順子聽牌</b></td><td>8</td><td>17.4%</td><td>31.5%</td></tr>
+      <tr><td><b>兩張高牌等一對</b></td><td>6</td><td>13.0%</td><td>24.1%</td></tr>
+      <tr><td><b>一對等兩對或三條</b></td><td>5</td><td>10.9%</td><td>20.4%</td></tr>
+      <tr><td><b>卡順聽牌</b></td><td>4</td><td>8.7%</td><td>16.5%</td></tr>
+      <tr><td><b>口袋對子等三條</b></td><td>2</td><td>4.3%</td><td>8.4%</td></tr>
+    </tbody></table></div>
+    <p class="note">「下一張成牌」按轉牌到河牌算（還有 46 張沒見過的牌）。只有真能贏的牌才算補牌：一張紅心讓你成了同花，卻同時讓公共牌成對，別人可能已經是葫蘆。</p>
+    <h2>二四法則</h2>
+    <p>不用背表。<b>翻牌圈把補牌數乘以 4，轉牌圈乘以 2</b>，得到的數字就接近你成牌的百分比。九張補牌，翻牌圈大約 36%，轉牌圈大約 18%；真實數字是 35.0% 和 19.6%，足夠拿來做決定。</p>
+    <p>乘以 4 的數字只在「一個價錢能看完兩張牌」的時候用，比如有人已經全下。如果轉牌還可能再面對一次下注，就一張一張算，乘以 2。</p>
+    <h2>底池賠率：跟注的價錢</h2>
+    <p><b>底池賠率</b>告訴你至少要有多大勝率，跟注才不虧。算法是：<b>要跟的籌碼 ÷ 跟注之後的底池</b>。</p>
+    <p>底池 100，對手下注 50。你要跟 50，跟完以後底池是 200：50 ÷ 200 = 25%。只要你贏的次數超過四次裡一次，長期跟注就是賺的；不夠就棄牌。</p>
+    <div class="table-wrap"><table><thead><tr><th>對手下注</th><th>你至少需要的勝率</th></tr></thead><tbody>
+      <tr><td><b>三分之一底池</b></td><td>20%</td></tr>
+      <tr><td><b>半個底池</b></td><td>25%</td></tr>
+      <tr><td><b>三分之二底池</b></td><td>28.6%</td></tr>
+      <tr><td><b>一個底池</b></td><td>33.3%</td></tr>
+      <tr><td><b>兩倍底池</b></td><td>40%</td></tr>
+    </tbody></table></div>
+    <h2>把兩樣合起來用</h2>
+    <p>轉牌圈你有同花聽牌：九張補牌，大約 18%。對手下注半個底池，你需要 25%。價錢不合適，應該棄牌，除非你估計同花來了以後還能在河牌多贏不少。這部分「將來能多贏的錢」叫<b>隱含賠率</b>。</p>
+    <p>換一個條件：你同時還有兩頭順子聽牌，一共 15 張補牌，大約 30%。同樣的下注，這次明顯該跟。</p>
+    <h2>翻牌前全下：常見的對局</h2>
+    <div class="table-wrap"><table><thead><tr><th>情況</th><th>例子</th><th>大致勝率</th></tr></thead><tbody>
+      <tr><td><b>大對子對小對子</b></td><td>K-K 對 9-9</td><td>80% 對 20%</td></tr>
+      <tr><td><b>對子對兩張更大的牌</b></td><td>Q-Q 對 A-K</td><td>55% 對 45%</td></tr>
+      <tr><td><b>對子對一張更大的牌</b></td><td>J-J 對 A-9</td><td>70% 對 30%</td></tr>
+      <tr><td><b>大牌相同，踢腳更好</b></td><td>A-K 對 A-Q</td><td>70% 對 30%</td></tr>
+      <tr><td><b>兩張大牌對兩張小牌</b></td><td>A-K 對 8-7</td><td>60% 對 40%</td></tr>
+    </tbody></table></div>
+    <h2>學的時候，讓遊戲幫你算</h2>
+    <p><a href="/zh-hant/lucky-poker/">幸運德州</a>每發一張牌都會顯示你現在的勝率，你可以先自己估一個數，再對答案。有人全下時，牌桌上會列出每位玩家的勝率。和 AI 對手打完一場，AI 教練的復盤會把價錢不對的跟注和棄牌挑出來，兩個數字擺在一起：你當時的勝率，和跟注需要的勝率。</p>
+    <p>想拿自己打過的牌算一算，可以用免費的<a href="/zh-hant/pot-odds-calculator/">底池賠率計算器</a>；想知道兩手牌誰的勝算大，用<a href="/zh-hant/poker-odds-calculator/">德州撲克勝率計算器</a>。</p>
+    <p class="next"><b>接著看：</b><a href="/zh-hant/poker-probability-table/">德州撲克機率表完整版</a>、<a href="/zh-hant/starting-hand-win-rates/">起手牌勝率表</a>、<a href="/zh-hant/run-it-twice-insurance/">德撲保險和發兩次</a>。</p>
+    <h2>常見問題</h2>
+    <div class="faq"><details class="qa"><summary>什麼是補牌（Outs）？</summary><p>補牌是牌堆裡還能讓你反超的牌。同花聽牌有 9 張補牌，兩頭順子聽牌有 8 張，卡順聽牌有 4 張。</p></details><details class="qa"><summary>二四法則是什麼？</summary><p>翻牌圈還有兩張牌要發，把補牌數乘以 4；轉牌圈還有一張，乘以 2。得到的數字接近你成牌的百分比。</p></details><details class="qa"><summary>底池賠率怎麼算？</summary><p>用要跟的籌碼除以跟注之後的底池。底池 100、對手下注 50，你跟 50 進一個 200 的底池，50 ÷ 200 = 25%，所以至少要有 25% 的勝率才值得跟。</p></details><details class="qa"><summary>同花聽牌成牌的機率有多大？</summary><p>九張補牌，下一張成牌的機率大約 19.6%；如果轉牌和河牌都能看到，從翻牌算到河牌大約 35%。</p></details><details class="qa"><summary>什麼是隱含賠率？</summary><p>隱含賠率是你成牌之後預計還能從對手那裡多贏到的籌碼。現在的價錢略差一點，但成牌後能贏一個大底池時，跟注仍然可能是對的。</p></details></div><aside class="cta-band"><div><p class="kicker">現在就試</p><h3>在 3D 牌桌上看勝率一張牌一張牌地變。</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/?lang=zh" target="_blank" rel="noopener" aria-label="在瀏覽器裡免費玩幸運德州">Play</a></aside><h2>延伸閱讀</h2><div class="linkcards"><a class="linkcard" href="/zh-hant/poker-starting-hands/"><b>德州撲克起手牌表</b><span>什麼位置打什麼牌，新手能直接用的範圍。</span></a><a class="linkcard" href="/zh-hant/texas-holdem-hand-rankings/"><b>德州撲克牌型大小</b><span>十種牌型從大到小，附機率和比牌規則。</span></a><a class="linkcard" href="/zh-hant/learn-poker-with-ai/"><b>用 AI 教練學德州</b><span>練習路線，以及怎麼看懂復盤報告。</span></a><a class="linkcard" href="/zh-hant/lucky-poker/"><b>幸運德州 Lucky Poker</b><span>免費的 3D 德州撲克遊戲，帶新手教學和 AI 教練。現在可玩。</span></a><a class="linkcard" href="/zh-hant/how-to-win-texas-holdem/"><b>德州撲克怎麼贏</b><span>新手必學的十條技巧和策略。</span></a><a class="linkcard" href="/zh-hant/texas-holdem/"><b>德州撲克入門大全</b><span>規則、牌型、技巧和線上練習，一頁串起來。</span></a><a class="linkcard" href="/zh-hant/pot-odds-calculator/"><b>底池賠率計算器</b><span>這一注該不該跟？填上底池和下注就知道。</span></a><a class="linkcard" href="/zh-hant/poker-odds-calculator/"><b>德州撲克勝率計算器</b><span>選好牌，看每手牌贏的機率。</span></a></div>
+  </div>
+</main>
+
+<footer class="footer" lang="en">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Tools</a>
+        <a href="/about/">About</a>
+        <a href="/official/">Official Links</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">中文</a>
+        <a href="/zh/poker-odds-pot-odds/" lang="zh-Hans" hreflang="zh-Hans">简体</a>
+      </nav>
+    </div>
+    <nav class="foot-zh" aria-label="中文導覽" lang="zh-Hant" style="margin:0 0 26px;letter-spacing:.08em">
+      <a href="/zh-hant/lucky-poker/">幸運德州</a>
+      <a href="/zh-hant/online-texas-holdem/">線上德州撲克</a>
+      <a href="/zh-hant/texas-holdem-app/">德州APP</a>
+      <a href="/zh-hant/texas-holdem/">德州撲克入門</a>
+      <a href="/zh-hant/texas-holdem-club/">德州撲克俱樂部</a>
+      <a href="/zh-hant/safe-fair-poker/">安全的德州撲克</a>
+      <a href="/zh-hant/official/">官方入口</a>
+    </nav>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bf2f543717dc4c08b3b5018f16dffd1b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
