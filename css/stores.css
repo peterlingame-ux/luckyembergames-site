@@ -10,3 +10,11 @@
 .store-legal { flex-basis: 100%; max-width: 720px; margin: 4px 0 0; font-size: 11px; line-height: 1.55; color: var(--dim); }
 .game .stores { margin: 20px 0 0; }
 .game-copy > .stores { order: 6; } /* 首页手机版各块按顺序号排：跟在“开始玩”按钮后面、小字说明前面 */
+
+/* 指南页、工具页底部“来打一手”那一栏里的徽章：单独占一行，电脑上靠右（在按钮下面），手机上靠左 */
+.cta-band .band-stores { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 16px; }
+.cta-band .band-stores .store-legal { margin: 0; text-align: right; }
+@media (max-width: 560px) {
+  .cta-band .band-stores { justify-content: flex-start; }
+  .cta-band .band-stores .store-legal { text-align: left; }
+}
