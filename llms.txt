@@ -69,6 +69,12 @@ Key facts:
 - [Side pot calculator](https://luckyembergames.com/tools/side-pot-calculator/): Enter what each player put in. See the main pot, every side pot and who gets what.
 - Chinese versions: [德州扑克胜率计算器](https://luckyembergames.com/zh/poker-odds-calculator/), [底池赔率计算器](https://luckyembergames.com/zh/pot-odds-calculator/), [盲注计时器](https://luckyembergames.com/zh/blinds-timer/), [边池计算器](https://luckyembergames.com/zh/side-pot-calculator/).
 
+## Christmas
+- [Free 3D Christmas card](https://luckyembergames.com/christmas/): An interactive Christmas tree made of points of light. Add two names, pick a wish and share the link; the receiver unwraps gifts to find the message. Free, runs in the browser, nothing to install. Chinese: https://luckyembergames.com/zh/christmas/
+- [Merry Christmas wishes](https://luckyembergames.com/christmas/wishes/): More than 100 original Christmas messages sorted by recipient (friends, family, partner, coworkers, boss, customers, kids, teachers), plus how to say Merry Christmas in Chinese. Free to copy. Chinese: [圣诞祝福语大全](https://luckyembergames.com/zh/christmas/wishes/)
+- [What to write in a Christmas card](https://luckyembergames.com/christmas/card-messages/): A four-part formula, sample messages for family, friends, kids, coworkers, customers, nursing home residents and veterans, and sign-offs. Chinese: [圣诞贺卡怎么写](https://luckyembergames.com/zh/christmas/card-messages/) (format, samples, English cards with Chinese translation)
+- On December 25, 2026, every Lucky Poker account that opens the game receives 100 diamonds (a virtual item with no cash value).
+
 ## Charts (free to share or reprint with a link to the page they come from)
 - [Poker hand rankings chart](https://luckyembergames.com/img/charts/poker-hand-rankings-chart.png), from the [hand rankings guide](https://luckyembergames.com/guides/texas-holdem-hand-rankings/): the ten hands from royal flush to high card, an example of each, and the odds of making each by the river. Also as a [printable PDF](https://luckyembergames.com/downloads/poker-hand-rankings-printable.pdf).
 - [Texas Hold'em starting hands chart](https://luckyembergames.com/img/charts/texas-holdem-starting-hands-chart.png), from [starting hand odds](https://luckyembergames.com/guides/texas-holdem-starting-hand-odds/): win rate of all 169 starting hands against one random hand, from three million simulated deals per hand (AA 85.2%, 72o 34.6%, 32o 32.3%).

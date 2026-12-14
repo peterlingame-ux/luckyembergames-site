@@ -1,0 +1,26 @@
+/* 圣诞祝福语、圣诞贺卡几页专用（/christmas/wishes/、/christmas/card-messages/ 和中文、繁体对应页）。改了要把页面里的 ?v= 加一 */
+.xjump { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 26px 0 0; font-size: 14px; }
+.xjump b { margin-right: 4px; color: var(--soft, #d5d6de); font-weight: 600; }
+.xjump a { padding: 6px 13px; border: 1px solid rgba(222, 228, 255, .16); border-radius: 999px; color: var(--ink, #f4f2ee); text-decoration: none; white-space: nowrap; transition: border-color .2s, color .2s; }
+.xjump a:hover { border-color: #e8c88c; color: #e8c88c; }
+.xcard { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(18px, 3vw, 38px); align-items: center; margin: 34px 0 6px; padding: clamp(14px, 2vw, 22px); border: 1px solid rgba(232, 200, 140, .28); border-radius: 22px; background: linear-gradient(160deg, rgba(232, 200, 140, .07), rgba(12, 15, 27, .68) 55%); }
+.xcard img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.page .xcard h2 { margin: 0 0 10px; font-size: clamp(26px, 2.8vw, 34px); }
+.page .xcard h2::before { display: none; }
+.page .xcard p { margin: 0 0 20px; }
+.page a.xbtn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 999px; background: linear-gradient(180deg, #ffdc9a, #f3ab52 58%, #e17d2e); color: #2a1404; font-weight: 700; letter-spacing: .04em; text-decoration: none; box-shadow: 0 4px 0 #a54d15, 0 14px 30px rgba(240, 130, 40, .26); transition: transform .15s; }
+.page a.xbtn:hover { transform: translateY(-2px); color: #2a1404; }
+.page a.xbtn:active { transform: translateY(2px); box-shadow: 0 1px 0 #a54d15; }
+@media (max-width: 760px) { .xcard { grid-template-columns: 1fr; } }
+.page ul.wishes { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 10px; }
+.page .wishes li { display: flex; align-items: center; gap: 14px; padding: 14px 14px 14px 18px; border: 1px solid rgba(222, 228, 255, .09); border-radius: 14px; background: rgba(255, 255, 255, .025); color: var(--ink, #f4f2ee); line-height: 1.6; }
+.wishes li span { flex: 1; min-width: 0; }
+.wishes li .w { font-weight: 500; }
+.wishes li small { display: block; margin-top: 2px; font-size: .9em; color: var(--soft, #d5d6de); opacity: .8; }
+.wcopy { flex: none; min-width: 60px; min-height: 36px; padding: 0 14px; border: 1px solid rgba(222, 228, 255, .2); border-radius: 999px; background: none; color: #e8c88c; font: inherit; font-size: 13px; line-height: 1; cursor: pointer; transition: border-color .2s, background .2s; }
+.wcopy:hover, .wcopy.ok { border-color: #e8c88c; background: rgba(232, 200, 140, .12); }
+.letter { margin: 16px 0; padding: 18px 22px; border-left: 2px solid #e8c88c; border-radius: 0 12px 12px 0; background: rgba(255, 255, 255, .03); color: var(--ink, #f4f2ee); line-height: 1.9; }
+.letter .sig { display: block; text-align: right; }
+.xnote { margin: 56px 0 0; padding: 20px 24px; border: 1px solid rgba(232, 200, 140, .4); border-radius: 16px; background: rgba(232, 200, 140, .06); }
+.xnote b { display: block; margin-bottom: 6px; font-size: 18px; color: #e8c88c; }
+.page .xnote p { margin: 0; }
