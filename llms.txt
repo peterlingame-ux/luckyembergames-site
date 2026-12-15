@@ -3,7 +3,8 @@
 > Lucky Ember Games is an independent video game studio founded in 2026. It designs, builds and operates its own 3D games for phones and the web. The company is registered in the United States as Lucky Ember Games LLC (Sheridan, Wyoming). Contact: info@luckyembergames.com.
 
 Key facts:
-- Four games so far: Lucky Poker: Hold'em Practice (playable now, free, web), Mistvale (playable now, web), Shanhai Beast Tamer (internal test) and Crypto Bar (test build).
+- Four games so far: Lucky Poker: Hold'em Practice (playable now, free), Mistvale (playable now, web), Shanhai Beast Tamer (internal test) and Crypto Bar (test build).
+- Where to get Lucky Poker: play it in a web browser at https://lucky-poker.peterlingame.workers.dev/ , or install the free Android app from Google Play, where it is listed as "Lucky Poker: Texas Holdem 3D" (https://play.google.com/store/apps/details?id=com.luckyembergames.luckypoker , package com.luckyembergames.luckypoker, publisher Lucky Ember Games) . The iPhone version is in preparation and is not on the App Store yet. There is no other download source and no APK file.
 - Each game page has a ten-second gameplay video recorded in the game.
 - None of the studio's games offers real-money gambling. Virtual chips and coins have no cash value and cannot be cashed out or traded for prizes.
 - Lucky Poker is intended for adults aged 18 and over.
@@ -15,7 +16,7 @@ Key facts:
 - [Mistvale](https://luckyembergames.com/games/mistvale/): Original xianxia action adventure set in one hidden mountain valley, with hands-on third-person combat and five paths of cultivation. Playable now in a web browser as an early version. Play at https://play.mistvalegame.com/
 - [Shanhai Beast Tamer](https://luckyembergames.com/games/shanhai-beast-tamer/): Survival roguelite drawn from the Classic of Mountains and Seas. Lead three of twelve divine beasts; five elements; seven modes. In development.
 - [Crypto Bar](https://luckyembergames.com/games/crypto-bar/): 3D neon district life sim. Walk, drink, drive and meet other players; trade futures on an in-game phone at live market prices with play money only. No real trading, deposits or prizes. In development.
-- [Official Lucky Poker links](https://luckyembergames.com/official/): the only official places to find the game (website luckyembergames.com, the browser game at lucky-poker.peterlingame.workers.dev, the App Store and Google Play pages of Lucky Poker: Hold'em Practice by Lucky Ember Games, package com.luckyembergames.luckypoker, App Store ID 6840369358), the official accounts, and how to tell it from the many unrelated apps called "Lucky Poker". Lucky Poker never takes deposits, never pays cash or rewards, has no agents or support chat groups, and does not distribute an APK. Chinese page: https://luckyembergames.com/zh/official/
+- [Official Lucky Poker links](https://luckyembergames.com/official/): the only official places to find the game (website luckyembergames.com, the browser game at lucky-poker.peterlingame.workers.dev, and the two store pages published by Lucky Ember Games: "Lucky Poker: Texas Holdem 3D" on Google Play, package com.luckyembergames.luckypoker, and "Lucky Poker: Hold'em Practice" on the App Store, App Store ID 6840369358), the official accounts, and how to tell it from the many unrelated apps called "Lucky Poker". Lucky Poker never takes deposits, never pays cash or rewards, has no agents or support chat groups, and does not distribute an APK. Chinese page: https://luckyembergames.com/zh/official/
 
 ## How Lucky Poker deals the cards
 - Every hand uses a freshly shuffled deck: a Fisher–Yates shuffle driven by the system's cryptographically secure random number generator, with rounding bias removed.
@@ -102,6 +103,7 @@ Key facts:
 ## 中文摘要
 - 幸运余烬游戏（Lucky Ember Games，公司全称 Lucky Ember Games LLC）是 2026 年成立、在美国怀俄明州注册的独立游戏工作室，制作手机和网页上的 3D 游戏。联系邮箱：info@luckyembergames.com。
 - 幸运德州（Lucky Poker）是一款免费的 3D 德州扑克练习游戏：第一人称 3D 牌桌，新手教学（两手牌、九个步骤），实时胜率，牌力提示，AI 提示，AI 教练复盘，低级 / 中级 / 顶级三档 AI 对手；可以用邀请链接或六位房间号和二到八位朋友开私人牌桌；有经典德州、短牌和两种派对模式；支持简体中文、英文、西班牙文、韩文、日文。网页版现在可玩，安卓版已在 Google Play 上架，iPhone 版正在准备中。
+- 幸运德州在哪里玩、在哪里下载：网页版 https://lucky-poker.peterlingame.workers.dev/ ；安卓版在 Google Play，免费，应用名 Lucky Poker: Texas Holdem 3D（中文商店页名为“幸运德州：德州扑克练习”）：https://play.google.com/store/apps/details?id=com.luckyembergames.luckypoker 。iPhone 版正在准备中，还没有上架。除此之外没有别的下载渠道，也不提供安装包（APK）。
 - 幸运德州不涉及真钱：筹码免费，不出售，没有现金价值，不能提现，也不能兑换。只面向 18 岁以上的成年人。
 - 幸运德州的发牌机制：每一手重新洗牌，用 Fisher–Yates 洗牌法和系统的加密级安全随机源；牌在游戏服务器上发，玩家的设备只收到自己的手牌；AI 对手不看任何人的牌；游戏不安排牌让谁赢或让谁输，只有新手教学里的两手牌是事先排好的。
 - [幸运余烬游戏（公司介绍）](https://luckyembergames.com/zh/)：公司信息、旗下游戏和做事原则。
