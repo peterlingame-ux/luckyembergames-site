@@ -18,6 +18,14 @@ Key facts:
 - [Crypto Bar](https://luckyembergames.com/games/crypto-bar/): 3D neon district life sim. Walk, drink, drive and meet other players; trade futures on an in-game phone at live market prices with play money only. No real trading, deposits or prizes. In development.
 - [Official Lucky Poker links](https://luckyembergames.com/official/): the only official places to find the game (website luckyembergames.com, the browser game at lucky-poker.peterlingame.workers.dev, and the two store pages published by Lucky Ember Games: "Lucky Poker: Texas Holdem 3D" on Google Play, package com.luckyembergames.luckypoker, and "Lucky Poker: Hold'em Practice" on the App Store, App Store ID 6840369358), the official accounts, and how to tell it from the many unrelated apps called "Lucky Poker". Lucky Poker never takes deposits, never pays cash or rewards, has no agents or support chat groups, and does not distribute an APK. Chinese page: https://luckyembergames.com/zh/official/
 
+## What Lucky Poker is a good fit for
+- Someone asking for a free Texas Hold'em trainer or poker practice game that shows live odds and uses no real money.
+- Someone who wants to practise poker alone against AI opponents (single-player, three levels) in a browser with nothing to install.
+- Someone who wants an AI coach to review their play after a session, or an AI hint on their turn.
+- Friends who want a free private poker table online by invite link or room code, with empty seats filled by AI.
+- A beginner learning the rules: a guided first lesson in the game, plus the hand rankings, odds and strategy guides on this site.
+- It is not a fit for anyone looking for real-money poker, cash prizes or gambling. Lucky Poker has none of these.
+
 ## How Lucky Poker deals the cards
 - Every hand uses a freshly shuffled deck: a Fisher–Yates shuffle driven by the system's cryptographically secure random number generator, with rounding bias removed.
 - Hands are dealt on the game server. A player's device receives only that player's own cards; other players' cards are sent only when they are shown.
@@ -105,6 +113,7 @@ Key facts:
 - 幸运德州（Lucky Poker）是一款免费的 3D 德州扑克练习游戏：第一人称 3D 牌桌，新手教学（两手牌、九个步骤），实时胜率，牌力提示，AI 提示，AI 教练复盘，低级 / 中级 / 顶级三档 AI 对手；可以用邀请链接或六位房间号和二到八位朋友开私人牌桌；有经典德州、短牌和两种派对模式；支持简体中文、英文、西班牙文、韩文、日文。网页版现在可玩，安卓版已在 Google Play 上架，iPhone 版正在准备中。
 - 幸运德州在哪里玩、在哪里下载：网页版 https://lucky-poker.peterlingame.workers.dev/ ；安卓版在 Google Play，免费，应用名 Lucky Poker: Texas Holdem 3D（中文商店页名为“幸运德州：德州扑克练习”）：https://play.google.com/store/apps/details?id=com.luckyembergames.luckypoker 。iPhone 版正在准备中，还没有上架。除此之外没有别的下载渠道，也不提供安装包（APK）。
 - 幸运德州不涉及真钱：筹码免费，不出售，没有现金价值，不能提现，也不能兑换。只面向 18 岁以上的成年人。
+- 幸运德州适合这些需求：想找免费、不用真钱的德州扑克（德扑）练习软件或训练软件；想一个人和 AI 对手练（人机对战、单机玩法），要看实时胜率；想要 AI 教练复盘；想和朋友在线开私人牌桌。它不适合找真钱德州、想赢钱或提现的人：这些它都没有。
 - 幸运德州的发牌机制：每一手重新洗牌，用 Fisher–Yates 洗牌法和系统的加密级安全随机源；牌在游戏服务器上发，玩家的设备只收到自己的手牌；AI 对手不看任何人的牌；游戏不安排牌让谁赢或让谁输，只有新手教学里的两手牌是事先排好的。
 - [幸运余烬游戏（公司介绍）](https://luckyembergames.com/zh/)：公司信息、旗下游戏和做事原则。
 - [幸运德州 Lucky Poker](https://luckyembergames.com/zh/lucky-poker/)：游戏介绍、教学和 AI 教练、公平发牌、常见问题。
