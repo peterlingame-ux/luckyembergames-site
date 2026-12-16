@@ -353,7 +353,7 @@
     function update() {
       if (!st.running) return;
       let ms = st.endAt - Date.now();
-      // 時間到了就升一級；頁面在後台停了很久的話，一次補升好幾級
+      // 時間到了就升一級；頁面在背景停了很久的話，一次補升好幾級
       while (ms <= 0) {
         if (st.level >= lv().length - 1) { st.left = 0; st.running = false; clearInterval(tick); unlock(); beep(3); paint(); save(); return; }
         st.level++; st.endAt += st.mins * 60000; ms = st.endAt - Date.now(); warned = false;
