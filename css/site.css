@@ -310,6 +310,11 @@ address a { text-decoration: underline; text-underline-offset: 3px; text-decorat
 /* 详情页里的实机视频 */
 .clip { display: block; width: min(100%, 340px); height: auto; margin: 6px 0 0; border-radius: 22px; border: 1px solid var(--line2); background: #000; box-shadow: 0 40px 80px -40px #000; }
 .clip.land { width: 100%; }
+.film { margin: 0 0 clamp(40px, 6vw, 84px); }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 22px; border: 1px solid var(--line2); background: #000; box-shadow: 0 40px 80px -40px #000; }
+.film figcaption { margin-top: 14px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+.page .film { max-width: 780px; margin: 30px 0 14px; }
+.page .film video { border-radius: 18px; }
 
 /* 首页每款游戏按钮旁边的“详情”链接 */
 .textlink { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 6px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
