@@ -40,7 +40,6 @@ Key facts:
 - [Short Deck (6+) Hold'em rules](https://luckyembergames.com/guides/short-deck-holdem-rules/): The 36-card deck, flush over full house, and how the odds change.
 - [Texas Hold'em starting hands](https://luckyembergames.com/guides/poker-starting-hands/): Which hands to play from which seat, with the odds of being dealt each.
 - [Poker odds, outs and pot odds](https://luckyembergames.com/guides/poker-odds-outs-pot-odds/): Counting outs, the rule of 2 and 4, and the price of a call.
-- [Learn poker with an AI coach](https://luckyembergames.com/guides/learn-poker-with-ai-coach/): A practice routine against AI opponents and how to read a coach report.
 - [Play poker with friends online](https://luckyembergames.com/guides/play-poker-with-friends-online/): Setting up a free private table in a browser, step by step.
 - [Is online poker rigged or safe?](https://luckyembergames.com/guides/is-online-poker-rigged/): Six checks for a safe poker game, why bad beats feel suspicious, what a fair shuffle needs and how Lucky Poker deals.
 - [Beasts of the Classic of Mountains and Seas](https://luckyembergames.com/guides/shanhaijing-mythical-beasts/): Chinese mythical beasts and what the old texts say about them.
@@ -51,10 +50,7 @@ Key facts:
 - [Texas Hold'em cheat sheet](https://luckyembergames.com/guides/texas-holdem-cheat-sheet/): Hand ranks, starting hands by seat, outs, pot odds and pre-flop match-ups on one page.
 - [Run it twice and all-in insurance](https://luckyembergames.com/guides/run-it-twice-and-insurance/): What each option does, why running it twice does not change the odds, and how insurance is priced.
 - [How to win at Texas Hold'em](https://luckyembergames.com/guides/how-to-win-at-texas-holdem/): Ten strategy tips for beginners: fewer hands, position, bet sizing, pot odds and bankroll habits.
-- [What beats what in poker](https://luckyembergames.com/guides/what-beats-what-in-poker/): The order of the ten hands, quick answers such as flush over straight, and how ties are settled.
 - [How to set up Texas Hold'em at home](https://luckyembergames.com/guides/texas-holdem-home-game-setup/): Chips per player, chip values, a blind schedule, dealing order and house rules for a play-for-fun game.
-- [Play Texas Hold'em online free](https://luckyembergames.com/guides/play-texas-holdem-online-free/): Playing in a browser with no download and no real money, alone against AI or with friends.
-- [Texas Hold'em apps for beginners](https://luckyembergames.com/guides/texas-holdem-app-for-beginners/): Six things to check before choosing an app to learn on.
 - [Poker blinds explained](https://luckyembergames.com/guides/poker-blinds-explained/): Small blind, big blind, who posts them and in what order, plus antes and straddles.
 - [How to deal Texas Hold'em](https://luckyembergames.com/guides/how-to-deal-texas-holdem/): Shuffle, cut, dealing order, burn cards, and what to do after a misdeal.
 - [Poker showdown rules](https://luckyembergames.com/guides/poker-showdown-rules/): Who shows first, when you may muck, all-ins, split pots and side pots.
