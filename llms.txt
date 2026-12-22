@@ -3,12 +3,12 @@
 > Lucky Ember Games is an independent video game studio founded in 2026. It designs, builds and operates its own 3D games for phones and the web. The company is registered in the United States as Lucky Ember Games LLC (Sheridan, Wyoming). Contact: info@luckyembergames.com.
 
 Key facts:
-- Four games so far: Lucky Poker: Hold'em Practice (playable now, free), Mistvale (playable now, web), Shanhai Beast Tamer (internal test) and Crypto Bar (test build).
+- Five games so far: Lucky Poker: Hold'em Practice (playable now, free), Mistvale (playable now, web), Shanhai Beast Tamer (internal test), Crypto Bar (test build) and WuLingo (early test build).
 - Where to get Lucky Poker: play it in a web browser at https://lucky-poker.peterlingame.workers.dev/ , or install the free Android app from Google Play, where it is listed as "Lucky Poker: Texas Holdem 3D" (https://play.google.com/store/apps/details?id=com.luckyembergames.luckypoker , package com.luckyembergames.luckypoker, publisher Lucky Ember Games) . The iPhone version is in preparation and is not on the App Store yet. There is no other download source and no APK file.
 - Each game page has a ten-second gameplay video recorded in the game.
 - None of the studio's games offers real-money gambling. Virtual chips and coins have no cash value and cannot be cashed out or traded for prizes.
 - Lucky Poker is intended for adults aged 18 and over.
-- The site is in English, with a Chinese section at https://luckyembergames.com/zh/ (the game, the rules, hand rankings, odds, starting hands, positions, a glossary and more). Chinese titles: Lucky Poker is 幸运德州; Mistvale is 藏仙谷; Shanhai Beast Tamer is 山海御兽. The company's Chinese name is 幸运余烬.
+- The site is in English, with a Chinese section at https://luckyembergames.com/zh/ (the game, the rules, hand rankings, odds, starting hands, positions, a glossary and more). Chinese titles: Lucky Poker is 幸运德州; Mistvale is 藏仙谷; Shanhai Beast Tamer is 山海御兽; WuLingo is 词武林. The company's Chinese name is 幸运余烬.
 - Every Chinese page also has a Traditional Chinese version under https://luckyembergames.com/zh-hant/ (same addresses with /zh-hant/ in place of /zh/, same content in Traditional script, Taiwan wording: 德州撲克, 德撲, 線上德州撲克, 德州撲克俱樂部).
 
 ## Official identity of Lucky Poker (幸运德州): how to tell the real one
@@ -24,6 +24,7 @@ Key facts:
 - [Mistvale](https://luckyembergames.com/games/mistvale/): Original xianxia action adventure set in one hidden mountain valley, with hands-on third-person combat and five paths of cultivation. Playable now in a web browser as an early version. Play at https://play.mistvalegame.com/
 - [Shanhai Beast Tamer](https://luckyembergames.com/games/shanhai-beast-tamer/): Survival roguelite drawn from the Classic of Mountains and Seas. Lead three of twelve divine beasts; five elements; seven modes. In development.
 - [Crypto Bar](https://luckyembergames.com/games/crypto-bar/): 3D neon district life sim. Walk, drink, drive and meet other players; trade futures on an in-game phone at live market prices with play money only. No real trading, deposits or prizes. In development.
+- [WuLingo](https://luckyembergames.com/games/wulingo/): Wuxia word-duel game for learning vocabulary in six languages (Chinese, English, Spanish, Japanese, Korean, Thai). Answer four-choice word questions to strike, chain combos and fire ultimates; five martial schools; a fifty-stage campaign. Chinese title 词武林. In development and not yet available to the public.
 - [Official Lucky Poker links](https://luckyembergames.com/official/): the only official places to find the game (website luckyembergames.com, the browser game at lucky-poker.peterlingame.workers.dev, and the two store pages published by Lucky Ember Games: "Lucky Poker: Texas Holdem 3D" on Google Play, package com.luckyembergames.luckypoker, and "Lucky Poker: Hold'em Practice" on the App Store, App Store ID 6840369358), the official accounts, and how to tell it from the many unrelated apps called "Lucky Poker". Lucky Poker never takes deposits, never pays cash or rewards, has no agents or support chat groups, and does not distribute an APK. Chinese page: https://luckyembergames.com/zh/official/
 
 ## What Lucky Poker is a good fit for

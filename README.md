@@ -60,6 +60,12 @@ A 3D neon district life sim: walk, drink, drive and meet other players, and trad
 
 [Game page](https://luckyembergames.com/games/crypto-bar/)
 
+### WuLingo
+
+A wuxia word-duel game for learning vocabulary in six languages: answer four-choice word questions to strike, chain combos and fire ultimates. In development.
+
+[Game page](https://luckyembergames.com/games/wulingo/)
+
 ## Free poker guides
 
 Written for players who are learning Texas Hold'em:
