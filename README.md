@@ -40,6 +40,12 @@ iPhone and Android versions are in preparation.
 
 Lucky Poker is intended for adults aged 18 and over, for entertainment and practice only. It offers no real-money gambling and no chance to win money or prizes. Chips have no cash value.
 
+### WuLingo
+
+A wuxia word-duel game for learning vocabulary in six languages: answer four-choice word questions to strike, chain combos and fire ultimates. In development.
+
+[Game page](https://luckyembergames.com/games/wulingo/)
+
 ### Mistvale
 
 An original xianxia action adventure set in one hidden mountain valley, with hands-on third-person combat and five paths of cultivation. An early version is playable in a web browser.
@@ -59,12 +65,6 @@ A survival roguelite drawn from the Classic of Mountains and Seas. Lead three of
 A 3D neon district life sim: walk, drink, drive and meet other players, and trade on an in-game phone with play money only. In development.
 
 [Game page](https://luckyembergames.com/games/crypto-bar/)
-
-### WuLingo
-
-A wuxia word-duel game for learning vocabulary in six languages: answer four-choice word questions to strike, chain combos and fire ultimates. In development.
-
-[Game page](https://luckyembergames.com/games/wulingo/)
 
 ## Free poker guides
 
