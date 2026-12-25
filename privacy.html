@@ -49,8 +49,8 @@
     <h2>Summary</h2>
     <ul>
       <li>We do not ask for your real name, email address, phone number or contacts, and our games do not ask for access to your location. If you choose to sign in to Lucky Poker with Google, we ask Google only to confirm which Google account you chose; we do not ask for your name or email address.</li>
-      <li>This website, Lucky Poker and our other games show no ads and use no advertising tools. The one exception is WuLingo for Android, which is free and shows ads through Google AdMob; see "WuLingo" below. Our games do not use third-party analytics tools: Lucky Poker keeps simple daily totals of how often its features are used; the totals are not tied to any account or device. This website counts visits with a service that sets no cookies; see "This website" below.</li>
-      <li>We do not sell personal information. The only information that goes to another company for its own use is what Google's ad software in WuLingo collects, described in the <a href="/games/wulingo/privacy/">WuLingo Privacy Policy</a>.</li>
+      <li>This website and the web versions of our games show no ads and use no advertising tools. Two Android apps show ads through Google AdMob: WuLingo, which is free and shows ads (see "WuLingo" below), and Lucky Poker from version 1.2, where a video plays only when you choose <b>Watch an ad</b> in the Diamond Shop (see "Lucky Poker: ads" below). Our games do not use third-party analytics tools: Lucky Poker keeps simple daily totals of how often its features are used; the totals are not tied to any account or device. This website counts visits with a service that sets no cookies; see "This website" below.</li>
+      <li>We do not sell personal information. The only information that goes to another company for its own use is what Google's ad software in those two Android apps collects, described under "Lucky Poker: ads" below and in the <a href="/games/wulingo/privacy/">WuLingo Privacy Policy</a>.</li>
     </ul>
 
     <h2>This website</h2>
@@ -64,7 +64,7 @@
     <p>Lucky Poker is a Texas Hold'em practice game played with virtual chips that have no cash value and cannot be exchanged for money, goods or prizes. Diamonds, and the account they belong to, are kept on our game server, so that a balance cannot be altered on a device and so that you can keep it when you change devices. The server stores:</p>
     <ul>
       <li>an account record. The first time you open the App Store or Google Play version, or choose Play Now in the web version, the game creates a device account for you without asking for anything; it is identified by a random key that the game generates and keeps on your device (in the web version, in your browser's storage for this site). The server keeps only a hash of that key, not the key itself. If you choose to set an account name and password, the server stores the account name and a salted hash of the password. The password itself is not stored;</li>
-      <li>your diamond balance and the date of your last daily claim;</li>
+      <li>your diamond balance, the date of your last daily claim and, in the Google Play version, how many ads you have watched for diamonds on the current day;</li>
       <li>the characters you have unlocked;</li>
       <li>your play record: running totals such as hands played, hands won, tournaments played and won, your biggest pot and your best hand, together with your progress on the day's tasks, the achievements you have claimed, your daily sign-in streak, how many Challenge stages you have cleared and, for the Daily Hand, the choice you made on the latest one you answered and your streak of correct answers. These are totals only; the server does not keep a history of individual hands;</li>
       <li>running totals of the diamonds the account has received and spent, by category (for example daily claim, table fee, table-service items);</li>
@@ -72,7 +72,7 @@
       <li>which version of the game the account first used: App Store, Google Play or web.</li>
     </ul>
     <p><b>Sign in with Google (web version, optional).</b> If you choose Sign in with Google, the game sends you to Google's sign-in page and asks Google for one thing only: to confirm which Google account you chose. We do not ask for your name, email address or profile picture. Google then returns you to the game with a signed token that carries your Google account ID. The server uses the token only to check that it is genuine. It keeps a one-way hash of the Google account ID, so that the same Google account opens the same game account next time, and does not keep the token. Deleting your game account deletes that hash as well.</p>
-    <p>We do not ask for your real name, email address or phone number, and the account is not linked to an advertising identifier.</p>
+    <p>We do not ask for your real name, email address or phone number, and we do not link your game account to an advertising identifier. In the Google Play version, Google's ad software reads the device's advertising ID itself, as described under "Lucky Poker: ads" below.</p>
     <p>You can delete the account at any time: open <b>Profile</b> in the main menu and choose <b>Delete Account</b>. The account record, with its diamonds and play record, is erased from the server at once. If you no longer have the game installed, see <a href="/delete-account/">how to delete your account without the app</a>.</p>
 
     <h2>Lucky Poker: information stored on your device</h2>
@@ -99,8 +99,19 @@
     <p>To see which parts of the game are used and to find bugs, the game server keeps daily totals: how many accounts were active, how many were new, how many came back on a later day, how many times certain features were opened (for example the guided lesson, the Diamond Shop, invites and the AI coach), minutes played, and how many diamonds were given out and spent. If the game runs into a script error, the app sends the first 90 characters of the error message with any web addresses removed.</p>
     <p>These totals and error messages are stored per day, not per player. They do not contain an account name, a device key or an IP address, and we cannot use them to tell what a particular player did.</p>
 
+    <h2>Lucky Poker: ads</h2>
+    <p>The web version of the game shows no ads. The Google Play version, from version 1.2, shows one kind of ad, provided by Google AdMob: a video that plays only when you choose <b>Watch an ad</b> in the Diamond Shop, in return for diamonds. There are no banners and no ads during play, and we do not accept ads for real-money gambling. To show and measure ads, Google's ad software inside the app collects and sends to Google:</p>
+    <ul>
+      <li>device and advertising identifiers, such as the Android advertising ID;</li>
+      <li>your IP address, which Google may use to estimate your general location;</li>
+      <li>how you interact with the app and with ads, such as when the app is opened and which ads are shown, watched or tapped;</li>
+      <li>diagnostic information, such as how long the app takes to start and crash data.</li>
+    </ul>
+    <p>Google uses this to deliver and measure ads, to prevent fraud and, where the law and your choices allow it, to show ads based on your interests; see <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. We do not receive this information in a form that identifies you. We see totals, such as how many ads were shown. We do not send Google your display name or your game account. When you have watched an ad to the end, the app tells our game server so that it can add the diamonds; the server keeps only a count of the ads watched on that day.</p>
+    <p>In the European Economic Area, the United Kingdom and Switzerland, the game asks for your choices about ads and data before it shows any ad, and you can change them later under <b>Ad privacy settings</b> in the Diamond Shop. Wherever you are, you can reset or delete your advertising ID and turn off ad personalisation in your phone's Android settings.</p>
+
     <h2>Lucky Poker: Google sign-in</h2>
-    <p>The game loads nothing from Google unless you choose Sign in with Google. When you do, you leave the game for Google's sign-in page, where <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> applies, and you come back when you have finished. You can remove the game's access at any time in your Google Account, under Security, in the list of third-party apps and services. The App Store and Google Play versions do not include Google sign-in.</p>
+    <p>Apart from the ads in the Google Play version described above, the game loads nothing from Google unless you choose Sign in with Google. When you do, you leave the game for Google's sign-in page, where <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> applies, and you come back when you have finished. You can remove the game's access at any time in your Google Account, under Security, in the list of third-party apps and services. The App Store and Google Play versions do not include Google sign-in.</p>
 
     <h2>Mistvale (web version)</h2>
     <p>Mistvale runs in a web browser at play.mistvalegame.com. You do not create an account. Your character and progress are saved in that browser on your device and are not sent to us. Clearing the site's data in the browser deletes them.</p>
