@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ポーカー練習：AI相手に無料でテキサスホールデム（ブラウザ・アプリ）</title>
+<meta name="description" content="ポーカーを一人で無料練習。ブラウザでAI（CPU）を相手にテキサスホールデムを打てます。3段階の強さ、リアルタイムの勝率、ヒント、AIコーチの振り返りつき。登録不要、現金は賭けません。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://luckyembergames.com/ja/poker-practice/">
+<meta property="og:title" content="ポーカー練習：AI相手に無料でテキサスホールデム（ブラウザ・アプリ）">
+<meta property="og:description" content="ポーカーを一人で無料練習。ブラウザでAI（CPU）を相手にテキサスホールデムを打てます。3段階の強さ、リアルタイムの勝率、ヒント、AIコーチの振り返りつき。登録不要、現金は賭けません。">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ポーカー練習：AI相手に無料でテキサスホールデム（ブラウザ・アプリ）">
+<meta name="twitter:description" content="ポーカーを一人で無料練習。ブラウザでAI（CPU）を相手にテキサスホールデムを打てます。3段階の強さ、リアルタイムの勝率、ヒント、AIコーチの振り返りつき。登録不要、現金は賭けません。">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/ja/poker-practice/">
+<link rel="alternate" hreflang="en" href="https://luckyembergames.com/guides/practice-poker-against-ai/">
+<link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/single-player-texas-holdem/">
+<link rel="alternate" hreflang="zh-Hant" href="https://luckyembergames.com/zh-hant/single-player-texas-holdem/">
+<link rel="alternate" hreflang="es" href="https://luckyembergames.com/es/practicar-poker/">
+<link rel="alternate" hreflang="ja" href="https://luckyembergames.com/ja/poker-practice/">
+<link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/guides/practice-poker-against-ai/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=25">
+<link rel="stylesheet" href="/css/stores.css?v=2">
+<link rel="stylesheet" href="/css/figs.css?v=2">
+<style>
+:lang(ja) .page h1, :lang(ja) .page h2, :lang(ja) .page h3, :lang(ja) .qa summary, :lang(ja) .keyfacts dd, :lang(ja) .linkcard b, :lang(ja) .page .toc b { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; line-height: 1.4; letter-spacing: .01em; text-transform: none; }
+:lang(ja) .crumbs, :lang(ja) .status, :lang(ja) .keyfacts dt, :lang(ja) .page th, :lang(ja) .byline, :lang(ja) .kicker { letter-spacing: .05em; }
+:lang(ja) .page .btn, :lang(ja) .pill { letter-spacing: .03em; }
+:lang(ja) .page h1, :lang(ja) .page h2, :lang(ja) .page h3, :lang(ja) .qa summary, :lang(ja) .linkcard b { word-break: auto-phrase; }
+:lang(ja) .page p, :lang(ja) .page li { line-height: 1.85; }
+:lang(ja) .page h1 { font-size: clamp(28px, 4.2vw, 50px); }
+:lang(ja) .gamehead h1 { font-size: clamp(28px, 4vw, 48px); }
+:lang(ja) .page h2 { font-size: clamp(22px, 2.5vw, 30px); }
+:lang(ja) .page h3 { font-size: 20px; }
+:lang(ja) .qa summary, :lang(ja) .keyfacts dd { font-size: 18px; }
+:lang(ja) .linkcard b { font-size: 20px; }
+:lang(ja) .cta-band h3 { font-size: clamp(20px, 2.2vw, 26px); max-width: 24em; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lucky Ember Games","item":"https://luckyembergames.com/"},{"@type":"ListItem","position":2,"name":"Lucky Poker","item":"https://luckyembergames.com/ja/lucky-poker/"},{"@type":"ListItem","position":3,"name":"ポーカー練習","item":"https://luckyembergames.com/ja/poker-practice/"}]},{"@type":"Article","headline":"ポーカー練習：AI相手に無料でテキサスホールデム（ブラウザ・アプリ）","description":"ポーカーを一人で無料練習。ブラウザでAI（CPU）を相手にテキサスホールデムを打てます。3段階の強さ、リアルタイムの勝率、ヒント、AIコーチの振り返りつき。登録不要、現金は賭けません。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"ja","mainEntityOfPage":"https://luckyembergames.com/ja/poker-practice/","image":["https://luckyembergames.com/img/og.jpg"],"author":{"@type":"Organization","name":"Lucky Ember Games","url":"https://luckyembergames.com/"},"publisher":{"@type":"Organization","@id":"https://luckyembergames.com/#org","name":"Lucky Ember Games","url":"https://luckyembergames.com/","logo":{"@type":"ImageObject","url":"https://luckyembergames.com/img/icon-512.png"}},"about":{"@type":"VideoGame","name":"Lucky Poker","url":"https://luckyembergames.com/ja/lucky-poker/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ポーカーは一人で練習できますか？","acceptedAnswer":{"@type":"Answer","text":"はい。Lucky Poker では、誰も待たずにAIを相手にテキサスホールデムのテーブルに座れます。強さは初級・中級・プロの3段階です。"}},{"@type":"Question","name":"オフラインで遊べますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。カードをサーバーで配るため、インターネット接続が必要です。ここでの「一人で遊ぶ」は、ほかの人がいなくても遊べるという意味です。"}},{"@type":"Question","name":"練習は無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。チップは無料の仮想チップで、席につくたびにバイインを選べます。ゲームに現金は関係なく、チップを何かと交換することもできません。"}},{"@type":"Question","name":"登録は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。ブラウザで「今すぐプレイ」をタップし、名前を決めればすぐ遊べます。メールアドレスも電話番号も求めません。アカウント名とパスワードの設定は任意です。"}},{"@type":"Question","name":"AI（CPU）は自分のカードを見ていますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。AIの相手は、自分のカード、共通カード、全員に見えるベットだけで判断します。コーチも相手のカードを見ません。"}},{"@type":"Question","name":"AIコーチは何をしてくれますか？","acceptedAnswer":{"@type":"Answer","text":"相手が全員AIのテーブルでは、自分の番にヒントを求められます。コーチがフォールド・コール・レイズのどれを選ぶか、いくら賭けるかを教えてくれます。セッションのあとには振り返りを書きます。プレイスタイル、上手なプレイヤーの目安と比べた8つの数字、相手に読まれやすい癖、損が大きかったハンドです。"}},{"@type":"Question","name":"ポーカーの練習アプリはありますか？","acceptedAnswer":{"@type":"Answer","text":"Android には Google Play のアプリ（「Lucky Poker: テキサスホールデム 3D」）もあります。iPhone 版は準備中です。どの端末でも、インストールなしでブラウザから遊べます。"}},{"@type":"Question","name":"ここで練習すれば、現金を賭けるポーカーで勝てますか？","acceptedAnswer":{"@type":"Answer","text":"保証はありません。Lucky Poker は学びと娯楽のためのゲームです。ソーシャルカジノゲームで練習したり勝ったりしても、現金を賭けるギャンブルでの成功を意味するものではありません。"}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header lang="en" class="nav scrolled" id="nav">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/">Lucky Ember Games</a><a href="/ja/lucky-poker/">Lucky Poker</a><span aria-current="page">ポーカー練習</span></nav><h1>ポーカーの練習：AI相手に無料で一人プレイ</h1><p class="lede2"><b>ポーカーは一人でも、無料で、現金を賭けずに練習できます。Lucky Poker なら、ブラウザを開くだけで初級・中級・プロの3段階のAIがテーブルの相手をしてくれます。</b>ダウンロードは不要です。カードをサーバーで配るため、インターネット接続は必要です。このページでは、始め方、一人で続けられる練習メニュー、AIコーチの振り返りの読み方を説明します。</p><p class="byline">Lucky Ember Games · 2026年12月26日更新</p><nav class="toc" aria-label="このページの内容"><b>このページの内容</b><ol><li><a href="#short">先に結論</a></li><li><a href="#who">一人で・CPU対戦で練習したい人へ</a></li><li><a href="#check">練習用のポーカーゲームで確認したいこと</a></li><li><a href="#start">3ステップで始める</a></li><li><a href="#routine">一人でできる練習メニュー</a></li><li><a href="#ai-coach">AIの相手とコーチがしてくれること</a></li><li><a href="#report">AIコーチ振り返りの読み方</a></li><li><a href="#goals">今日のハンド・チャレンジ・練習問題：目標を決めて練習する</a></li><li><a href="#fair">配り方は公平ですか？</a></li><li><a href="#faq">よくある質問</a></li></ol></nav>
+
+    <h2 id="short">先に結論</h2>
+    <ul><li><b>一人で遊べます。</b>Lucky Poker では、初級・中級・プロの3段階のAIが相手になります。</li><li><b>ブラウザで動きます。</b>スマートフォン、タブレット、パソコンに対応し、ダウンロードは不要です。Android には Google Play のアプリ（「Lucky Poker: テキサスホールデム 3D」）もあります。iPhone 版は準備中です。</li><li><b>インターネット接続が必要です。</b>カードはサーバーで配るので、オフラインでは動きません。ここでの「一人で」は、ほかの人がいなくても遊べるという意味です。</li><li><b>無料で、現金は賭けません。</b>チップにお金はかからず、金銭的な価値もありません。</li><li><b>遊びながら学べます。</b>最初のガイド付きレッスン、リアルタイムの勝率、ヒントボタン、AIとのセッションのあとのコーチの振り返りがあります。</li></ul>
+    <h2 id="who">一人で・CPU対戦で練習したい人へ</h2>
+    <p>「ポーカー 練習」「一人で遊べるポーカー」「CPU対戦」「AI対戦」と探している人が求めているものは、ほぼ同じです。ほかの席をプログラムが埋めてくれて、友達を集める必要も、知らない人と対戦する必要もないテーブル。次のような場面に向いています。</p><ul><li><b>ルールを覚える。</b>誰も見ていないので、ボタンを押し間違えても何も失いません。</li><li><b>ハンド数をこなす。</b>好きなときに始めて、好きなときにやめられます。誰も待たせません。</li><li><b>現金から離れて遊ぶ。</b>使うのは無料の仮想チップだけです。</li></ul><p>まったく初めてなら、先に<a href="/ja/texas-holdem-rules/">テキサスホールデムのルール</a>と<a href="/ja/poker-hand-rankings/">役一覧</a>を読んでおきましょう。10分あれば十分です。</p>
+    <h2 id="check">練習用のポーカーゲームで確認したいこと</h2>
+    <div class="table-wrap"><table><thead><tr><th>確認すること</th><th>なぜ大事か</th><th>Lucky Poker の場合</th></tr></thead><tbody><tr><td>チップが無料で、続けるために買う必要がない</td><td>ポーカーの練習はハンド数が必要です。チップが尽きると練習も止まります。</td><td>チップは無料。席につくたびにバイインを自分で選べます</td></tr><tr><td>AIの強さが選べる</td><td>弱すぎる相手からは何も学べず、最初から強すぎるとやる気がなくなります。</td><td>初級・中級・プロの3段階</td></tr><tr><td>勝率と役の強さが画面に出る</td><td>「この手はどのくらい強いのか」という感覚が、初心者にいちばん足りない部分です。</td><td>リアルタイムの勝率表示と、役の強さのヒント</td></tr><tr><td>終わったあとに振り返りがある</td><td>振り返りがないと、同じミスを繰り返します。</td><td>AIとのセッションのあとにAIコーチ振り返り</td></tr><tr><td>配り方が公平</td><td>仕組まれたハンドで練習すると、悪い癖がつきます。</td><td>毎ハンド新しくシャッフルし、サーバーで配ります。AIはあなたのカードを見ません</td></tr><tr><td>現金を賭ける要素がない</td><td>練習にお金のリスクは不要です。</td><td>ありません。チップに金銭的な価値はありません</td></tr><tr><td>インストールなしで動く</td><td>1分で試せて、合わなければ閉じるだけで済みます。</td><td>ブラウザで遊べます</td></tr></tbody></table></div>
+    <h2 id="start">3ステップで始める</h2>
+    <ol><li><b>ゲームを開く。</b>新しめのブラウザで <a href="https://lucky-poker.peterlingame.workers.dev/" target="_blank" rel="noopener">Lucky Poker</a> を開きます。ダウンロード不要の無料テキサスホールデムです。</li><li><b>名前を決める。</b>「今すぐプレイ」をタップして表示名を入力します。登録はなく、メールアドレスも電話番号も聞かれません。</li><li><b>席につく。</b>ポーカーが初めてなら、まず「遊び方」のガイド付きレッスンを。そうでなければテーブルを開いて、AIを相手に打ちます。</li></ol>
+    <h2 id="routine">一人でできる練習メニュー</h2>
+    <div class="table-wrap"><table><thead><tr><th>段階</th><th>やること</th><th>注目する点</th></tr></thead><tbody><tr><td>最初のレッスン</td><td>2ハンド、9ステップ。光るボタンのとおりに進めます。</td><td>1ハンドの流れと、フォールド・レイズ・ベット・チェック・コールが何をするか</td></tr><tr><td>AI初級、ヒントあり</td><td>1回に10ハンド。行動する前に自分の勝率を予想し、それから画面の数字を見ます。迷ったら、先に自分で決めてから「ヒント」を押して比べます。</td><td>予想と実際の数字のずれ。降りるべきスターティングハンド</td></tr><tr><td>AI中級</td><td>セッションが終わるたびにコーチの振り返りを読みます。いちばん損が大きかった指摘を1つだけ選び、次はそれだけを直します。</td><td>プリフロップで参加・レイズするハンドの数。割に合わないコール</td></tr><tr><td>AIプロ</td><td>プロのAIはベットのパターンを読み、あなたが持っていそうな手を考え、自分のプレイも変えてきます。割合の数字を判断する前に、30〜50ハンドは打ちましょう。</td><td>相手に読まれやすい癖。ベットの大きさと、行動するまでの時間</td></tr></tbody></table></div>
+    <h2 id="ai-coach">AIの相手とコーチがしてくれること</h2>
+    <ul><li><b>AIの相手：</b>3段階。自分のカード、共通カード、全員に見えるベットだけで判断します。</li><li><b>リアルタイムの勝率：</b>カードが1枚出るたびに更新される、自分が勝つ確率。</li><li><b>AIのヒント：</b>自分の番に、コーチがフォールド・コール・レイズのどれを選ぶか、いくら賭けるかを教えてくれます。</li><li><b>AIコーチ振り返り：</b>セッションのあとに、プレイスタイル、上手なプレイヤーの目安と比べた8つの数字、相手に読まれやすい癖、損が大きかったハンドをまとめます。</li></ul><p>ヒントと振り返りが使えるのは、相手が全員AIのテーブルだけです。人が1人でも座っているテーブルでは、どちらも使えません。人を相手に誰かだけが助けを受けることがないようにするためです。コーチが使うのは、あなた自身のカードと、テーブル全員に見えていた情報だけです。相手の手は、人間のプレイヤーと同じようにベットの仕方から推測します。相手のカードを見ることはありません。</p>
+    <h2 id="report">AIコーチ振り返りの読み方</h2>
+    <p>ポーカーは覚えるのは簡単でも、上達には時間がかかります。どの判断がミスだったのかを、誰も教えてくれないからです。全ハンドを振り返ってくれるコーチがいれば、そこが変わります。振り返りはまずプレイスタイルを示し、続いて8つの数字を並べます。それぞれ上手なプレイヤーの目安の範囲と比べ、低すぎる・高すぎるものに印がつきます。</p><div class="table-wrap"><table><thead><tr><th>数字</th><th>何を測っているか</th><th>そこからわかること</th></tr></thead><tbody><tr><td>参加率</td><td>プリフロップで自分の判断でチップを出した割合</td><td>高すぎるなら弱い手で参加しすぎ。低すぎるならAを待ちすぎです。</td></tr><tr><td>プリフロップレイズ</td><td>プリフロップでレイズした割合</td><td>参加率に近いのが理想です。差が大きいのは、コールで入りすぎているサインです。</td></tr><tr><td>3ベット</td><td>プリフロップで相手のレイズにさらにレイズした割合</td><td>ほぼゼロだと、相手は安心してレイズできます。</td></tr><tr><td>アグレッシブ度</td><td>行動のうちベットとレイズが占める割合</td><td>低いと、いつも相手に値段を決めさせていることになります。</td></tr><tr><td>ベットにフォールド</td><td>相手のベットに対して降りた割合</td><td>高すぎるとブラフで簡単に降ろされます。低すぎると強い手に払いすぎます。</td></tr><tr><td>Cベット</td><td>プリフロップでレイズしたあと、フロップでもベットした割合</td><td>極端に高くても低くても、相手に対応されやすくなります。</td></tr><tr><td>ショーダウン率</td><td>ショーダウンまで行った割合</td><td>高すぎるのは、たいていコールのしすぎです。</td></tr><tr><td>ショーダウン勝率</td><td>ショーダウンまで行ったときに勝った割合</td><td>ショーダウンが多いのに勝率が低いなら、弱い手でコールしすぎています。</td></tr></tbody></table></div><p>振り返りの後半には、上手な相手なら気づくようなプレイの癖が並びます。ベットの大きさで手の強さがばれている（ブラフのときだけ小さく賭ける、など）、行動の速さが違う（ブラフのときだけ早い・遅い）、いちばん強い手のときだけオープンが大きい、といったものです。直し方はいつも同じで、同じプレイは何を持っていても同じように見せること。最後に、1つの判断でいちばん損をしたハンドが、数字つきで並びます。</p>
+    <h2 id="goals">今日のハンド・チャレンジ・練習問題：目標を決めて練習する</h2>
+    <p>ひたすらハンドを打つ以外にも、練習の方法があります。ブラウザ版には次の3つがあります。</p><ul><li><b>今日のハンド。</b>「このハンド、あなたならどう打つ？」という問題が毎日1問、全プレイヤー共通で出ます。1日1つの判断と、その答え合わせ。短い日課にちょうどいい練習問題です。</li><li><b>チャレンジ。</b>AIを相手にした全12ステージ。ステージごとに目標が違い、相手は少しずつ強くなります。再挑戦は無料です。</li><li><b>練習問題。</b>「遊び方」の中にある、10問1セットの「このハンド、どうする？」。1問ごとに理由の解説がつき、無料です。</li></ul><p class="note">これらはブラウザ版で先に公開しています。Android アプリにはバージョン 1.1 で追加されます。</p>
+    <h2 id="fair">配り方は公平ですか？</h2>
+    <p>はい。ハンドは毎回、新しくシャッフルしたデッキからゲームサーバーで配られます。各プレイヤーの端末に届くのは自分のカードだけで、AIの相手はあなたのカードを見ずに判断します。誰かを勝たせたり負けさせたりするためにカードを並べることはなく、あらかじめ決まっているのは初心者レッスンの2ハンドだけです。詳しくは<a href="/ja/lucky-poker/#fair">ゲームのページ</a>をご覧ください。</p>
+
+    <h2 id="faq">よくある質問</h2>
+    <div class="faq"><details class="qa"><summary>ポーカーは一人で練習できますか？</summary><p>はい。Lucky Poker では、誰も待たずにAIを相手にテキサスホールデムのテーブルに座れます。強さは初級・中級・プロの3段階です。</p></details><details class="qa"><summary>オフラインで遊べますか？</summary><p>いいえ。カードをサーバーで配るため、インターネット接続が必要です。ここでの「一人で遊ぶ」は、ほかの人がいなくても遊べるという意味です。</p></details><details class="qa"><summary>練習は無料ですか？</summary><p>はい。チップは無料の仮想チップで、席につくたびにバイインを選べます。ゲームに現金は関係なく、チップを何かと交換することもできません。</p></details><details class="qa"><summary>登録は必要ですか？</summary><p>いいえ。ブラウザで「今すぐプレイ」をタップし、名前を決めればすぐ遊べます。メールアドレスも電話番号も求めません。アカウント名とパスワードの設定は任意です。</p></details><details class="qa"><summary>AI（CPU）は自分のカードを見ていますか？</summary><p>いいえ。AIの相手は、自分のカード、共通カード、全員に見えるベットだけで判断します。コーチも相手のカードを見ません。</p></details><details class="qa"><summary>AIコーチは何をしてくれますか？</summary><p>相手が全員AIのテーブルでは、自分の番にヒントを求められます。コーチがフォールド・コール・レイズのどれを選ぶか、いくら賭けるかを教えてくれます。セッションのあとには振り返りを書きます。プレイスタイル、上手なプレイヤーの目安と比べた8つの数字、相手に読まれやすい癖、損が大きかったハンドです。</p></details><details class="qa"><summary>ポーカーの練習アプリはありますか？</summary><p>Android には Google Play のアプリ（「Lucky Poker: テキサスホールデム 3D」）もあります。iPhone 版は準備中です。どの端末でも、インストールなしでブラウザから遊べます。</p></details><details class="qa"><summary>ここで練習すれば、現金を賭けるポーカーで勝てますか？</summary><p>保証はありません。Lucky Poker は学びと娯楽のためのゲームです。ソーシャルカジノゲームで練習したり勝ったりしても、現金を賭けるギャンブルでの成功を意味するものではありません。</p></details></div>
+    <aside class="cta-band"><div><p class="kicker">いますぐ始める</p><h3>インストールなし。AIを相手に1ハンド打ってみる。</h3></div><a class="btn btn-play" href="https://lucky-poker.peterlingame.workers.dev/" target="_blank" rel="noopener" aria-label="Lucky Poker をブラウザで無料プレイ">プレイ</a><div class="band-stores" data-stores="android"><a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.luckyembergames.luckypoker&amp;hl=ja" target="_blank" rel="noopener">Google Play（Android）</a><p class="store-legal">Google Play は Google LLC の商標です。</p></div></aside>
+
+    <h2>あわせて読む</h2>
+    <div class="linkcards"><a class="linkcard" href="/ja/lucky-poker/"><b>Lucky Poker</b><span>無料の3Dテキサスホールデム。ガイド付きレッスンとAIコーチつき。</span></a><a class="linkcard" href="/ja/texas-holdem-rules/"><b>テキサスホールデムのルール</b><span>1ハンドの流れを、初めての人向けに順番に解説します。</span></a><a class="linkcard" href="/ja/poker-hand-rankings/"><b>ポーカーの役一覧</b><span>役10種類の強さの順番と例、確率、同じ役のときの決め方。</span></a><a class="linkcard" href="/ja/poker-with-friends/"><b>友達とオンライン対戦</b><span>ブラウザで無料のプライベートテーブル。招待リンクかルーム番号で参加。</span></a></div>
+
+    <p class="note langs">ほかの言語で読む： <a href="/guides/practice-poker-against-ai/" lang="en" hreflang="en">English</a> · <a href="/zh/single-player-texas-holdem/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> · <a href="/zh-hant/single-player-texas-holdem/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a> · <a href="/es/practicar-poker/" lang="es" hreflang="es">Español</a></p>
+  </div>
+</main>
+
+<footer class="footer" lang="en">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/wulingo/">WuLingo</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Tools</a>
+        <a href="/about/">About</a>
+        <a href="/official/">Official Links</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </div>
+    <nav class="foot-guides" aria-label="Popular guides" style="margin:0 0 26px;letter-spacing:.08em">
+      <a href="/guides/texas-holdem-hand-rankings/">Texas Hold'em hand rankings</a>
+      <a href="/guides/how-to-play-texas-holdem/">How to play Texas Hold'em</a>
+      <a href="/guides/play-poker-with-friends-online/">Play poker online with friends</a>
+      <a href="/tools/poker-odds-calculator/">Poker odds calculator</a>
+      <a href="/guides/poker-starting-hands/">Poker starting hands</a>
+    </nav>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bf2f543717dc4c08b3b5018f16dffd1b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
