@@ -69,6 +69,9 @@ body::before { content: ""; position: fixed; inset: 0; background: radial-gradie
 .x-btn:active { transform: translateY(4px); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .75), inset 0 -3px 0 rgba(150, 50, 0, .3), 0 2px 0 #a8390c, 0 3px 0 #5a1c04, 0 12px 20px -10px rgba(255, 96, 28, .7); }
 .x-btn.wide { width: 100%; }
 .x-foot { margin: 6px 0 0; max-width: 46ch; font-size: 11.5px; line-height: 1.45; color: var(--muted); text-shadow: 0 1px 8px rgba(5, 7, 15, .9); pointer-events: auto; }
+/* 圣诞当天送 100 钻石的入口：点了直接进网页版游戏（过了 12 月 25 日连同页面上那一行一起删） */
+.x-foot .x-g100 { display: block; width: fit-content; margin: 0 auto 7px; padding: 6px 14px; border: 1px solid rgba(232, 200, 140, .5); border-radius: 15px; background: rgba(5, 7, 15, .42); font-weight: 600; font-size: 12.5px; line-height: 1.4; color: var(--gold); text-decoration: none; text-wrap: balance; transition: background .2s, border-color .2s; }
+.x-foot .x-g100:hover, .x-foot .x-g100:focus-visible { background: rgba(232, 200, 140, .16); border-color: var(--gold); }
 .x-nojs { position: fixed; inset: auto 0 18vh; z-index: 5; margin: 0 auto; max-width: 44ch; padding: 0 22px; text-align: center; font-size: 15px; line-height: 1.7; color: var(--soft); }
 .x-nojs a { color: var(--gold); }
 .x-foot a { color: var(--soft); text-decoration: underline; text-decoration-color: rgba(213, 214, 222, .35); text-underline-offset: 2px; }
