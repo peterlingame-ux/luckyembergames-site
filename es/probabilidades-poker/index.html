@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Probabilidades en el póker Texas Hold'em: outs, odds y tabla</title>
+<meta name="description" content="Cómo calcular probabilidades en el póker Texas Hold'em: contar outs, la regla del 2 y del 4, las pot odds (el precio del bote) y tablas con los casos más habituales.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://luckyembergames.com/es/probabilidades-poker/">
+<meta property="og:title" content="Probabilidades en el póker Texas Hold'em: outs, odds y tabla">
+<meta property="og:description" content="Cómo calcular probabilidades en el póker Texas Hold'em: contar outs, la regla del 2 y del 4, las pot odds (el precio del bote) y tablas con los casos más habituales.">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Probabilidades en el póker Texas Hold'em: outs, odds y tabla">
+<meta name="twitter:description" content="Cómo calcular probabilidades en el póker Texas Hold'em: contar outs, la regla del 2 y del 4, las pot odds (el precio del bote) y tablas con los casos más habituales.">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/es/probabilidades-poker/">
+<link rel="alternate" hreflang="en" href="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/poker-odds-pot-odds/">
+<link rel="alternate" hreflang="zh-Hant" href="https://luckyembergames.com/zh-hant/poker-odds-pot-odds/">
+<link rel="alternate" hreflang="es" href="https://luckyembergames.com/es/probabilidades-poker/">
+<link rel="alternate" hreflang="ja" href="https://luckyembergames.com/ja/poker-odds/">
+<link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=25">
+<link rel="stylesheet" href="/css/stores.css?v=3">
+<link rel="stylesheet" href="/css/figs.css?v=2">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lucky Ember Games","item":"https://luckyembergames.com/"},{"@type":"ListItem","position":2,"name":"Lucky Poker","item":"https://luckyembergames.com/es/lucky-poker/"},{"@type":"ListItem","position":3,"name":"Probabilidades","item":"https://luckyembergames.com/es/probabilidades-poker/"}]},{"@type":"Article","headline":"Probabilidades en el póker Texas Hold'em: outs, odds y tabla","description":"Cómo calcular probabilidades en el póker Texas Hold'em: contar outs, la regla del 2 y del 4, las pot odds (el precio del bote) y tablas con los casos más habituales.","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"es","mainEntityOfPage":"https://luckyembergames.com/es/probabilidades-poker/","image":["https://luckyembergames.com/img/og.jpg"],"author":{"@type":"Organization","name":"Lucky Ember Games","url":"https://luckyembergames.com/"},"publisher":{"@type":"Organization","@id":"https://luckyembergames.com/#org","name":"Lucky Ember Games","url":"https://luckyembergames.com/","logo":{"@type":"ImageObject","url":"https://luckyembergames.com/img/icon-512.png"}},"about":{"@type":"VideoGame","name":"Lucky Poker","url":"https://luckyembergames.com/es/lucky-poker/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué son los outs en el póker?","acceptedAnswer":{"@type":"Answer","text":"Son las cartas que quedan en la baraja y que convertirían tu mano en la probable ganadora. Un proyecto de color tiene nueve outs, una escalera abierta tiene ocho y una escalera interna, cuatro."}},{"@type":"Question","name":"¿Qué es la regla del 2 y del 4?","acceptedAnswer":{"@type":"Answer","text":"Multiplica tus outs por 4 en el flop, cuando faltan dos cartas, y por 2 en el turn, cuando falta una. El resultado se acerca mucho a tu probabilidad, en porcentaje, de ligar."}},{"@type":"Question","name":"¿Cómo se calculan las pot odds?","acceptedAnswer":{"@type":"Answer","text":"Divide lo que tienes que igualar entre el bote que habrá después de que iguales. Con un bote de 100 y una apuesta de 50, pones 50 para un bote final de 200: necesitas ganar al menos el 25 % de las veces."}},{"@type":"Question","name":"¿Cada cuánto se completa un proyecto de color?","acceptedAnswer":{"@type":"Answer","text":"Con nueve outs, el 19,6 % de las veces con la carta siguiente y el 35,0 % hasta el river si ves las dos cartas."}},{"@type":"Question","name":"¿Qué son las odds implícitas?","acceptedAnswer":{"@type":"Answer","text":"Son las fichas de más que esperas ganar en las calles siguientes cuando se completa tu proyecto. Pueden justificar una igualada que el precio del bote, por sí solo, no justifica."}},{"@type":"Question","name":"¿Qué diferencia hay entre odds y outs?","acceptedAnswer":{"@type":"Answer","text":"Los outs son cartas: cuántas te sirven. Las odds son una probabilidad o un precio: con qué frecuencia ligas, o con qué frecuencia necesitas ganar para que igualar compense."}},{"@type":"Question","name":"¿Hay que saber matemáticas para jugar al póker?","acceptedAnswer":{"@type":"Answer","text":"Basta con sumar y multiplicar por 2 y por 4. Con contar los outs y comparar con el tamaño de la apuesta se resuelven la mayoría de las decisiones."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header lang="en" class="nav scrolled" id="nav">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Lucky Ember Games</a><a href="/es/lucky-poker/">Lucky Poker</a><span aria-current="page">Probabilidades</span></nav><h1>Probabilidades en el póker: outs, odds y pot odds</h1><p class="lede2"><b>Las pot odds son el precio de igualar: lo que tienes que poner, dividido entre el bote que habrá después de que iguales. Los outs son las cartas que quedan en la baraja y que te darían la mano ganadora.</b> Cuenta tus outs, conviértelos en un porcentaje e iguala cuando ese porcentaje sea mayor que el precio. Casi todas las decisiones del Texas Hold'em se reducen a esa comparación, y se puede hacer de cabeza.</p><p class="byline">Por Lucky Ember Games · Actualizado el 26 de diciembre de 2026</p><nav class="toc" aria-label="En esta página"><b>En esta página</b><ol><li><a href="#outs">Outs: las cartas que te ayudan</a></li><li><a href="#contar-outs">Cómo calcular los outs</a></li><li><a href="#regla-2-4">La regla del 2 y del 4</a></li><li><a href="#pot-odds">Pot odds: el precio de igualar</a></li><li><a href="#tabla-pot-odds">Tabla de pot odds: qué te pide cada apuesta</a></li><li><a href="#juntar">Junta las dos cosas</a></li><li><a href="#ejemplos">Ejemplos de pot odds</a></li><li><a href="#preflop">Antes del flop: los enfrentamientos habituales</a></li><li><a href="#jugadas">¿Y la probabilidad de cada jugada?</a></li><li><a href="#en-el-juego">Deja que el juego haga las cuentas mientras aprendes</a></li><li><a href="#faq">Preguntas frecuentes</a></li></ol></nav>
+
+    <h2 id="outs">Outs: las cartas que te ayudan</h2>
+    <p>Un out es una carta que todavía está en la baraja y que convertiría tu mano en la probable ganadora. Con <span class="hand"><span class="pc r">A♥</span><span class="pc r">8♥</span></span> en una mesa <span class="hand"><span class="pc r">K♥</span><span class="pc r">7♥</span><span class="pc">2♣</span></span>, cualquiera de los nueve corazones que quedan completa un color: tienes nueve outs.</p><div class="table-wrap"><table><thead><tr><th>Proyecto</th><th>Outs</th><th>Ligar con la carta siguiente</th><th>Ligar hasta el river (desde el flop)</th></tr></thead><tbody><tr><td>Proyecto de color y de escalera abierta a la vez</td><td>15</td><td>32,6 %</td><td>54,1 %</td></tr><tr><td>Proyecto de color</td><td>9</td><td>19,6 %</td><td>35,0 %</td></tr><tr><td>Proyecto de escalera abierta (por los dos extremos)</td><td>8</td><td>17,4 %</td><td>31,5 %</td></tr><tr><td>Dos cartas altas que buscan pareja</td><td>6</td><td>13,0 %</td><td>24,1 %</td></tr><tr><td>Una pareja que busca dos pares o trío</td><td>5</td><td>10,9 %</td><td>20,4 %</td></tr><tr><td>Proyecto de escalera interna (gutshot)</td><td>4</td><td>8,7 %</td><td>16,5 %</td></tr><tr><td>Pareja de mano que busca el trío</td><td>2</td><td>4,3 %</td><td>8,4 %</td></tr></tbody></table></div><p class="note">«Con la carta siguiente» es del turn al river (quedan 46 cartas sin ver). Cuenta un out solo si de verdad gana: un corazón que completa tu color pero empareja la mesa puede darle un full a otro jugador.</p>
+    <h2 id="contar-outs">Cómo calcular los outs</h2>
+    <p>Contar outs son cuatro pasos pequeños.</p><ol><li><b>Pon nombre a la mano que buscas.</b> Un color, una escalera, una pareja de ases: sé concreto.</li><li><b>Cuenta todas las cartas que la completan.</b> La baraja tiene 13 cartas de cada palo y cuatro de cada valor.</li><li><b>Resta las que ya ves</b> en tu mano y en la mesa.</li><li><b>Quita los outs que quizá no ganen.</b> Si una carta completa tu proyecto pero probablemente le da algo mejor a un rival, no la cuentes.</li></ol><div class="table-wrap"><table><thead><tr><th>Proyecto</th><th>Cómo se cuenta</th><th>Outs</th></tr></thead><tbody><tr><td>Proyecto de color</td><td>13 cartas del palo, menos las 4 que ves</td><td>9</td></tr><tr><td>Escalera abierta</td><td>La completan dos valores, cuatro cartas de cada uno</td><td>8</td></tr><tr><td>Escalera interna (gutshot)</td><td>La completa un solo valor, cuatro cartas</td><td>4</td></tr><tr><td>Dos cartas altas que buscan pareja</td><td>Quedan tres cartas de cada uno de tus dos valores</td><td>6</td></tr><tr><td>Pareja de mano que busca el trío</td><td>Las dos cartas que quedan de tu valor</td><td>2</td></tr><tr><td>Color y escalera abierta a la vez</td><td>9 + 8, menos las 2 cartas contadas dos veces</td><td>15</td></tr></tbody></table></div><p>La última fila es el error típico: dos de las ocho cartas de la escalera son también de tu palo, así que el total es 15 y no 17.</p>
+    <h2 id="regla-2-4">La regla del 2 y del 4</h2>
+    <p>No hace falta la tabla. Multiplica tus outs por 4 en el flop, cuando faltan dos cartas, y por 2 en el turn, cuando falta una. Nueve outs son más o menos un 36&nbsp;% en el flop y un 18&nbsp;% en el turn. Las cifras reales son 35,0 % y 19,6 %, así que el atajo es lo bastante bueno para decidir.</p><p>Usa el número del flop solo cuando vayas a ver las dos cartas por un único precio, por ejemplo cuando alguien va all in. Si puedes encontrarte otra apuesta en el turn, piensa carta a carta y multiplica por 2.</p>
+    <h2 id="pot-odds">Pot odds: el precio de igualar</h2>
+    <p>Las pot odds (en español, las probabilidades del bote o el precio del bote) te dicen con qué frecuencia necesitas ganar para que igualar no pierda dinero. Divide lo que tienes que poner entre el bote que habrá después de que iguales.</p><p><b>La fórmula:</b> probabilidad necesaria = lo que igualas ÷ (bote + apuesta del rival + lo que igualas).</p><p>El bote es de 100 y tu rival apuesta 50. Tienes que poner 50 para ganar un bote que, con tu parte, será de 200: 50 ÷ 200 = 25 %. Si ganas más de una vez de cada cuatro, igualar da dinero a la larga. Si no, retírate.</p><p>Hay quien lo dice como una proporción. En ese ejemplo hay 150 en el bote y te cuesta 50, así que te pagan 150 a 50, es decir, 3 a 1. Para pasar de proporción a porcentaje, divide 1 entre la suma de los dos números: 1 ÷ (3 + 1) = 25 %.</p>
+    <h2 id="tabla-pot-odds">Tabla de pot odds: qué te pide cada apuesta</h2>
+    <div class="table-wrap"><table><thead><tr><th>El rival apuesta</th><th>Pot odds</th><th>Necesitas ganar al menos</th></tr></thead><tbody><tr><td>Un cuarto del bote</td><td>5 a 1</td><td>16,7 %</td></tr><tr><td>Un tercio del bote</td><td>4 a 1</td><td>20 %</td></tr><tr><td>Medio bote</td><td>3 a 1</td><td>25 %</td></tr><tr><td>Dos tercios del bote</td><td>2,5 a 1</td><td>28,6 %</td></tr><tr><td>Tres cuartos del bote</td><td>2,3 a 1</td><td>30 %</td></tr><tr><td>El bote entero</td><td>2 a 1</td><td>33,3 %</td></tr><tr><td>El doble del bote</td><td>1,5 a 1</td><td>40 %</td></tr></tbody></table></div><p>Cuanto mayor es la apuesta, más veces tienes que ganar. La de medio bote es la que conviene memorizar: necesitas ganar una de cada cuatro.</p>
+    <h2 id="juntar">Junta las dos cosas</h2>
+    <p>En el turn llevas un proyecto de color: nueve outs, alrededor de un 18&nbsp;%. Tu rival apuesta medio bote, así que necesitas un 25 %. El precio no es bueno y lo correcto es retirarse, salvo que esperes ganar bastante más en el river cuando salga el color. Esas ganancias futuras se llaman odds implícitas.</p><p>Cambia una cosa: tienes además un proyecto de escalera abierta, 15 outs, alrededor de un 30&nbsp;%. Ahora la misma apuesta se iguala sin dudar.</p>
+    <h2 id="ejemplos">Ejemplos de pot odds</h2>
+    <div class="table-wrap"><table><thead><tr><th>Situación</th><th>Tu probabilidad</th><th>Necesitas</th><th>Decisión</th></tr></thead><tbody><tr><td>Turn, proyecto de color (9 outs), el rival apuesta medio bote</td><td>19,6 %</td><td>25 %</td><td>Retirarse, salvo que esperes ganar más en el river</td></tr><tr><td>Turn, escalera interna (4 outs), el rival apuesta un tercio del bote</td><td>8,7 %</td><td>20 %</td><td>Retirarse</td></tr><tr><td>Turn, color y escalera abierta (15 outs), el rival apuesta el bote</td><td>32,6 %</td><td>33,3 %</td><td>Prácticamente da igual</td></tr><tr><td>Flop, proyecto de color (9 outs), el rival va all in por medio bote</td><td>35,0 %</td><td>25 %</td><td>Igualar: ves las dos cartas por un solo precio</td></tr></tbody></table></div><p>La última fila muestra por qué un all in cambia la cuenta. Como ya no habrá más apuestas, ves el turn y el river por una sola igualada y puedes usar la cifra de «hasta el river».</p>
+    <h2 id="preflop">Antes del flop: los enfrentamientos habituales</h2>
+    <p>Cuando dos jugadores van all in antes del flop, casi todos los casos se parecen a uno de estos cinco. Las cifras están redondeadas a propósito.</p><div class="table-wrap"><table><thead><tr><th>All in antes del flop</th><th>Ejemplo</th><th>Aproximadamente</th></tr></thead><tbody><tr><td>Pareja alta contra pareja baja</td><td>K-K contra 9-9</td><td>80 % – 20 %</td></tr><tr><td>Pareja contra dos cartas más altas</td><td>Q-Q contra A-K</td><td>55 % – 45 %</td></tr><tr><td>Pareja contra una carta más alta</td><td>J-J contra A-9</td><td>70 % – 30 %</td></tr><tr><td>La misma carta alta, mejor kicker</td><td>A-K contra A-Q</td><td>70 % – 30 %</td></tr><tr><td>Dos cartas altas contra dos bajas</td><td>A-K contra 8-7</td><td>60 % – 40 %</td></tr></tbody></table></div><p>Incluso un gran favorito pierde a menudo: una pareja alta contra una baja pierde una de cada cinco veces. Saberlo evita que una mano con mala suerte cambie tu forma de jugar.</p>
+    <h2 id="jugadas">¿Y la probabilidad de cada jugada?</h2>
+    <p>Otra pregunta distinta es cada cuánto sale un color o un full. Con siete cartas para elegir, como en el Hold'em, acabas con un color el 3,03 % de las veces, con una escalera el 4,62 % y con un full el 2,60 %. La tabla completa, de la escalera real a la carta alta, está en <a href="/es/manos-de-poker/#frecuencia">manos de póker en orden</a>, y las probabilidades de las manos de salida, en <a href="/es/manos-iniciales-poker/">manos iniciales de póker</a>.</p>
+    <h2 id="en-el-juego">Deja que el juego haga las cuentas mientras aprendes</h2>
+    <p>Lucky Poker muestra tu probabilidad de ganar con cada carta que sale, así que puedes calcular primero y comprobar después. Cuando hay all in, un marcador enseña la parte de cada jugador. Y después de una sesión contra rivales de IA, el informe del coach lista las veces que igualaste o te retiraste a mal precio, con los dos números juntos: la probabilidad que tenías y la que necesitabas. Es gratis y no hay dinero real: <a href="/es/practicar-poker/">cómo practicar póker contra la IA</a>.</p>
+
+    <h2 id="faq">Preguntas frecuentes</h2>
+    <div class="faq"><details class="qa"><summary>¿Qué son los outs en el póker?</summary><p>Son las cartas que quedan en la baraja y que convertirían tu mano en la probable ganadora. Un proyecto de color tiene nueve outs, una escalera abierta tiene ocho y una escalera interna, cuatro.</p></details><details class="qa"><summary>¿Qué es la regla del 2 y del 4?</summary><p>Multiplica tus outs por 4 en el flop, cuando faltan dos cartas, y por 2 en el turn, cuando falta una. El resultado se acerca mucho a tu probabilidad, en porcentaje, de ligar.</p></details><details class="qa"><summary>¿Cómo se calculan las pot odds?</summary><p>Divide lo que tienes que igualar entre el bote que habrá después de que iguales. Con un bote de 100 y una apuesta de 50, pones 50 para un bote final de 200: necesitas ganar al menos el 25 % de las veces.</p></details><details class="qa"><summary>¿Cada cuánto se completa un proyecto de color?</summary><p>Con nueve outs, el 19,6 % de las veces con la carta siguiente y el 35,0 % hasta el river si ves las dos cartas.</p></details><details class="qa"><summary>¿Qué son las odds implícitas?</summary><p>Son las fichas de más que esperas ganar en las calles siguientes cuando se completa tu proyecto. Pueden justificar una igualada que el precio del bote, por sí solo, no justifica.</p></details><details class="qa"><summary>¿Qué diferencia hay entre odds y outs?</summary><p>Los outs son cartas: cuántas te sirven. Las odds son una probabilidad o un precio: con qué frecuencia ligas, o con qué frecuencia necesitas ganar para que igualar compense.</p></details><details class="qa"><summary>¿Hay que saber matemáticas para jugar al póker?</summary><p>Basta con sumar y multiplicar por 2 y por 4. Con contar los outs y comparar con el tamaño de la apuesta se resuelven la mayoría de las decisiones.</p></details></div>
+    <aside class="cta-band"><div><p class="kicker">Compruébalo jugando</p><h3>La probabilidad de ganar aparece en pantalla con cada carta.</h3></div><div class="band-stores" data-stores="android"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.luckyembergames.luckypoker&amp;hl=es" target="_blank" rel="noopener" aria-label="Lucky Poker en Google Play"><small>Disponible en</small><b>Google Play</b></a><a class="store-btn soon" href="/es/lucky-poker/coming-soon/" aria-label="Lucky Poker llegará pronto al App Store"><small>Próximamente en</small><b>App Store</b></a><p class="store-legal">Google Play es una marca comercial de Google LLC. App Store es una marca de servicio de Apple Inc.</p></div></aside>
+
+    <h2>Sigue leyendo</h2>
+    <div class="linkcards"><a class="linkcard" href="/es/manos-iniciales-poker/"><b>Manos iniciales</b><span>Las mejores manos de salida y qué jugar desde cada posición.</span></a><a class="linkcard" href="/es/posiciones-poker/"><b>Posiciones en la mesa</b><span>UTG, hijack, cutoff, botón y ciegas en mesas de 6 y de 9.</span></a><a class="linkcard" href="/es/estrategia-poker/"><b>Estrategia para principiantes</b><span>Diez consejos que corrigen los errores más caros de quien empieza.</span></a><a class="linkcard" href="/es/manos-de-poker/"><b>Manos de póker en orden</b><span>Las diez jugadas de mejor a peor, con ejemplos, probabilidades y desempates.</span></a><a class="linkcard" href="/es/practicar-poker/"><b>Practicar póker contra la IA</b><span>Tres niveles de rivales, probabilidad de ganar en vivo y un informe del coach.</span></a><a class="linkcard" href="/es/lucky-poker/"><b>Lucky Poker</b><span>Nuestro juego gratis de Texas Hold'em en 3D, con lección guiada y coach de IA.</span></a></div>
+    <p class="note">Lucky Poker es un juego para mayores de 18 años. Se juega con fichas virtuales sin valor en dinero: no hay apuestas con dinero real ni premios.</p>
+
+    <p class="note langs">Esta página en otros idiomas: <a href="/guides/poker-odds-outs-pot-odds/" lang="en" hreflang="en">English</a> · <a href="/zh/poker-odds-pot-odds/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> · <a href="/zh-hant/poker-odds-pot-odds/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a> · <a href="/ja/poker-odds/" lang="ja" hreflang="ja">日本語</a></p>
+  </div>
+</main>
+
+<footer class="footer" lang="en">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/wulingo/">WuLingo</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Tools</a>
+        <a href="/about/">About</a>
+        <a href="/official/">Official Links</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </div>
+    <nav class="foot-guides" aria-label="Popular guides" style="margin:0 0 26px;letter-spacing:.08em">
+      <a href="/guides/texas-holdem-hand-rankings/">Texas Hold'em hand rankings</a>
+      <a href="/guides/how-to-play-texas-holdem/">How to play Texas Hold'em</a>
+      <a href="/guides/play-poker-with-friends-online/">Play poker online with friends</a>
+      <a href="/tools/poker-odds-calculator/">Poker odds calculator</a>
+      <a href="/guides/poker-starting-hands/">Poker starting hands</a>
+    </nav>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bf2f543717dc4c08b3b5018f16dffd1b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

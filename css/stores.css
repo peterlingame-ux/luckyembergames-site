@@ -1,20 +1,36 @@
-/* 幸运德州的商店入口（tools/site-store-badges.mjs 生成）。
-   上架前是两枚“准备中”的小标；上架后换成苹果和谷歌的官方下载徽章。
-   徽章是官方原图，不许改色、变形、加动画；两枚一样高，四周至少留出四分之一徽章高度的空。 */
+/* 幸运德州和词武林的商店按钮（tools/site-stores.mjs 生成，2026-12-26 改成每个游戏两枚：Google Play、App Store）。
+   已上架的商店：苹果和谷歌的官方下载徽章，官方原图，不许改色、变形、加动画；四周至少留出四分之一徽章高度的空。
+   还没上架的商店：一枚同样高的黑色文字按钮（“Coming soon on / App Store”），不是官方徽章图、不带苹果和谷歌的标志
+   ——两家都规定徽章和标志只能用在已经能下载的应用上。上架当天由工具换成官方徽章。 */
 .stores { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 16px; margin: 24px 0 0; }
 .store-badge { display: inline-flex; border-radius: 8px; }
 .store-badge img { display: block; width: auto; height: 46px; }
-.store-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.store-badge:focus-visible, .store-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.store-btn { display: inline-flex; flex-direction: column; justify-content: center; box-sizing: border-box; height: 46px; min-width: 138px; padding: 0 16px; border: 1px solid #a6a6a6; border-radius: 8px; background: #000; color: #fff; text-decoration: none; white-space: nowrap; line-height: 1.12; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", "Hiragino Sans", "Yu Gothic UI", "Malgun Gothic", "Leelawadee UI", sans-serif; text-transform: none; }
+.store-btn small { font-size: 10px; font-weight: 400; letter-spacing: .02em; color: #dcdcdc; }
+.store-btn b { font-size: 17px; font-weight: 600; letter-spacing: .005em; color: #fff; }
+.store-btn:hover { border-color: #fff; }
+.page .store-btn, .page .store-btn:hover { color: #fff; text-decoration: none; }
 .store-soon { display: inline-flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 16px; border-radius: 10px; border: 1px dashed var(--line2); font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 .store-soon b { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: none; color: var(--ink); }
-.store-legal { flex-basis: 100%; max-width: 720px; margin: 4px 0 0; font-size: 11px; line-height: 1.55; color: var(--dim); }
+.store-legal { flex: 0 0 100%; max-width: none; margin: 4px 0 0; font-size: 11px; line-height: 1.55; color: var(--dim); } /* 说明小字永远单独一行，排在按钮下面 */
+[data-web-entry] { margin-top: 16px; }
 .game .stores { margin: 20px 0 0; }
-.game-copy > .stores { order: 6; } /* 首页手机版各块按顺序号排：跟在“开始玩”按钮后面、小字说明前面 */
+.game-copy > .stores { order: 6; } /* 首页手机版各块按顺序号排 */
+/* 游戏名字下面那一排（.get）：两枚按钮按页面里的先后排，说明小字排在后面 */
+.get .store-badge, .get .store-btn { order: 1; }
+/* 文章里原来放 PLAY 键的那一行（p.cta）：按钮并排，高度一致 */
+.cta .store-badge, .cta .store-btn { flex: none; }
 
-/* 指南页、工具页底部“来打一手”那一栏里的徽章：单独占一行，电脑上靠右（在按钮下面），手机上靠左 */
-.cta-band .band-stores { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 16px; }
+/* 指南页、工具页底部那一栏：左边是一句话，右边是两枚商店按钮；手机上按钮换到下一行、靠左 */
+.cta-band .band-stores { flex: 0 1 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 14px; max-width: 420px; }
 .cta-band .band-stores .store-legal { margin: 0; text-align: right; }
-@media (max-width: 560px) {
-  .cta-band .band-stores { justify-content: flex-start; }
+@media (max-width: 720px) {
+  /* 手机上这一栏内侧只有两百多像素宽：按钮缩到 40 像素高（苹果徽章的下限），两枚仍然并排 */
+  .cta-band .band-stores { flex-basis: 100%; max-width: none; justify-content: flex-start; gap: 10px 8px; }
+  .cta-band .band-stores .store-badge img, .cta-band .band-stores .store-btn { height: 40px; }
+  .cta-band .band-stores .store-btn { min-width: 116px; padding: 0 12px; }
+  .cta-band .band-stores .store-btn small { font-size: 9px; }
+  .cta-band .band-stores .store-btn b { font-size: 15px; }
   .cta-band .band-stores .store-legal { text-align: left; }
 }

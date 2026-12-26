@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ポーカーの確率とオッズ計算：アウツの数え方とポットオッズ早見表</title>
+<meta name="description" content="テキサスホールデムの確率とオッズの計算方法。アウツの数え方、4倍・2倍の法則、ポットオッズの求め方を、早見表と計算例つきで解説します。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#05070f">
+<meta property="og:site_name" content="Lucky Ember Games">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://luckyembergames.com/ja/poker-odds/">
+<meta property="og:title" content="ポーカーの確率とオッズ計算：アウツの数え方とポットオッズ早見表">
+<meta property="og:description" content="テキサスホールデムの確率とオッズの計算方法。アウツの数え方、4倍・2倍の法則、ポットオッズの求め方を、早見表と計算例つきで解説します。">
+<meta property="og:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ポーカーの確率とオッズ計算：アウツの数え方とポットオッズ早見表">
+<meta name="twitter:description" content="テキサスホールデムの確率とオッズの計算方法。アウツの数え方、4倍・2倍の法則、ポットオッズの求め方を、早見表と計算例つきで解説します。">
+<meta name="twitter:image" content="https://luckyembergames.com/img/og.jpg?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="canonical" href="https://luckyembergames.com/ja/poker-odds/">
+<link rel="alternate" hreflang="en" href="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<link rel="alternate" hreflang="zh-Hans" href="https://luckyembergames.com/zh/poker-odds-pot-odds/">
+<link rel="alternate" hreflang="zh-Hant" href="https://luckyembergames.com/zh-hant/poker-odds-pot-odds/">
+<link rel="alternate" hreflang="es" href="https://luckyembergames.com/es/probabilidades-poker/">
+<link rel="alternate" hreflang="ja" href="https://luckyembergames.com/ja/poker-odds/">
+<link rel="alternate" hreflang="x-default" href="https://luckyembergames.com/guides/poker-odds-outs-pot-odds/">
+<link rel="preload" href="/fonts/BarlowCondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=25">
+<link rel="stylesheet" href="/css/stores.css?v=3">
+<link rel="stylesheet" href="/css/figs.css?v=2">
+<style>
+:lang(ja) .page h1, :lang(ja) .page h2, :lang(ja) .page h3, :lang(ja) .qa summary, :lang(ja) .keyfacts dd, :lang(ja) .linkcard b, :lang(ja) .page .toc b { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; line-height: 1.4; letter-spacing: .01em; text-transform: none; }
+:lang(ja) .crumbs, :lang(ja) .status, :lang(ja) .keyfacts dt, :lang(ja) .page th, :lang(ja) .byline, :lang(ja) .kicker { letter-spacing: .05em; }
+:lang(ja) .page .btn, :lang(ja) .pill { letter-spacing: .03em; }
+:lang(ja) .page h1, :lang(ja) .page h2, :lang(ja) .page h3, :lang(ja) .qa summary, :lang(ja) .linkcard b { word-break: auto-phrase; }
+:lang(ja) .page p, :lang(ja) .page li { line-height: 1.85; }
+:lang(ja) .page h1 { font-size: clamp(28px, 4.2vw, 50px); }
+:lang(ja) .gamehead h1 { font-size: clamp(28px, 4vw, 48px); }
+:lang(ja) .page h2 { font-size: clamp(22px, 2.5vw, 30px); }
+:lang(ja) .page h3 { font-size: 20px; }
+:lang(ja) .qa summary, :lang(ja) .keyfacts dd { font-size: 18px; }
+:lang(ja) .linkcard b { font-size: 20px; }
+:lang(ja) .cta-band h3 { font-size: clamp(20px, 2.2vw, 26px); max-width: 24em; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lucky Ember Games","item":"https://luckyembergames.com/"},{"@type":"ListItem","position":2,"name":"Lucky Poker","item":"https://luckyembergames.com/ja/lucky-poker/"},{"@type":"ListItem","position":3,"name":"確率とオッズ","item":"https://luckyembergames.com/ja/poker-odds/"}]},{"@type":"Article","headline":"ポーカーの確率とオッズ計算：アウツの数え方とポットオッズ早見表","description":"テキサスホールデムの確率とオッズの計算方法。アウツの数え方、4倍・2倍の法則、ポットオッズの求め方を、早見表と計算例つきで解説します。","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"ja","mainEntityOfPage":"https://luckyembergames.com/ja/poker-odds/","image":["https://luckyembergames.com/img/og.jpg"],"author":{"@type":"Organization","name":"Lucky Ember Games","url":"https://luckyembergames.com/"},"publisher":{"@type":"Organization","@id":"https://luckyembergames.com/#org","name":"Lucky Ember Games","url":"https://luckyembergames.com/","logo":{"@type":"ImageObject","url":"https://luckyembergames.com/img/icon-512.png"}},"about":{"@type":"VideoGame","name":"Lucky Poker","url":"https://luckyembergames.com/ja/lucky-poker/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ポーカーのアウツとは何ですか？","acceptedAnswer":{"@type":"Answer","text":"デッキに残っていて、引けば自分の手がおそらく勝てる手になるカードのことです。フラッシュドローは9枚、オープンエンドのストレートドローは8枚、ガットショットは4枚です。"}},{"@type":"Question","name":"4倍・2倍の法則とは？","acceptedAnswer":{"@type":"Answer","text":"フロップ（残り2枚）ではアウツに4を、ターン（残り1枚）では2を掛ける方法です。掛けた数字が、引ける確率（%）にかなり近くなります。"}},{"@type":"Question","name":"ポットオッズの計算方法は？","acceptedAnswer":{"@type":"Answer","text":"コールに必要な額を、コールしたあとのポット全体で割ります。ポット100に対して50のベットなら、50を出して最終的に200のポットになるので、必要な勝率は25%です。"}},{"@type":"Question","name":"フラッシュドローが完成する確率は？","acceptedAnswer":{"@type":"Answer","text":"アウツ9枚で、次の1枚なら19.6%、フロップからリバーまで2枚見られるなら35.0%です。"}},{"@type":"Question","name":"インプライドオッズとは？","acceptedAnswer":{"@type":"Answer","text":"ドローが完成したときに、そのあとのベッティングラウンドで追加で取れると見込むチップのことです。ポットオッズだけでは合わないコールを正当化できる場合があります。"}},{"@type":"Question","name":"オッズとアウツの違いは？","acceptedAnswer":{"@type":"Answer","text":"アウツは「枚数」で、自分を助けるカードが何枚あるかです。オッズは「確率や値段」で、どのくらいの頻度で引けるか、コールにどのくらいの勝率が必要かを表します。"}},{"@type":"Question","name":"ポーカーに数学は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"足し算と、2倍・4倍の掛け算ができれば十分です。アウツを数えてベットの大きさと比べるだけで、ほとんどの判断ができます。"}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header lang="en" class="nav scrolled" id="nav">
+  <a class="brand" href="/" aria-label="Lucky Ember Games, home">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+    <span>Lucky Ember <b>Games</b></span>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Primary">
+    <a href="/#games">Games</a>
+    <a href="/guides/">Guides</a>
+    <a href="/about/">Studio</a>
+    <a class="btn btn-ghost" href="/#contact">Contact</a>
+    <p class="nav-foot"><a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a></p>
+  </nav>
+</header>
+
+<main class="page" id="main">
+  <div class="wrap">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/">Lucky Ember Games</a><a href="/ja/lucky-poker/">Lucky Poker</a><span aria-current="page">確率とオッズ</span></nav><h1>ポーカーの確率とオッズ計算：アウツとポットオッズ</h1><p class="lede2"><b>ポットオッズとは、コールの「値段」です。コールに必要な額を、コールしたあとのポット全体で割って求めます。アウツとは、引けば勝てる手になる、デッキに残ったカードのことです。</b>アウツを数えて確率に直し、その確率がコールの値段より高ければコールします。テキサスホールデムの判断の多くはこの比較で決まり、暗算でできます。</p><p class="byline">Lucky Ember Games · 2026年12月26日更新</p><nav class="toc" aria-label="このページの内容"><b>このページの内容</b><ol><li><a href="#outs">アウツとは：手を完成させるカード</a></li><li><a href="#count">アウツの数え方</a></li><li><a href="#rule-4-2">4倍・2倍の法則（4-2ルール）</a></li><li><a href="#pot-odds">ポットオッズとは：計算方法</a></li><li><a href="#chart">ポットオッズ早見表：ベットサイズ別の必要勝率</a></li><li><a href="#together">アウツとポットオッズを合わせる</a></li><li><a href="#examples">ポットオッズの計算例</a></li><li><a href="#preflop">プリフロップのオールイン：よくある勝率</a></li><li><a href="#hands">役ができる確率は？</a></li><li><a href="#in-game">覚えるまでは、ゲームに計算を任せる</a></li><li><a href="#faq">よくある質問</a></li></ol></nav>
+
+    <h2 id="outs">アウツとは：手を完成させるカード</h2>
+    <p>アウツ（outs）は、まだデッキに残っていて、引けば自分の手がおそらく勝てる手になるカードです。手札が <span class="hand"><span class="pc r">A♥</span><span class="pc r">8♥</span></span>、ボードが <span class="hand"><span class="pc r">K♥</span><span class="pc r">7♥</span><span class="pc">2♣</span></span> なら、残り9枚のハートのどれが出てもフラッシュが完成します。アウツは9枚です。</p><div class="table-wrap"><table><thead><tr><th>ドロー</th><th>アウツ</th><th>次の1枚で引く確率</th><th>リバーまでに引く確率（フロップから）</th></tr></thead><tbody><tr><td>フラッシュドロー＋オープンエンド</td><td>15枚</td><td>32.6%</td><td>54.1%</td></tr><tr><td>フラッシュドロー</td><td>9枚</td><td>19.6%</td><td>35.0%</td></tr><tr><td>オープンエンド・ストレートドロー（両面待ち）</td><td>8枚</td><td>17.4%</td><td>31.5%</td></tr><tr><td>オーバーカード2枚（どちらかのペア待ち）</td><td>6枚</td><td>13.0%</td><td>24.1%</td></tr><tr><td>ワンペア（ツーペアかスリーカード待ち）</td><td>5枚</td><td>10.9%</td><td>20.4%</td></tr><tr><td>ガットショット（中待ちのストレートドロー）</td><td>4枚</td><td>8.7%</td><td>16.5%</td></tr><tr><td>ポケットペア（セット待ち）</td><td>2枚</td><td>4.3%</td><td>8.4%</td></tr></tbody></table></div><p class="note">「次の1枚」はターンからリバーの確率です（見えていないカードは46枚）。アウツに数えるのは、引けば本当に勝てるカードだけにします。フラッシュが完成するハートでも、ボードにペアができるカードなら、相手にフルハウスができているかもしれません。</p>
+    <h2 id="count">アウツの数え方</h2>
+    <p>アウツは4つの手順で数えます。</p><ol><li><b>狙っている役を決める。</b>フラッシュ、ストレート、Aのペアなど、具体的に。</li><li><b>その役を完成させるカードを全部数える。</b>デッキには各スート13枚、各数字4枚があります。</li><li><b>すでに見えているカードを引く。</b>自分の手札とボードにあるカードです。</li><li><b>勝てないかもしれないアウツを外す。</b>自分のドローは完成しても、相手にもっと強い役ができそうなカードは数えません。</li></ol><div class="table-wrap"><table><thead><tr><th>ドロー</th><th>数え方</th><th>アウツ</th></tr></thead><tbody><tr><td>フラッシュドロー</td><td>そのスート13枚から、見えている4枚を引く</td><td>9枚</td></tr><tr><td>オープンエンド・ストレートドロー</td><td>2種類の数字で完成。それぞれ4枚</td><td>8枚</td></tr><tr><td>ガットショット</td><td>1種類の数字で完成。4枚</td><td>4枚</td></tr><tr><td>オーバーカード2枚</td><td>手札2枚の数字が、それぞれ3枚ずつ残っている</td><td>6枚</td></tr><tr><td>ポケットペア（セット待ち）</td><td>同じ数字の残り2枚</td><td>2枚</td></tr><tr><td>フラッシュドロー＋オープンエンド</td><td>9＋8から、二重に数えた2枚を引く</td><td>15枚</td></tr></tbody></table></div><p>よくある間違いが最後の行です。ストレートを完成させる8枚のうち2枚はフラッシュのスートでもあるので、合計は17枚ではなく15枚です。</p>
+    <h2 id="rule-4-2">4倍・2倍の法則（4-2ルール）</h2>
+    <p>早見表を覚える必要はありません。フロップでは残り2枚なのでアウツに4を掛け、ターンでは残り1枚なので2を掛けます。アウツ9枚なら、フロップで約36%、ターンで約18%。実際の数字は35.0%と19.6%なので、判断には十分な近さです。</p><p>フロップの数字（4倍）を使ってよいのは、誰かがオールインしたときのように、1回の支払いでターンとリバーの両方を見られる場合だけです。ターンでもう一度ベットされる可能性があるなら、1枚ずつ考えて2倍を使います。</p>
+    <h2 id="pot-odds">ポットオッズとは：計算方法</h2>
+    <p>ポットオッズは、そのコールが損にならないために必要な勝率を教えてくれます。コールに必要な額を、コールしたあとのポット全体で割ります。</p><p><b>計算式：</b>必要な勝率 ＝ コール額 ÷（ポット ＋ 相手のベット ＋ コール額）</p><p>ポットが100、相手が50をベットしたとします。50を出して、自分の分も含めて200になるポットを取りにいくので、50 ÷ 200 ＝ 25%。4回に1回より多く勝てるなら、長い目で見てコールが得です。そうでなければフォールドします。</p><p>比で表す人もいます。この例ではポットに150あり、コールに50かかるので、150対50、つまり3対1です。比を確率に直すには、1を2つの数字の合計で割ります。1 ÷（3＋1）＝ 25%。</p>
+    <h2 id="chart">ポットオッズ早見表：ベットサイズ別の必要勝率</h2>
+    <div class="table-wrap"><table><thead><tr><th>相手のベット</th><th>ポットオッズ</th><th>必要な勝率</th></tr></thead><tbody><tr><td>ポットの1/4</td><td>5対1</td><td>16.7%</td></tr><tr><td>ポットの1/3</td><td>4対1</td><td>20%</td></tr><tr><td>ポットの1/2（ハーフポット）</td><td>3対1</td><td>25%</td></tr><tr><td>ポットの2/3</td><td>2.5対1</td><td>28.6%</td></tr><tr><td>ポットの3/4</td><td>2.3対1</td><td>30%</td></tr><tr><td>ポットと同額（ポットベット）</td><td>2対1</td><td>33.3%</td></tr><tr><td>ポットの2倍</td><td>1.5対1</td><td>40%</td></tr></tbody></table></div><p>ベットが大きいほど、必要な勝率は上がります。まず覚えたいのはハーフポットの行です。4回に1回勝てればコールできます。</p>
+    <h2 id="together">アウツとポットオッズを合わせる</h2>
+    <p>ターンでフラッシュドロー。アウツは9枚、およそ18%です。相手のベットはハーフポットなので、必要な勝率は25%。値段が合わないので、フォールドが正解です。フラッシュが完成したときにリバーでさらに多く取れると見込めるなら話は別で、この将来の取り分をインプライドオッズと呼びます。</p><p>条件を1つ変えます。オープンエンドのストレートドローもあって、アウツが15枚、およそ30%。こうなると同じベットでも迷わずコールできます。</p>
+    <h2 id="examples">ポットオッズの計算例</h2>
+    <div class="table-wrap"><table><thead><tr><th>場面</th><th>自分の確率</th><th>必要な勝率</th><th>判断</th></tr></thead><tbody><tr><td>ターン、フラッシュドロー（9枚）、相手はハーフポット</td><td>19.6%</td><td>25%</td><td>フォールド。リバーで多く取れる見込みがあれば別</td></tr><tr><td>ターン、ガットショット（4枚）、相手はポットの1/3</td><td>8.7%</td><td>20%</td><td>フォールド</td></tr><tr><td>ターン、フラッシュ＋オープンエンド（15枚）、相手はポットベット</td><td>32.6%</td><td>33.3%</td><td>ほぼ五分</td></tr><tr><td>フロップ、フラッシュドロー（9枚）、相手がハーフポットでオールイン</td><td>35.0%</td><td>25%</td><td>コール。1回の支払いで2枚見られる</td></tr></tbody></table></div><p>最後の行が、オールインで計算が変わる理由です。これ以上のベットがないので、1回のコールでターンとリバーの両方を見られ、「リバーまで」の数字を使えます。</p>
+    <h2 id="preflop">プリフロップのオールイン：よくある勝率</h2>
+    <p>2人がプリフロップでオールインになる場面は、ほとんどが次の5つのどれかに近い形です。数字はあえて丸めています。</p><div class="table-wrap"><table><thead><tr><th>プリフロップのオールイン</th><th>例</th><th>おおよその勝率</th></tr></thead><tbody><tr><td>上のペア 対 下のペア</td><td>K-K 対 9-9</td><td>80% 対 20%</td></tr><tr><td>ペア 対 オーバーカード2枚</td><td>Q-Q 対 A-K</td><td>55% 対 45%</td></tr><tr><td>ペア 対 オーバーカード1枚</td><td>J-J 対 A-9</td><td>70% 対 30%</td></tr><tr><td>同じハイカードでキッカーが上</td><td>A-K 対 A-Q</td><td>70% 対 30%</td></tr><tr><td>高い2枚 対 低い2枚</td><td>A-K 対 8-7</td><td>60% 対 40%</td></tr></tbody></table></div><p>大きく有利でも、よく負けます。上のペア対下のペアでも、5回に1回は負けます。これを知っていれば、運の悪い1ハンドで打ち方が崩れることがなくなります。</p>
+    <h2 id="hands">役ができる確率は？</h2>
+    <p>フラッシュやフルハウスがどのくらい出るか、というのは別の問いです。テキサスホールデムのように7枚から選ぶ場合、リバーまでにフラッシュができる確率は3.03%、ストレートは4.62%、フルハウスは2.60%です。ロイヤルフラッシュからハイカードまでの一覧は<a href="/ja/poker-hand-rankings/#odds">ポーカーの役一覧</a>に、スターティングハンドの確率は<a href="/ja/poker-starting-hands/">スターティングハンド表</a>にあります。</p>
+    <h2 id="in-game">覚えるまでは、ゲームに計算を任せる</h2>
+    <p>Lucky Poker では、カードが出るたびに自分の勝率が画面に表示されます。先に自分で見積もってから、答え合わせができます。オールインになると、各プレイヤーの勝率がメーターで表示されます。AI相手のセッションのあとには、AIコーチ振り返りが、値段の合わないコールやフォールドを「そのときの勝率」と「必要だった勝率」を並べて挙げてくれます。無料で、現金は使いません。進め方は<a href="/ja/poker-practice/">ポーカーの練習：AI対戦</a>をどうぞ。</p>
+
+    <h2 id="faq">よくある質問</h2>
+    <div class="faq"><details class="qa"><summary>ポーカーのアウツとは何ですか？</summary><p>デッキに残っていて、引けば自分の手がおそらく勝てる手になるカードのことです。フラッシュドローは9枚、オープンエンドのストレートドローは8枚、ガットショットは4枚です。</p></details><details class="qa"><summary>4倍・2倍の法則とは？</summary><p>フロップ（残り2枚）ではアウツに4を、ターン（残り1枚）では2を掛ける方法です。掛けた数字が、引ける確率（%）にかなり近くなります。</p></details><details class="qa"><summary>ポットオッズの計算方法は？</summary><p>コールに必要な額を、コールしたあとのポット全体で割ります。ポット100に対して50のベットなら、50を出して最終的に200のポットになるので、必要な勝率は25%です。</p></details><details class="qa"><summary>フラッシュドローが完成する確率は？</summary><p>アウツ9枚で、次の1枚なら19.6%、フロップからリバーまで2枚見られるなら35.0%です。</p></details><details class="qa"><summary>インプライドオッズとは？</summary><p>ドローが完成したときに、そのあとのベッティングラウンドで追加で取れると見込むチップのことです。ポットオッズだけでは合わないコールを正当化できる場合があります。</p></details><details class="qa"><summary>オッズとアウツの違いは？</summary><p>アウツは「枚数」で、自分を助けるカードが何枚あるかです。オッズは「確率や値段」で、どのくらいの頻度で引けるか、コールにどのくらいの勝率が必要かを表します。</p></details><details class="qa"><summary>ポーカーに数学は必要ですか？</summary><p>足し算と、2倍・4倍の掛け算ができれば十分です。アウツを数えてベットの大きさと比べるだけで、ほとんどの判断ができます。</p></details></div>
+    <aside class="cta-band"><div><p class="kicker">打ちながら確かめる</p><h3>カードが出るたびに、勝率が画面に表示されます。</h3></div><div class="band-stores" data-stores="android"><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.luckyembergames.luckypoker&amp;hl=ja" target="_blank" rel="noopener" aria-label="Google Play で Lucky Poker を入手"><small>配信中</small><b>Google Play</b></a><a class="store-btn soon" href="/ja/lucky-poker/coming-soon/" aria-label="Lucky Poker は App Store で近日配信"><small>近日配信</small><b>App Store</b></a><p class="store-legal">Google Play は Google LLC の商標です。App Store は Apple Inc. のサービスマークです。</p></div></aside>
+
+    <h2>あわせて読む</h2>
+    <div class="linkcards"><a class="linkcard" href="/ja/poker-starting-hands/"><b>スターティングハンド表</b><span>強いハンドの順位と、ポジション別のハンドレンジ。</span></a><a class="linkcard" href="/ja/poker-positions/"><b>ポジションの名前と役割</b><span>UTG・HJ・CO・BTN・SB・BB を6人・9人テーブルで解説。</span></a><a class="linkcard" href="/ja/poker-tips/"><b>初心者のコツ10個</b><span>始めたばかりの人がチップを失いやすい場面を直す10の習慣。</span></a><a class="linkcard" href="/ja/poker-hand-rankings/"><b>ポーカーの役一覧</b><span>役10種類の強さの順番と例、確率、同じ役のときの決め方。</span></a><a class="linkcard" href="/ja/poker-practice/"><b>AI相手にポーカー練習</b><span>3段階のAI、リアルタイムの勝率、コーチの振り返り。</span></a><a class="linkcard" href="/ja/lucky-poker/"><b>Lucky Poker</b><span>無料の3Dテキサスホールデム。ガイド付きレッスンとAIコーチつき。</span></a></div>
+    <p class="note">Lucky Poker は18歳以上の方を対象としたゲームです。使うのは換金できない仮想チップだけで、現金を賭けることも賞金もありません。</p>
+
+    <p class="note langs">ほかの言語で読む： <a href="/guides/poker-odds-outs-pot-odds/" lang="en" hreflang="en">English</a> · <a href="/zh/poker-odds-pot-odds/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> · <a href="/zh-hant/poker-odds-pot-odds/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a> · <a href="/es/probabilidades-poker/" lang="es" hreflang="es">Español</a></p>
+  </div>
+</main>
+
+<footer class="footer" lang="en">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="/">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ember1" x1="0" y1="2" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0d2"/><stop offset=".42" stop-color="#ffa64a"/><stop offset="1" stop-color="#ff4b16"/></linearGradient><linearGradient id="ember2" x1="0" y1="16" x2="0" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#e83a0c"/></linearGradient><linearGradient id="ember3" x1="0" y1="31" x2="0" y2="52" gradientUnits="userSpaceOnUse"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ffd596"/></linearGradient></defs><path fill="url(#ember1)" d="M41 2C31 13 8 23 8 41C8 53 18 62 31 62C23 58 19.500 50 21.500 41.500C23.500 29 35 19 41 2Z"/><path fill="url(#ember2)" d="M49.500 16C54 24 56.500 32 56 42C55.500 53.500 46 62 34 62C41 58 45 50.500 44.500 42.500C44 34 48 27 49.500 16Z"/><path fill="url(#ember3)" d="M32.800 31.900Q34.720 39.580 42.400 41.500Q34.720 43.420 32.800 51.100Q30.880 43.420 23.200 41.500Q30.880 39.580 32.800 31.900Z"/></svg>
+        <span>Lucky Ember <b>Games</b></span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="/games/lucky-poker/">Lucky Poker</a>
+        <a href="/games/wulingo/">WuLingo</a>
+        <a href="/games/mistvale/">Mistvale</a>
+        <a href="/games/shanhai-beast-tamer/">Shanhai Beast Tamer</a>
+        <a href="/games/crypto-bar/">Crypto Bar</a>
+        <a href="/guides/">Guides</a>
+        <a href="/tools/">Tools</a>
+        <a href="/about/">About</a>
+        <a href="/official/">Official Links</a>
+        <a href="/support.html">Support</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      </nav>
+    </div>
+    <nav class="foot-guides" aria-label="Popular guides" style="margin:0 0 26px;letter-spacing:.08em">
+      <a href="/guides/texas-holdem-hand-rankings/">Texas Hold'em hand rankings</a>
+      <a href="/guides/how-to-play-texas-holdem/">How to play Texas Hold'em</a>
+      <a href="/guides/play-poker-with-friends-online/">Play poker online with friends</a>
+      <a href="/tools/poker-odds-calculator/">Poker odds calculator</a>
+      <a href="/guides/poker-starting-hands/">Poker starting hands</a>
+    </nav>
+    <address>
+      <b>Lucky Ember Games LLC</b><br>
+      30 N Gould St Ste 71938, Sheridan, WY 82801, United States<br>
+      <a href="mailto:info@luckyembergames.com">info@luckyembergames.com</a>
+    </address>
+    <p class="legal">© 2026 Lucky Ember Games LLC. All rights reserved. Lucky Poker is intended for adults and uses virtual chips with no cash value; it does not offer real-money gambling or prizes.</p>
+  </div>
+</footer>
+<script src="/js/site.js?v=23" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bf2f543717dc4c08b3b5018f16dffd1b"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
