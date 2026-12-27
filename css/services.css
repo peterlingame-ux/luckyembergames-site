@@ -1,0 +1,24 @@
+/* Custom-work pages (/services/ and its other languages). Written by hand; loaded only on those pages. */
+.svc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin: 28px 0 0; }
+.svc { display: flex; flex-direction: column; padding: 28px 28px 26px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(180deg, var(--panel-hi), rgba(255, 255, 255, .012)), var(--panel); scroll-margin-top: 96px; }
+.svc:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.page .svc h3 { margin: 0 0 12px; font-size: 27px; }
+.svc .price { margin: 0; font-family: var(--disp); font-weight: 700; font-size: 32px; letter-spacing: .02em; line-height: 1.1; color: var(--ink); }
+.svc .time { margin: 6px 0 16px; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.svc .blurb { margin: 0 0 4px; }
+.svc ul { margin: 8px 0 14px; }
+.svc .ex { margin: 0 0 16px; font-size: 14px; color: var(--muted); }
+.svc .acts { display: flex; flex-wrap: wrap; gap: 10px; margin: auto 0 0; padding-top: 8px; }
+.page .svc .acts .btn { min-height: 44px; padding: 0 24px; font-size: 12px; text-decoration: none; }
+.page .svc .acts .btn-solid { color: #1c1108; }
+.page .svc .acts .btn-ghost { color: var(--ink); }
+.steps { margin: 0; padding-left: 22px; }
+.steps li { margin: 12px 0; padding-left: 6px; }
+.steps li::marker { font-family: var(--disp); font-weight: 700; color: var(--ember2); }
+:lang(zh) .svc .price { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 26px; letter-spacing: .02em; }
+:lang(zh) .page .svc h3 { font-size: 23px; }
+:lang(zh) .svc .time { letter-spacing: .08em; }
+@media (max-width: 760px) {
+  .svc-grid { grid-template-columns: 1fr; }
+  .svc { padding: 24px 22px; }
+}
