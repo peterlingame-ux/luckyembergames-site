@@ -27,9 +27,9 @@ A free 3D Texas Hold'em table built for learning. You sit at the table in first 
 - **Four ways to play**: classic no-limit Hold'em, Short Deck (6+) and two party modes
 - **Five languages**: English, Chinese, Spanish, Korean and Japanese
 
-**[▶ Play in your browser](https://lucky-poker.peterlingame.workers.dev/)** · [Game page](https://luckyembergames.com/games/lucky-poker/) · [中文介绍（幸运德州）](https://luckyembergames.com/zh/lucky-poker/)
+**[Get it on Google Play](https://play.google.com/store/apps/details?id=com.luckyembergames.luckypoker)** · [▶ Play in your browser](https://lucky-poker.peterlingame.workers.dev/) · [Game page](https://luckyembergames.com/games/lucky-poker/) · [中文介绍（幸运德州）](https://luckyembergames.com/zh/lucky-poker/) · [德州APP 下载和选法](https://luckyembergames.com/zh/texas-holdem-app/)
 
-iPhone and Android versions are in preparation.
+The Android version is on Google Play. The iPhone version is in preparation.
 
 <p>
   <img src="img/shot-table.webp" width="190" alt="Lucky Poker: your turn at the 3D table">
@@ -78,7 +78,7 @@ Written for players who are learning Texas Hold'em:
 - [Short Deck (6+) rules](https://luckyembergames.com/guides/short-deck-holdem-rules/) · [Run it twice and all-in insurance](https://luckyembergames.com/guides/run-it-twice-and-insurance/)
 - [Play poker with friends online](https://luckyembergames.com/guides/play-poker-with-friends-online/) · [Learn poker with an AI coach](https://luckyembergames.com/guides/learn-poker-with-ai-coach/)
 
-中文：[德州扑克规则入门](https://luckyembergames.com/zh/texas-holdem-rules/) · [牌型大小顺序表](https://luckyembergames.com/zh/texas-holdem-hand-rankings/) · [起手牌表](https://luckyembergames.com/zh/poker-starting-hands/) · [术语大全](https://luckyembergames.com/zh/poker-terms/) · [怎么判断一款德州扑克游戏是否正规、安全](https://luckyembergames.com/zh/safe-fair-poker/)
+中文：[德州APP 怎么选、怎么下载](https://luckyembergames.com/zh/texas-holdem-app/) · [幸运德州官方入口](https://luckyembergames.com/zh/official/) · [德州扑克规则入门](https://luckyembergames.com/zh/texas-holdem-rules/) · [牌型大小顺序表](https://luckyembergames.com/zh/texas-holdem-hand-rankings/) · [起手牌表](https://luckyembergames.com/zh/poker-starting-hands/) · [术语大全](https://luckyembergames.com/zh/poker-terms/) · [怎么判断一款德州扑克游戏是否正规、安全](https://luckyembergames.com/zh/safe-fair-poker/)
 
 ## About this repository
 
