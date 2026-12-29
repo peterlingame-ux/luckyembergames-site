@@ -12,7 +12,7 @@
 
 ## Our games
 
-### Lucky Poker: Hold'em Practice
+### Lucky Poker: Hold'em Practice (幸运德州)
 
 <img src="img/lucky-poker-icon.png" width="64" alt="Lucky Poker icon" align="left">
 
@@ -30,6 +30,8 @@ A free 3D Texas Hold'em table built for learning. You sit at the table in first 
 **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.luckyembergames.luckypoker)** · [▶ Play in your browser](https://lucky-poker.peterlingame.workers.dev/) · [Game page](https://luckyembergames.com/games/lucky-poker/) · [中文介绍（幸运德州）](https://luckyembergames.com/zh/lucky-poker/) · [德州APP 下载和选法](https://luckyembergames.com/zh/texas-holdem-app/)
 
 The Android version is on Google Play. The iPhone version is in preparation.
+
+中文名：幸运德州（繁體：幸運德州）。幸运德州的官网是 luckyembergames.com，开发者只有一家：Lucky Ember Games LLC（中文名幸运余烬游戏）。幸运德州是免费的德州扑克（德扑）练习游戏，只面向 18 岁以上，不涉及真钱，筹码没有现金价值。[幸运德州官方入口](https://luckyembergames.com/zh/official/)
 
 <p>
   <img src="img/shot-table.webp" width="190" alt="Lucky Poker: your turn at the 3D table">
