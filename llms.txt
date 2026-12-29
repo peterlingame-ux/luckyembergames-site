@@ -94,6 +94,7 @@ Key facts:
 - [How to bet in Texas Hold'em](https://luckyembergames.com/guides/poker-betting-rules/): Blinds and antes, the minimum raise with examples, all-ins and side pots.
 - [Poker terms glossary](https://luckyembergames.com/guides/poker-terms-glossary/): 146 Texas Hold'em terms and abbreviations in plain English, from 3-bet to ICM.
 - [Texas Hold'em cheat sheet](https://luckyembergames.com/guides/texas-holdem-cheat-sheet/): Hand ranks, starting hands by seat, outs, pot odds and pre-flop match-ups on one page.
+- [Poker charts](https://luckyembergames.com/guides/poker-charts/): Six original Texas Hold'em charts (hand rankings, starting hands, positions, betting rounds, outs and odds, blinds) with download links, embed code and terms of use.
 - [Run it twice and all-in insurance](https://luckyembergames.com/guides/run-it-twice-and-insurance/): What each option does, why running it twice does not change the odds, and how insurance is priced.
 - [How to win at Texas Hold'em](https://luckyembergames.com/guides/how-to-win-at-texas-holdem/): Ten strategy tips for beginners: fewer hands, position, bet sizing, pot odds and bankroll habits.
 - [How to set up Texas Hold'em at home](https://luckyembergames.com/guides/texas-holdem-home-game-setup/): Chips per player, chip values, a blind schedule, dealing order and house rules for a play-for-fun game.
@@ -189,6 +190,7 @@ Key facts:
 - [德州扑克几个人玩](https://luckyembergames.com/zh/how-many-players/)：2 到 10 人都行；两个人单挑的规则。
 - [起手牌胜率表](https://luckyembergames.com/zh/starting-hand-win-rates/)：169 种手牌对 1、2、5、8 个对手的胜率。
 - [德州扑克概率表完整版](https://luckyembergames.com/zh/poker-probability-table/)：起手牌、翻牌、补牌和成牌概率，七张表。
+- [德州扑克图表大全](https://luckyembergames.com/zh/poker-charts/)：八张原创的德州扑克图表（牌型、起手牌、位置、四轮下注、补牌赔率、盲注、德州APP 六条和安装步骤），带下载链接、嵌入代码和使用说明。
 - [筹码分配和面值](https://luckyembergames.com/zh/poker-chip-values/)：每人发多少、颜色怎么分，300 和 500 枚套装的配比表。
 - [锦标赛规则](https://luckyembergames.com/zh/poker-tournament-rules/)：和现金桌的区别，MTT、SNG、泡沫、钱圈。
 - [德扑保险和发两次](https://luckyembergames.com/zh/run-it-twice-insurance/)：保险赔率表怎么看，发两次（跑马）的规则。
