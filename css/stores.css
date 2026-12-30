@@ -23,7 +23,7 @@
 .cta .store-badge, .cta .store-btn { flex: none; }
 
 /* 指南页、工具页底部那一栏：左边是一句话，右边是两枚商店按钮；手机上按钮换到下一行、靠左 */
-.cta-band .band-stores { flex: 0 1 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 14px; max-width: 420px; }
+.cta-band .band-stores { flex: 0 1 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 14px; max-width: 470px; }
 .cta-band .band-stores .store-legal { margin: 0; text-align: right; }
 @media (max-width: 720px) {
   /* 手机上这一栏内侧只有两百多像素宽：按钮缩到 40 像素高（苹果徽章的下限），两枚仍然并排 */
